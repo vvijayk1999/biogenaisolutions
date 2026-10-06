@@ -1,0 +1,37 @@
+{
+  "ai-for-genomics-and-protein-research": {
+    "title": "KI für Genomik und Proteinforschung",
+    "summary": "Maschinelles Lernen, Deep Learning und biologische Datenanalyse kombinieren, um Muster in DNA, RNA, Proteinen und Multi-Omics-Datensätzen aufzudecken.",
+    "category": "Bioinformatics"
+  },
+  "biogenai-advances-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI treibt agentische KI für die klinische Kodierung voran",
+    "summary": "BioGenAI Solutions erforscht intelligente Multi-Agenten-Architekturen, die klinische Informationsextraktion, semantische Suche, KI-gestützte Auswahl medizinischer Codes und Validierung kombinieren, um genauere und effizientere Workflows der klinischen Kodierung zu unterstützen.",
+    "category": "Agentische KI · KI im Gesundheitswesen · Klinische Intelligenz"
+  },
+  "biogenai-expands-ai-solutions-for-healthcare-and-life-sciences": {
+    "title": "BioGenAI erweitert KI-Lösungen für Gesundheitswesen & Lebenswissenschaften",
+    "summary": "BioGenAI entwickelt kontinuierlich spezialisierte KI-Kompetenzen in Maschinellem Lernen, Generativer KI, Agentischer KI, RAG, Bioinformatik und wissenschaftlichem Software Engineering.",
+    "category": "Company News"
+  },
+  "biogenai-presents-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI präsentiert agentische KI für die klinische Kodierung",
+    "summary": "Wie Multi-Agenten-KI-Architekturen klinische Informationen in validierte Empfehlungen für die medizinische Kodierung verwandeln können.",
+    "category": "Events"
+  },
+  "from-generative-ai-to-agentic-ai": {
+    "title": "Von Generativer KI zu Agentischer KI",
+    "summary": "Wie intelligente Agenten KI über das Beantworten von Fragen hinaus zu Schlussfolgern, Werkzeugnutzung, Validierung und Workflow-Automatisierung erweitern.",
+    "category": "Artificial Intelligence"
+  },
+  "new-hybrid-rag-approaches-for-scientific-and-healthcare-data": {
+    "title": "Neue hybride RAG-Ansätze für wissenschaftliche und medizinische Daten",
+    "summary": "Wie semantische Suche, strukturierte Daten, Text-to-SQL und KI-Agenten zusammenwirken können, um den Zugang zu wissenschaftlichem Wissen zu verbessern.",
+    "category": "Research & Innovation"
+  },
+  "predictive-ai-for-life-sciences": {
+    "title": "Prädiktive KI für die Lebenswissenschaften",
+    "summary": "Maschinelles Lernen liefert weiterhin leistungsstarke Methoden für Krankheitsvorhersage, Biomarker-Entdeckung, Modellierung des Arzneimittelansprechens und Präzisionsmedizin.",
+    "category": "Machine Learning"
+  }
+}

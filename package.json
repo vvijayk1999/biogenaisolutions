@@ -1,0 +1,24 @@
+{
+  "name": "biogenai-solutions",
+  "private": true,
+  "type": "module",
+  "description": "BioGenAI Solutions website: Eleventy + Decap CMS, with automatic translation",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "cms": "decap-server",
+    "translate": "node scripts/translate/run.js"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.6",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^15.0.2",
+    "openai": "^7.28.0"
+  },
+  "devDependencies": {
+    "decap-server": "^3.1.4"
+  }
+}

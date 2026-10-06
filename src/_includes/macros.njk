@@ -1,0 +1,83 @@
+{#- Inline stroke icon. Strokes use the #bgaiGrad gradient from base.njk.
+    `name` is a key of src/_data/icons.json; unknown names fall back to "default". -#}
+{% macro icon(name, size) -%}
+<svg class="icon-svg" width="{{ size }}" height="{{ size }}" viewBox="0 0 24 24" fill="none" stroke="url(#bgaiGrad)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{{ (icons[name] or icons.default) | safe }}</svg>
+{%- endmacro %}
+
+{#- A CMS block list. Each block's type decides its treatment:
+      paragraph  body copy
+      highlight  stand-alone emphasised line, set in an accent panel
+      note       closing remark, divided off from the body above
+      bullets    list of full sentences
+      numbered   the same, numbered
+      bubbles    wrapping pills, for short labels
+      flow       left-to-right chain (A → B → C)
+      steps      numbered pipeline that wraps
+      stages     named stages, each with its own copy and chain -#}
+{% macro blocks(list, extraClass) -%}
+{%- if list and list.length -%}
+<div class="blocks{% if extraClass %} {{ extraClass }}{% endif %}">
+{%- for b in list -%}
+{%- if b.type == 'highlight' -%}<p class="card-highlight">{{ b.text | md | safe }}</p>
+{%- elif b.type == 'note' -%}<p class="card-note">{{ b.text | md | safe }}</p>
+{%- elif b.type == 'bullets' -%}<ul class="card-list">{% for s in b.items %}<li>{{ s | md | safe }}</li>{% endfor %}</ul>
+{%- elif b.type == 'numbered' -%}<ol class="card-numbered">{% for s in b.items %}<li>{{ s | md | safe }}</li>{% endfor %}</ol>
+{%- elif b.type == 'bubbles' -%}<ul class="card-chips">{% for s in b.items %}<li>{{ s | md | safe }}</li>{% endfor %}</ul>
+{%- elif b.type == 'flow' -%}<ol class="card-flow">{% for s in b.items %}<li>{{ s | md | safe }}</li>{% endfor %}</ol>
+{%- elif b.type == 'steps' -%}<ol class="card-steps">{% for s in b.items %}<li>{{ s | md | safe }}</li>{% endfor %}</ol>
+{%- elif b.type == 'stages' -%}<div class="card-stages">
+{%- for s in b.items -%}<div class="card-stage"><h4>{{ s.name | md | safe }}</h4>
+{%- if s.text %}<p>{{ s.text | md | safe }}</p>{% endif -%}
+{%- if s.flow and s.flow.length %}<ol class="card-flow">{% for f in s.flow %}<li>{{ f | md | safe }}</li>{% endfor %}</ol>{% endif -%}
+</div>{%- endfor -%}
+</div>
+{%- elif b.text -%}<p>{{ b.text | md | safe }}</p>
+{%- endif -%}
+{%- endfor -%}
+</div>
+{%- endif -%}
+{%- endmacro %}
+
+{#- The title block above a split section: heading, lead line, intro blocks. -#}
+{% macro sectionHead(s, headClass, introClass) -%}
+<div class="section-head{% if headClass %} {{ headClass }}{% endif %}"><h2 class="section-title split-title">{{ s.title | md | safe }}</h2>
+{%- if s.lead %}
+<p class="section-lead split-lead">{{ s.lead | md | safe }}</p>
+{%- endif %}
+</div>
+{%- if s.intro and s.intro.length %}
+<div class="split-intro{% if introClass %} {{ introClass }}{% endif %}">{{ blocks(s.intro, 'split-intro-blocks') }}</div>
+{%- endif %}
+{%- endmacro %}
+
+{#- A Solutions / Services card carousel. -#}
+{% macro deck(items, idPrefix, label, ui) -%}
+<div class="deck" data-deck aria-roledescription="carousel" aria-label="{{ label }}">
+<div class="deck-viewport">
+<button class="carousel-arrow deck-arrow deck-arrow-prev" data-deck-prev aria-label="{{ ui.previousCard }}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<div class="deck-window">
+<div class="deck-track" data-deck-stage>
+{%- for item in items %}
+<div class="deck-slide" data-deck-slide role="group" aria-roledescription="slide" aria-label="{{ ui.slideLabel | fill({ n: loop.index, total: items.length }) }}">
+<article class="card card-split" id="{{ idPrefix }}-{{ loop.index }}" tabindex="-1">
+<header class="card-aside">
+<span class="card-icon">{{ icon(item.icon, 28) }}</span>
+<h3>{{ item.title | md | safe }}</h3>
+{%- if item.tagline %}
+<p class="card-tagline">{{ item.tagline | md | safe }}</p>
+{%- endif %}
+</header>
+<div class="card-body">{{ blocks(item.blocks) }}</div>
+</article>
+</div>
+{%- endfor %}
+</div>
+</div>
+<button class="carousel-arrow deck-arrow deck-arrow-next" data-deck-next aria-label="{{ ui.nextCard }}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+<div class="deck-footer">
+<div class="deck-dots" data-deck-dots role="tablist" aria-label="{{ label }}"></div>
+<span class="deck-counter" data-deck-counter aria-live="polite"></span>
+</div>
+</div>
+{%- endmacro %}

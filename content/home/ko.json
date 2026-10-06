@@ -1,0 +1,1504 @@
+{
+  "meta": {
+    "title": "BioGenAI Solutions — 생명공학 산업을 위한 고급 AI.",
+    "description": "BioGenAI Solutions는 생물통계학, 생물정보학, 계산 생물학, 생명 과학 및 헬스케어를 위한 지능형 AI 및 생성적 AI 솔루션을 제공합니다. 우리는 생명공학, 제약 및 헬스케어 조직이 복잡한 생물학적 및 임상 데이터를 실행 가능한 정보로 변환하여 과학적 발견을 가속화하고, 의사 결정을 개선하며, 정밀 의학을 발전시키도록 돕습니다."
+  },
+  "ui": {
+    "brandLabel": "BioGenAI Solutions 홈",
+    "logoAlt": "BioGenAI Solutions 로고",
+    "primaryNavLabel": "주 메뉴",
+    "searchLabel": "검색",
+    "languageTitle": "언어 선택",
+    "languageMenuLabel": "언어",
+    "contactButton": "연락하기",
+    "menuToggleLabel": "메뉴 열기/닫기",
+    "searchPlaceholder": "사이트 검색…",
+    "searchInputLabel": "검색",
+    "searchCloseLabel": "검색 닫기",
+    "searchEmpty": "결과가 없습니다",
+    "previousCard": "이전 카드",
+    "nextCard": "다음 카드",
+    "slideLabel": "{total}개 중 {n}",
+    "previous": "이전",
+    "next": "다음",
+    "readMore": "더 읽기",
+    "footerNavLabel": "푸터"
+  },
+  "nav": {
+    "home": "홈",
+    "solutions": "솔루션",
+    "services": "서비스",
+    "research": "연구",
+    "news": "뉴스",
+    "partners": "파트너",
+    "about": "회사 소개",
+    "contact": "연락처",
+    "solutionsHeading": "솔루션",
+    "servicesHeading": "서비스",
+    "researchHeading": "연구",
+    "newsHeading": "BioGenAI Solutions의 최신 소식",
+    "aboutHeading": "회사 소개",
+    "researchSeries": "생물통계학, 생물정보학 & 계산 생물학에서의 인공지능 응용",
+    "researchPapers": "발표된 연구 & 기술 논문",
+    "aboutAbout": "회사 소개",
+    "aboutPrinciples": "비전, 미션 및 철학",
+    "aboutContact": "연락처"
+  },
+  "hero": {
+    "bgImage": "/assets/img/hero-bg.png",
+    "eyebrow": "생명공학 산업을 위한 고급 AI.",
+    "titleLead": "지능형 AI 및",
+    "titleHighlight": "생성적 AI 솔루션",
+    "titleTrail": "생물통계학, 생물정보학, 계산 생물학, 생명과학 및 의료 분야를 위한.",
+    "subtitle": "BioGenAI Solutions는 생물통계학, 생물정보학, 계산 생물학, 생명 과학 및 헬스케어를 위한 지능형 AI 및 생성적 AI 솔루션을 제공합니다. 우리는 생명공학, 제약 및 헬스케어 조직이 복잡한 생물학적 및 임상 데이터를 실행 가능한 정보로 변환하여 과학적 발견을 가속화하고, 의사 결정을 개선하며, 정밀 의학을 발전시키도록 돕습니다.",
+    "primaryButton": "대화 시작하기",
+    "secondaryButton": "솔루션 탐색",
+    "tags": [
+      "생성적 AI",
+      "AI 에이전트",
+      "AI 기술",
+      "AI 자동화"
+    ]
+  },
+  "capabilities": {
+    "label": "핵심 역량",
+    "items": [
+      "기계 학습",
+      "데이터 엔지니어링",
+      "딥 러닝",
+      "생성적 AI",
+      "AI 에이전트",
+      "AI 기술",
+      "AI 자동화",
+      "생물정보학",
+      "생물통계학",
+      "계산 생물학",
+      "정밀 의학",
+      "약물 발견",
+      "헬스케어 통합",
+      "대형 언어 모델",
+      "검색 증강 생성",
+      "다중 에이전트 시스템"
+    ]
+  },
+  "solutions": {
+    "title": "솔루션",
+    "bgImage": "/assets/img/solutions-bg.png",
+    "lead": "왜 BioGenAI Solutions인가요?",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "BioGenAI는 흔히 분리되어 있는 분야들을 하나로 통합합니다:"
+      },
+      {
+        "type": "highlight",
+        "text": "인공지능 + 기계 학습 + 생성적 AI + 에이전틱 AI + 생물통계학 + 생물정보학 + 계산 생물학 + 데이터 엔지니어링 + 헬스케어"
+      },
+      {
+        "type": "paragraph",
+        "text": "이러한 다학제적 접근 방식을 통해 우리는 **문제 이면의 과학과 솔루션 구축에 필요한 엔지니어링을 모두 이해할 수 있습니다.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "생명공학, 제약, 헬스케어, 연구 기관이 복잡한 데이터셋과 혁신적인 아이디어에서 출발해 예측 모델, 지능형 AI 애플리케이션, 확장 가능한 과학 솔루션으로 나아가도록 돕습니다."
+      }
+    ],
+    "carouselLabel": "솔루션",
+    "items": [
+      {
+        "icon": "ml",
+        "title": "기계 학습 & 예측 분석",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "복잡한 과학 및 헬스케어 데이터셋에서 패턴과 관계를 식별하는 예측 모델을 개발합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "당사의 역량:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**분류** — 질병, 환자, 유전체, 분자 및 생물학적 분류",
+              "**회귀** — 연속적인 임상, 생물학적, 운영 결과 예측",
+              "**군집화** — 환자군, 질병 아형, 숨겨진 생물학적 패턴 발견",
+              "**앙상블 학습** — 여러 모델을 결합해 예측 성능 향상",
+              "**예측 분석** — 과거 데이터와 실제 데이터를 실행 가능한 미래 인사이트로 전환"
+            ]
+          }
+        ]
+      },
+      {
+        "icon": "neural",
+        "title": "딥 러닝",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "복잡하고 고차원적인 생의학 데이터에 첨단 신경망을 적용합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "딥 러닝은 다음을 지원할 수 있습니다:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "유전체 및 DNA/RNA 서열 분석",
+              "단백질 서열 분석",
+              "의료 영상",
+              "디지털 병리학",
+              "분자 데이터 분석",
+              "임상 텍스트 처리",
+              "멀티모달 생의학 데이터"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "딥 러닝과 과학 분야 지식을 결합하여, 기존 방법으로는 분석하기 어려운 데이터셋에서 의미 있는 정보를 추출할 수 있도록 돕습니다."
+          }
+        ]
+      },
+      {
+        "icon": "nlp",
+        "title": "자연어 처리",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "헬스케어 및 생명과학 기관은 임상 기록, 과학 출판물, 검사 보고서, 연구 문서, 규제 자료를 통해 방대한 양의 비정형 정보를 생성합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "당사의 **자연어 처리(NLP)** 솔루션은 이러한 정보를 구조화된 지식으로 전환하도록 돕습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "적용 분야:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "임상 정보 추출",
+              "생의학 문헌 분석",
+              "과학 문서 분류",
+              "의료 개체명 인식",
+              "연구 지식 발견",
+              "임상 및 과학 텍스트 분석"
+            ]
+          }
+        ]
+      },
+      {
+        "icon": "xai",
+        "title": "설명 가능한 AI",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "많은 과학 및 헬스케어 애플리케이션에서는 정확도만으로 충분하지 않습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 **설명 가능한 AI(XAI)** 기법을 활용해 과학자, 연구자, 의사 결정권자가 모델 예측에 영향을 미치는 요인을 이해할 수 있도록 돕습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "설명 가능성은 다음을 지원할 수 있습니다:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "특성 중요도 분석",
+              "바이오마커 해석",
+              "모델 검증",
+              "과학적 조사",
+              "위험 평가",
+              "인간의 감독"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "당사의 목표는 강력할 뿐 아니라 **투명하고 해석 가능하며 과학적으로 의미 있는** AI 시스템을 개발하는 것입니다."
+          }
+        ]
+      },
+      {
+        "icon": "disease",
+        "title": "질병 예측",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "기계 학습은 임상, 유전체, 검사, 환경, 인구통계 변수 사이의 복잡한 관계를 식별할 수 있습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 다음과 관련된 연구를 지원할 수 있는 예측 접근법을 개발합니다:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "질병 위험 예측",
+              "질병 분류",
+              "질병 진행",
+              "환자 위험 층화",
+              "임상 결과 예측"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "이러한 모델은 연구자가 질병 패턴을 더 잘 이해하고 환자 결과와 관련된 변수를 식별하는 데 도움을 줄 수 있습니다."
+          }
+        ]
+      },
+      {
+        "icon": "biomarker",
+        "title": "바이오마커 발굴",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "바이오마커는 질병 발견, 환자 층화, 신약 개발, 정밀 의학에서 점점 더 중요해지고 있습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**기계 학습, 생물통계학, 생물정보학, 설명 가능한 AI**를 결합하여 다음 분야에서 잠재적 바이오마커를 탐색합니다:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "유전체 데이터",
+              "유전자 발현 데이터",
+              "단백체 데이터",
+              "검사실 측정값",
+              "임상적 특성",
+              "멀티오믹스 데이터셋"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "AI는 연구자가 수천에서 수백만 개의 후보 특성 가운데 잠재적으로 중요한 생물학적 변수의 우선순위를 정하도록 도울 수 있습니다."
+          }
+        ]
+      },
+      {
+        "icon": "drug",
+        "title": "신약 개발 & 약물 반응 예측",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "인공지능은 신약 발견과 개발의 전 과정에 걸쳐 새로운 기회를 만들어 내고 있습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 AI를 활용해 다음을 지원할 수 있는 생물학적, 분자적, 실험적, 임상적 정보를 분석합니다:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "치료 표적 발굴",
+              "후보 우선순위 결정",
+              "분자 분석",
+              "약물 반응 예측",
+              "독성 모델링",
+              "환자 층화",
+              "약물 재창출 연구"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "예측 기계 학습을 생성적 AI 및 에이전틱 AI와 결합하면 실험 데이터와 과학 지식을 연결하는 더 지능적인 연구 워크플로를 만들 수 있습니다."
+          }
+        ]
+      },
+      {
+        "icon": "precision",
+        "title": "정밀 의학",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "정밀 의학은 모든 환자군을 동일하게 취급하는 대신 환자 간의 차이를 이해하는 것을 필요로 합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "당사의 AI 접근법은 다음을 통합할 수 있습니다:"
+          },
+          {
+            "type": "highlight",
+            "text": "유전체학 + 바이오마커 + 임상 데이터 + 검사실 데이터 + 환자 특성"
+          },
+          {
+            "type": "paragraph",
+            "text": "환자 층화, 질병 위험, 치료 반응, 개인 맞춤 의학에 관한 연구를 지원합니다."
+          },
+          {
+            "type": "note",
+            "text": "목표는 복잡한 환자 데이터를 보다 개인화된 헬스케어 접근법을 발전시킬 수 있는 인사이트로 전환하는 것입니다."
+          }
+        ]
+      },
+      {
+        "icon": "genai",
+        "title": "과학 인텔리전스를 위한 생성적 AI",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "예측 모델은 다음과 같은 질문에 답합니다:"
+          },
+          {
+            "type": "highlight",
+            "text": "\"앞으로 무슨 일이 일어날 가능성이 높은가?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "생성적 AI는 또 다른 중요한 질문에 답하는 데 도움을 줄 수 있습니다:"
+          },
+          {
+            "type": "highlight",
+            "text": "\"우리의 지식은 이에 대해 무엇을 말해 주는가?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 예측 모델을 **대형 언어 모델 및 생성적 AI**와 결합하여 자연어로 과학 정보와 상호 작용할 수 있는 지능형 시스템을 구축합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "적용 분야:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "과학 연구 어시스턴트",
+              "생의학 지식 어시스턴트",
+              "문헌 검토 자동화",
+              "연구 요약",
+              "임상 정보 추출",
+              "과학 질의응답",
+              "지능형 문서 분석"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "이를 통해 과학자는 복잡한 연구 정보와 더 자연스럽게 상호 작용하고, 대규모 문서를 검색하고 분석하는 데 드는 시간을 줄일 수 있습니다."
+          }
+        ]
+      },
+      {
+        "icon": "rag",
+        "title": "검색 증강 생성",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "대형 언어 모델만으로 조직의 모든 전문 과학 지식을 담고 있을 것이라고 기대해서는 안 됩니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 **검색 증강 생성(RAG)**을 활용해 생성적 AI 시스템을 신뢰할 수 있는 조직 정보 및 과학 정보와 연결합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "RAG 시스템은 다음과 같은 곳에서 관련 정보를 검색할 수 있습니다:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "과학 출판물",
+              "연구 문서",
+              "임상 지식",
+              "내부 데이터베이스",
+              "실험 결과",
+              "생의학 데이터셋",
+              "기업 지식 저장소"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "검색된 정보는 AI 시스템에 추가 맥락을 제공하여 관련 출처에 근거한 응답을 생성하도록 돕습니다."
+          }
+        ]
+      },
+      {
+        "icon": "agent",
+        "title": "지능형 자동화를 위한 에이전틱 AI",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "AI의 다음 진화는 개별 기계 학습 모델과 독립형 챗봇을 넘어섭니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**에이전틱 AI**는 전문화된 AI 구성 요소가 협업하고, 도구를 사용하고, 지식에 접근하고, 결과를 평가하며, 여러 단계로 이루어진 워크플로를 실행할 수 있게 합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 전문 에이전트가 각기 다른 역할을 수행하는 과학 및 헬스케어 애플리케이션용 에이전틱 AI 아키텍처를 개발합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "예를 들어:"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "데이터 에이전트",
+              "생물통계 에이전트",
+              "기계 학습 에이전트",
+              "과학 지식 에이전트",
+              "검증 에이전트",
+              "인간 검토"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "각 구성 요소는 특정 역할에 집중하고, 전체 시스템은 워크플로 전체를 조율합니다."
+          },
+          {
+            "type": "note",
+            "text": "이러한 접근 방식은 하나의 모놀리식 AI 애플리케이션보다 더 뛰어난 **모듈성, 확장성, 설명 가능성, 유지 보수성, 통제력**을 제공할 수 있습니다."
+          }
+        ]
+      },
+      {
+        "icon": "layers",
+        "title": "전통적인 기계 학습을 넘어서",
+        "blocks": [
+          {
+            "type": "highlight",
+            "text": "기계 학습 + 생성적 AI + RAG + 에이전틱 AI"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 기계 학습과 생성적 AI를 경쟁 관계의 기술로 보지 않습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "두 기술은 서로 다른 문제를 해결하며, 적절히 통합될 때 훨씬 더 강력해질 수 있습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "최신 BioGenAI 워크플로는 다음과 같은 모습일 수 있습니다:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "생물학 & 임상 데이터",
+              "생물통계 분석",
+              "기계 학습 예측",
+              "설명 가능한 AI",
+              "과학 지식 검색(RAG)",
+              "생성적 AI 추론",
+              "에이전틱 AI 검증 & 워크플로 자동화",
+              "인간의 과학적 검토"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "이 아키텍처는 기계 학습의 예측 역량을 최신 AI의 지식, 자연어 상호 작용, 오케스트레이션, 자동화 역량과 결합합니다."
+          }
+        ]
+      },
+      {
+        "icon": "lifecycle",
+        "title": "데이터에서 프로덕션 AI까지",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "당사의 업무는 AI 수명 주기 전체를 아우릅니다:"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "과학적 질문",
+              "데이터 엔지니어링",
+              "생물통계학",
+              "기계 학습",
+              "검증",
+              "설명 가능성",
+              "생성적 AI",
+              "에이전틱 AI",
+              "배포",
+              "모니터링"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "모든 솔루션은 알고리즘이 아니라 문제에서 시작합니다."
+          },
+          {
+            "type": "note",
+            "text": "과학적 또는 비즈니스 목표를 평가하고, 가용 데이터를 파악하고, 적합한 방법론을 선정하고, 모델을 개발 및 검증하며, AI를 조직의 기존 워크플로에 책임감 있게 통합하는 방법을 결정합니다."
+          }
+        ]
+      },
+      {
+        "icon": "shield",
+        "title": "책임 있고 인간 중심적인 AI",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "헬스케어와 생명공학 분야에서는 더 높은 수준의 AI 개발 기준이 요구됩니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 첨단 AI가 과학적 전문성과 책임 있는 인간의 의사 결정을 대체하는 것이 아니라 지원해야 한다고 믿습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "당사의 접근 방식이 중시하는 것:"
+          },
+          {
+            "type": "highlight",
+            "text": "과학적 엄밀성 • 설명 가능성 • 검증 • 데이터 품질 • 개인정보 보호 • 보안 • 인간의 감독 • 책임 있는 AI"
+          },
+          {
+            "type": "note",
+            "text": "목표는 단순히 더 정교한 알고리즘을 만드는 것이 아닙니다. **과학자, 연구자, 의료 전문가, 조직이 이해하고 책임감 있게 사용할 수 있는 AI 시스템**을 만드는 것입니다."
+          }
+        ]
+      }
+    ]
+  },
+  "services": {
+    "title": "서비스",
+    "bgImage": "/assets/img/capabilities-bg.png",
+    "lead": "왜 BioGenAI 서비스를 선택해야 할까요?",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "많은 기술 기업이 소프트웨어를 이해합니다. 일부는 인공지능을 이해합니다. 또 다른 기업은 과학 분석을 전문으로 합니다."
+      },
+      {
+        "type": "paragraph",
+        "text": "**BioGenAI는 이러한 분야를 하나로 통합합니다.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "당사의 전문 분야:"
+      },
+      {
+        "type": "highlight",
+        "text": "AI + 기계 학습 + 생성적 AI + 에이전틱 AI + 생물통계학 + 생물정보학 + 계산 생물학 + 데이터 엔지니어링 + 소프트웨어 엔지니어링 + 헬스케어"
+      },
+      {
+        "type": "paragraph",
+        "text": "이러한 결합을 통해 우리는 **과학적 과제와 이를 해결하는 데 필요한 기술을 모두 이해할 수 있습니다.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "우리는 단순히 AI 기술을 제공하는 데 그치지 않습니다. 고객과 함께 그들의 데이터, 워크플로, 목표, 사용자를 중심으로 설계된 지능적이고 과학적 근거를 갖춘 솔루션을 구축합니다."
+      }
+    ],
+    "carouselLabel": "서비스",
+    "items": [
+      {
+        "icon": "strategy",
+        "title": "AI 전략 & 컨설팅",
+        "tagline": "AI 기회를 실용적인 솔루션으로 전환하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "성공적인 AI 도입은 해결해야 할 올바른 문제를 찾는 것에서 시작합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 과학, 기술, 비즈니스 팀과 협력하여 기회를 평가하고, 요구 사항을 정의하고, 적합한 기술을 선정하며, 실용적인 AI 도입 전략을 수립합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**서비스 항목**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "AI 전략 & 로드맵 수립",
+              "AI 도입 준비도 평가",
+              "AI 활용 사례 발굴",
+              "기술 타당성 조사",
+              "AI 아키텍처 설계",
+              "기술 평가 & 선정",
+              "개념 증명(PoC) 개발",
+              "책임 있는 AI 계획"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "당사의 목표는 고객이 의미 있는 **과학적, 운영적, 비즈니스 가치**를 제공하는 AI 이니셔티브에 투자하도록 돕는 것입니다."
+          }
+        ]
+      },
+      {
+        "icon": "ml",
+        "title": "기계 학습 & 예측 AI 개발",
+        "tagline": "데이터에서 인텔리전스를 창출하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 복잡한 생물학, 임상, 과학 및 헬스케어 데이터셋을 위한 기계 학습 및 딥 러닝 시스템을 설계하고 개발합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**역량**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "분류",
+              "회귀",
+              "군집화",
+              "앙상블 학습",
+              "딥 러닝",
+              "자연어 처리",
+              "컴퓨터 비전",
+              "예측 분석",
+              "설명 가능한 AI"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "적용 분야에는 **질병 예측, 환자 층화, 바이오마커 식별, 약물 반응 예측, 생물학적 서열 분류, 임상 결과 예측, 헬스케어 분석**이 포함될 수 있습니다."
+          },
+          {
+            "type": "note",
+            "text": "당사 서비스는 모델 개발을 넘어 특성 공학, 모델 평가, 설명 가능성, 검증, 배포, 모니터링까지 포함합니다."
+          }
+        ]
+      },
+      {
+        "icon": "genai",
+        "title": "생성적 AI & LLM 개발",
+        "tagline": "과학 지식을 지능형 애플리케이션으로 전환하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 생명공학, 헬스케어 및 과학 기관을 위한 맞춤형 **생성적 AI 및 대형 언어 모델 애플리케이션**을 개발합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "최신 언어 모델을 조직 지식, 과학 문헌, 데이터베이스, 기존 애플리케이션과 연결하여 특정 워크플로에 맞춘 지능형 시스템을 만듭니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**서비스 항목**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "생성적 AI 애플리케이션",
+              "과학 AI 어시스턴트",
+              "헬스케어 AI 어시스턴트",
+              "LLM 통합",
+              "지능형 문서 처리",
+              "과학 질의응답",
+              "임상 정보 추출",
+              "프롬프트 엔지니어링",
+              "모델 평가",
+              "LLM 애플리케이션 개발"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "적절한 수준의 **정확성, 검증, 보안, 인간의 감독**을 유지하면서 지식 접근성을 높이는 AI 애플리케이션을 만드는 데 집중합니다."
+          }
+        ]
+      },
+      {
+        "icon": "rag",
+        "title": "RAG & 과학 지식 시스템",
+        "tagline": "AI를 신뢰할 수 있는 과학 지식과 연결하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "대형 언어 모델은 조직의 신뢰할 수 있는 정보에 접근할 수 있을 때 훨씬 더 유용해집니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 AI 모델을 과학 출판물, 내부 문서, 데이터베이스, 임상 정보 및 기업 지식과 연결하는 **검색 증강 생성(RAG)** 시스템을 설계합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**RAG 역량**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "시맨틱 검색",
+              "벡터 데이터베이스",
+              "하이브리드 RAG",
+              "구조화 RAG",
+              "Text-to-SQL",
+              "지식 그래프 통합",
+              "과학 문서 검색",
+              "기업 지식 어시스턴트",
+              "RAG 평가 & 검증"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "이러한 시스템을 통해 연구자와 전문가는 자연어로 질문하고 관련 조직 정보나 과학 정보에 근거한 답변을 받을 수 있습니다."
+          }
+        ]
+      },
+      {
+        "icon": "agent",
+        "title": "에이전틱 AI 개발",
+        "tagline": "추론하고 협업하며 행동하는 지능형 시스템을 구축하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 전문 AI 에이전트를 조율하고, 도구와 데이터에 접근하고, 워크플로를 실행하고, 결과를 평가하며, 인간 전문가와 협업할 수 있는 **에이전틱 AI 시스템**을 개발합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "멀티 에이전트 아키텍처는 단일 AI 모델에 의존하는 대신 복잡한 문제를 전문 에이전트에게 나누어 맡길 수 있습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "과학 워크플로에는 다음이 포함될 수 있습니다:"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "데이터 에이전트",
+              "생물정보학 에이전트",
+              "기계 학습 에이전트",
+              "연구 에이전트",
+              "검증 에이전트",
+              "인간 검토"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "**서비스 항목**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "AI 에이전트 개발",
+              "멀티 에이전트 아키텍처",
+              "에이전틱 워크플로 설계",
+              "도구 활용 AI 에이전트",
+              "과학 연구 에이전트",
+              "헬스케어 워크플로 에이전트",
+              "휴먼 인 더 루프 시스템",
+              "에이전트 검증 & 모니터링"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "에이전틱 AI는 중요한 의사 결정 지점에서 인간의 감독을 유지하면서 정교한 워크플로를 자동화하는 데 도움을 줄 수 있습니다."
+          }
+        ]
+      },
+      {
+        "icon": "genomics",
+        "title": "생물정보학 & 계산 생물학",
+        "tagline": "생물학 데이터를 과학 지식으로 전환하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 복잡한 생물학적 정보를 분석하고 해석하기 위한 계산 전문성을 제공합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**전문 분야**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "유전체학",
+              "DNA/RNA 서열 분석",
+              "전사체학",
+              "단백체학",
+              "단백질 서열 분석",
+              "멀티오믹스",
+              "바이오마커 발굴",
+              "생물학 데이터 마이닝",
+              "계산 모델링"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "**생물정보학을 기계 학습 및 최신 AI와 통합**하여 연구자가 패턴을 식별하고, 생물학적 서열을 분류하고, 바이오마커를 조사하며, 고차원 데이터셋에서 의미 있는 지식을 추출하도록 돕습니다."
+          }
+        ]
+      },
+      {
+        "icon": "stats",
+        "title": "생물통계학 & 고급 분석",
+        "tagline": "지능적 의사 결정을 뒷받침하는 과학적 엄밀성",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "AI 모델은 탄탄한 통계 방법론의 뒷받침을 받을 때 가장 강력합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 조직이 데이터를 이해하고, 가설을 검증하고, 불확실성을 평가하며, 과학적으로 타당한 분석 워크플로를 개발할 수 있도록 생물통계 및 고급 분석 서비스를 제공합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**서비스 항목**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "탐색적 데이터 분석",
+              "통계 모델링",
+              "실험 설계",
+              "예측 모델링",
+              "생존 분석",
+              "특성 분석",
+              "임상 & 생의학 분석",
+              "모델 성능 평가"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "**생물통계학 + 기계 학습 + AI**를 결합하여 기술적으로 앞서면서도 과학적으로 의미 있는 분석 솔루션을 만듭니다."
+          }
+        ]
+      },
+      {
+        "icon": "data",
+        "title": "AI & 생명과학을 위한 데이터 엔지니어링",
+        "tagline": "지능형 시스템을 위한 데이터 기반을 구축하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "AI의 신뢰성은 그 바탕이 되는 데이터의 신뢰성을 넘어설 수 없습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 생물학, 임상, 연구 및 운영 정보를 분석과 AI 애플리케이션에 활용할 수 있도록 준비하는 데이터 아키텍처와 엔지니어링 파이프라인을 설계합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**서비스 항목**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "데이터 엔지니어링",
+              "ETL/ELT 파이프라인",
+              "데이터 통합",
+              "데이터 정제 & 변환",
+              "데이터 웨어하우징",
+              "데이터 레이크",
+              "데이터베이스 개발",
+              "API 개발",
+              "클라우드 데이터 플랫폼",
+              "AI 활용이 가능한 데이터 파이프라인"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "조직이 분산된 데이터셋에서 통합되고 신뢰할 수 있으며 확장 가능한 데이터 환경으로 나아가도록 돕습니다."
+          }
+        ]
+      },
+      {
+        "icon": "hl7",
+        "title": "헬스케어 데이터 통합",
+        "tagline": "임상 시스템과 지능형 애플리케이션을 연결하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "헬스케어 AI는 임상 시스템, 데이터베이스, API, 기업 애플리케이션 간의 통합을 필요로 하는 경우가 많습니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 조직이 기술 환경 전반에서 데이터를 안전하게 연결할 수 있도록 헬스케어 상호 운용성 및 통합 서비스를 제공합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**역량**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "HL7 통합",
+              "FHIR 통합",
+              "EHR/EMR 통합",
+              "헬스케어 API",
+              "임상 데이터 파이프라인",
+              "데이터베이스 통합",
+              "헬스케어 데이터 마이그레이션",
+              "임상 데이터 변환"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "이러한 역량은 분석, AI 어시스턴트, 예측 모델, 지능형 헬스케어 워크플로에 필요한 데이터 기반을 제공합니다."
+          }
+        ]
+      },
+      {
+        "icon": "code",
+        "title": "과학 소프트웨어 개발",
+        "tagline": "과학적 아이디어를 프로덕션 애플리케이션으로 전환하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "연구 모델과 프로토타입은 실제로 사용할 수 있는 애플리케이션으로 전환될 때 비로소 가치를 창출합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 연구 개념과 AI 모델을 확장 가능한 애플리케이션으로 전환하는 맞춤형 과학 소프트웨어 엔지니어링을 제공합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**개발 서비스**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "AI 애플리케이션",
+              "과학 웹 애플리케이션",
+              "연구 플랫폼",
+              "데이터 분석 애플리케이션",
+              "임상 애플리케이션",
+              "대시보드 & 시각화",
+              "백엔드 시스템",
+              "API & 마이크로서비스",
+              "데이터베이스 애플리케이션"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "당사의 소프트웨어 엔지니어링 접근 방식은 과학적 요구 사항과 최신 개발 방식을 결합하여 프로젝트를 **프로토타입에서 프로덕션까지** 이끕니다."
+          }
+        ]
+      },
+      {
+        "icon": "cloud",
+        "title": "클라우드 AI, MLOps & 배포",
+        "tagline": "AI를 실험 단계에서 프로덕션으로",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "성공적인 모델을 개발하는 것은 AI 수명 주기의 일부에 불과합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 조직이 프로덕션 환경에서 AI 솔루션을 배포, 모니터링, 유지 관리 및 확장할 수 있도록 지원합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**서비스 항목**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "클라우드 AI 아키텍처",
+              "모델 배포",
+              "MLOps",
+              "AI/ML 파이프라인",
+              "컨테이너화",
+              "API 배포",
+              "CI/CD",
+              "성능 모니터링",
+              "모델 버전 관리",
+              "지속적 개선"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "기업용 AI 워크로드를 위해 설계된 최신 클라우드 환경과 확장 가능한 아키텍처를 지원합니다."
+          }
+        ]
+      },
+      {
+        "icon": "training",
+        "title": "AI 교육 & 지식 이전",
+        "tagline": "조직 내부에 AI 전문성을 구축하세요",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "기술은 팀이 이를 효과적으로 활용하는 방법을 이해할 때 더 큰 가치를 창출합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 과학자, 연구자, 개발자, 데이터 전문가, 기술 리더 및 AI를 도입하는 조직을 위한 맞춤형 기술 교육 및 지식 이전 프로그램을 제공합니다."
+          },
+          {
+            "type": "paragraph",
+            "text": "**교육 분야**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "인공지능",
+              "기계 학습",
+              "생성적 AI",
+              "대형 언어 모델",
+              "RAG",
+              "에이전틱 AI",
+              "Python",
+              "데이터 과학",
+              "생물정보학",
+              "책임 있는 AI"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "교육은 조직의 기술, 데이터셋, 워크플로, 비즈니스 목표에 맞춰 조정할 수 있습니다."
+          }
+        ]
+      },
+      {
+        "icon": "lifecycle",
+        "title": "엔드 투 엔드 서비스 모델",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI는 이니셔티브 전체를 지원하거나 특정 단계에서 전문 역량을 제공할 수 있습니다."
+          },
+          {
+            "type": "stages",
+            "items": [
+              {
+                "name": "발견",
+                "text": "과학적 또는 비즈니스 과제를 이해하고 AI가 가치를 창출할 수 있는 지점을 파악합니다.",
+                "flow": [
+                  "전략",
+                  "요구 사항",
+                  "데이터 평가",
+                  "타당성"
+                ]
+              },
+              {
+                "name": "개발",
+                "text": "적합한 과학적·기술적 솔루션을 설계하고 구축합니다.",
+                "flow": [
+                  "데이터 엔지니어링",
+                  "생물통계학",
+                  "생물정보학",
+                  "기계 학습",
+                  "생성적 AI",
+                  "에이전틱 AI"
+                ]
+              },
+              {
+                "name": "검증",
+                "text": "솔루션이 의도한 목적에 맞게 안정적으로 작동하는지 평가합니다.",
+                "flow": [
+                  "테스트",
+                  "모델 평가",
+                  "설명 가능성",
+                  "AI 검증",
+                  "인간 검토"
+                ]
+              },
+              {
+                "name": "배포",
+                "text": "프로토타입을 확장 가능한 애플리케이션으로 전환합니다.",
+                "flow": [
+                  "소프트웨어 엔지니어링",
+                  "클라우드",
+                  "API",
+                  "MLOps",
+                  "통합"
+                ]
+              },
+              {
+                "name": "개선",
+                "text": "요구 사항, 데이터, AI 기술이 발전함에 따라 시스템을 지속적으로 모니터링하고 개선합니다.",
+                "flow": [
+                  "모니터링",
+                  "최적화",
+                  "모델 업데이트",
+                  "지속적 혁신"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "principles": {
+    "title": "비전, 미션 및 철학",
+    "bgImage": "/assets/img/what-drives-us-bg.png",
+    "lead": "우리의 원동력",
+    "items": [
+      {
+        "icon": "vision",
+        "title": "비전",
+        "text": "지능적이고 개인화된 GenAI 솔루션을 제공하여 헬스케어 및 생명 과학을 혁신하고, 삶을 변화시키는 결정을 내릴 수 있도록 합니다."
+      },
+      {
+        "icon": "mission",
+        "title": "미션",
+        "text": "정밀 의학과 책임 있는 GenAI 솔루션을 연결하여 개인화된 헬스케어를 제공하고 생명 과학을 발전시킵니다."
+      },
+      {
+        "icon": "philosophy",
+        "title": "철학",
+        "text": "우리는 인간 중심의 윤리적 GenAI를 구축하여 치료를 개인화하고, 결정을 지원하며, 헬스케어 및 생명 과학을 함께 변화시키기 위해 협업을 촉진합니다."
+      }
+    ]
+  },
+  "research": {
+    "title": "연구",
+    "bgImage": "/assets/img/research-bg.png",
+    "lead": "BioGenAI Research의 차별점은 다학제적 접근 방식입니다.",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "**AI 혁신을 생물학, 임상, 통계 지식과 연결**하여 복잡한 문제를 과학적 관점과 공학적 관점 모두에서 탐구합니다."
+      },
+      {
+        "type": "paragraph",
+        "text": "당사 연구의 초점:"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "**응용 과학 혁신** — 생명공학, 헬스케어, 생명과학 분야의 실제 문제를 해결하기 위해 설계된 연구.",
+          "**첨단 AI 기술** — 기계 학습, 딥 러닝, 생성적 AI, LLM, RAG, 에이전틱 AI, 멀티모달 AI.",
+          "**생명과학 전문성** — 생물정보학, 유전체학, 계산 생물학, 생물통계학, 정밀 의학, 신약 개발.",
+          "**연구에서 솔루션으로** — 연구 개념을 프로토타입, 지능형 애플리케이션, 프로덕션 수준의 AI 솔루션으로 전환.",
+          "**과학적 엄밀성 & 검증** — 모델, 방법론, 한계, 설명 가능성 및 재현성 평가.",
+          "**책임 있는 AI** — 투명성, 개인정보 보호, 보안, 인간의 감독, 책임 있는 과학적 활용 지원."
+        ]
+      }
+    ],
+    "series": {
+      "icon": "research",
+      "title": "Artificial Intelligence Applications in Biostatistics, Bioinformatics & Computational Biology",
+      "url": "https://ernest-bonat.medium.com/machine-learning-applications-in-genomics-life-sciences-by-ernest-bonat-ph-d-83598e67ccbc",
+      "tagline": "Ernest Bonat, Ph.D.의 연구 시리즈",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "당사의 대표 연구 시리즈인 **생물통계학, 생물정보학 및 계산 생물학에서의 인공지능 응용**은 헬스케어와 생명과학 전반에서 AI의 발전과 실제 적용을 살펴봅니다."
+        },
+        {
+          "type": "paragraph",
+          "text": "이 연구는 **기계 학습, 대형 언어 모델, RAG, 생성적 AI, 에이전틱 AI, 생물학 파운데이션 모델, 멀티모달 AI, 고급 계산 생물학** 등의 기술이 과학적 발견과 헬스케어를 어떻게 변화시키고 있는지 탐구합니다. 이 시리즈는 2018년에 처음 발표되었으며 2026년 6월에 업데이트되었습니다."
+        }
+      ]
+    },
+    "papersHeading": "발표된 연구 & 기술 논문",
+    "papers": [
+      {
+        "title": "“Developing and Deploying Hybrid AI Clinical Reasoning Systems”",
+        "url": "https://ernest-bonat.medium.com/developing-and-deploying-hybrid-ai-clinical-reasoning-systems-d5afffb56583",
+        "credit": "Ernest Bonat, Ph.D., Apr 22, 2026."
+      },
+      {
+        "title": "“Machine Learning Classification of Structural Protein Sequences for Drug Discovery”",
+        "url": "https://ernest-bonat.medium.com/machine-learning-classification-of-structural-protein-sequences-for-drug-discovery-48d7057e43b0",
+        "credit": "Paul London, M.S., Ernest Bonat, Ph.D., Jan 23, 2026."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 1: The Architecture)”",
+        "url": "https://medium.com/@kltejas5/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-1-the-4014f82ed815",
+        "credit": "Tejas Kumar Leelavathi, MS CS; Suyash Sreekumar, MS CS, Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 2: Text Embeddings)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-retrieval-augmented-generation-ff4e296e00b6",
+        "credit": "Suyash Sreekumar, MS CS · Tejas Kumar Leelavathi, MS CS · Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 3: Vector Databases and Retrieval)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-3-vector-af9cbc9515b5",
+        "credit": "Suyash Sreekumar, MS CS; Tejas Kumar Leelavathi, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 4: Prompt Engineering)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-4-prompt-b182c03224ef",
+        "credit": "Suyash Sreekumar, MS CS; Tejas Kumar Leelavathi, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 5: Evaluation with RAGAS)”",
+        "url": "https://medium.com/@kltejas5/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-5-c6fbde04a91a",
+        "credit": "Tejas Kumar Leelavathi, MS CS.; Suyash Sreekumar, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“Talking to Macromolecules: A GenAI Chatbot Assistant for Bioinformatics and Computational Biology”",
+        "url": "https://ernest-bonat.medium.com/talking-to-macromolecules-a-genai-chatbot-assistant-for-bioinformatics-and-computational-biology-3f437c566c9d",
+        "credit": "Ernest Bonat, Ph.D.· Chad Turner. May 24, 2025."
+      },
+      {
+        "title": "“From Data to Diagnostics: Advanced GenAI Solutions for Disease Prediction”",
+        "url": "https://ernest-bonat.medium.com/from-data-to-diagnostics-advanced-genai-solutions-for-disease-prediction-5aefa726f499",
+        "credit": "Ernest Bonat, Ph.D., Chad Turner. Apr 9, 2025."
+      },
+      {
+        "title": "“Advanced Paternity DNA Sequence Classification Using Dynamic Programming and Machine Learning Algorithms. Part 2”",
+        "url": "https://ernest-bonat.medium.com/advanced-paternity-dna-sequence-classification-using-dynamic-programming-and-machine-learning-889622345316",
+        "credit": "Ernest Bonat, Ph.D., Mohamed Abdulaziz Eisa, B.Sc. AI, Jan 19, 2025."
+      },
+      {
+        "title": "“Advanced Synthetic DNA Sequence Generation and Preprocessing for Natural Language Processing”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-synthetic-sequence-generation-and-preprocessing-for-natural-language-processing-7a06a051b3c1",
+        "credit": "Ernest Bonat, Ph.D., Jan 13, 2025."
+      },
+      {
+        "title": "“Using Machine Learning Models for Breast Cancer Diagnosis — A complete Machine Learning Project Workflow for Life Sciences”",
+        "url": "https://ernest-bonat.medium.com/using-machine-learning-models-for-breast-cancer-diagnosis-a-complete-machine-learning-project-8af316843a8e",
+        "credit": "Ernest Bonat, Ph.D., Chad Turner, Nov 9, 2024."
+      },
+      {
+        "title": "“Advanced Paternity DNA Sequence Classification Using Dynamic Programming and Machine Learning Algorithms. Part 1”",
+        "url": "https://ernest-bonat.medium.com/advanced-paternity-dna-sequence-classification-using-dynamic-programming-and-machine-learning-bb84c1470883",
+        "credit": "Ernest Bonat, Ph.D., Mohamed Abdulaziz Eisa, B.Sc. AI, Sep 12, 2024."
+      },
+      {
+        "title": "“Q & A ChatBot — A Generative AI Application Using Large Language Models”",
+        "url": "https://medium.com/@pankaja.ambalgi/ce4119f70c2f",
+        "credit": "Pankaja Ambalgi, M.S., Ernest Bonat, Ph.D., Jul/31/2024."
+      },
+      {
+        "title": "“Apply Machine Learning Algorithms for Classification Drug Discovery Data”",
+        "url": "https://ernest-bonat.medium.com/apply-machine-learning-algorithms-for-classification-drug-discovery-data-a37c71416414",
+        "credit": "Ernest Bonat, Ph.D., Apr 27, 2024."
+      },
+      {
+        "title": "“DNA Sequences Preprocessing Using PySpark Library”",
+        "url": "https://ernest-bonat.medium.com/dna-sequences-preprocessing-using-pyspark-library-029146dad65e",
+        "credit": "Ernest Bonat, Ph.D., Feb 24, 2024."
+      },
+      {
+        "title": "“ETL Package Development with 3-Tier Architecture for Data Engineering”",
+        "url": "https://ernest-bonat.medium.com/elt-package-development-with-3-tier-architecture-for-data-engineering-6e212330fe61",
+        "credit": "Ernest Bonat, Ph.D., Jan 23, 2024."
+      },
+      {
+        "title": "“Advanced DNA Sequence Text Classification Using Natural Language Processing”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-sequence-text-classification-using-natural-language-processing-8860c3c05692",
+        "credit": "Ernest Bonat, Ph.D., Dec 22, 2023."
+      },
+      {
+        "title": "“Fast DNA Sequence Data Loading — List vs. NumPy Array”",
+        "url": "https://ernest-bonat.medium.com/fast-dna-sequence-data-loading-list-vs-numpy-array-f106346179f0",
+        "credit": "Ernest Bonat, Ph.D., Aug 9, 2023."
+      },
+      {
+        "title": "“DNA Sequence String Conversion to Label Encoder for Machine Learning Algorithms”",
+        "url": "https://ernest-bonat.medium.com/dna-sequence-string-conversion-to-label-encoder-for-machine-learning-algorithms-8c3dac20437a",
+        "credit": "Ernest Bonat, Ph.D., April 18, 2023."
+      },
+      {
+        "title": "“Advanced DNA Sequences Preprocessing for Deep Learning Networks”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-sequences-preprocessing-for-deep-learning-networks-9bf294c19d08",
+        "credit": "Ernest Bonat, Ph.D., Mar 29, 2023."
+      },
+      {
+        "title": "“Building Machine Learning Clustering Models for Gene Expression RNA-Seq Data”",
+        "url": "https://ernest-bonat.medium.com/building-machine-learning-clustering-models-for-gene-expression-rna-seq-data-d0e5af10416d",
+        "credit": "Ernest Bonat, Ph.D., Dec 28, 2022."
+      },
+      {
+        "title": "“RNA-Seq Gene Expression Classification Using Machine Learning Algorithms”",
+        "url": "https://ernest-bonat.medium.com/rna-seq-gene-expression-classification-using-machine-learning-algorithms-de862e60bfd0",
+        "credit": "Ernest Bonat, Ph.D., Aug 6, 2022."
+      },
+      {
+        "title": "“Web Deployment of Genomics Machine Learning Models Using Flask Web Framework”",
+        "url": "https://ernest-bonat.medium.com/web-deployment-of-genomics-machine-learning-models-using-flask-web-framework-25db0526bca5",
+        "credit": "Ernest Bonat, Ph.D., June 18, 2022."
+      },
+      {
+        "title": "“Apply Machine Learning Algorithms for Genomics Data Classification”",
+        "url": "https://ernest-bonat.medium.com/apply-machine-learning-algorithms-for-genomics-data-classification-132972933723",
+        "credit": "Ernest Bonat, Ph.D., Bishes Rayamajhi, MS. February 03, 2021."
+      },
+      {
+        "title": "“Melanoma Skin Binary Image Classification using XGBoost Algorithm”",
+        "url": "https://medium.com/@tylereyarnell/melanoma-skin-binary-image-classification-using-xgboost-algorithm-f747c1338511",
+        "credit": "Tyler Yarnell, Ernest Bonat, Ph.D. April 10, 2019."
+      },
+      {
+        "title": "“Using C# to call Python RESTful API Web Services with Machine Learning Models”",
+        "url": "https://ernest-bonat.medium.com/using-c-to-call-python-restful-api-web-services-with-machine-learning-models-6d1af4b7787e",
+        "credit": "Ernest Bonat, Ph.D. Jan 24, 2018."
+      },
+      {
+        "title": "“Using C# to run Python Scripts with Machine Learning Models”",
+        "url": "https://medium.com/@ernest.bonat/using-c-to-run-python-scripts-with-machine-learning-models-a82cff74b027",
+        "credit": "Ernest Bonat, Ph.D. July 24, 2018."
+      },
+      {
+        "title": "“Refactoring Python Code for Machine Learning Projects. Python “Spaghetti Code” Everywhere!”",
+        "url": "https://ernest-bonat.medium.com/refactoring-python-code-for-machine-learning-projects-python-spaghetti-code-everywhere-daaa6c116bd1",
+        "credit": "Ernest Bonat, Ph.D., Jun 18, 2018."
+      }
+    ]
+  },
+  "news": {
+    "title": "뉴스 & 인사이트",
+    "bgImage": "/assets/img/news-bg.png",
+    "lead": "헬스케어 & 생명과학 분야의 AI 혁신 추진",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "BioGenAI Solutions의 최신 소식을 확인하세요. 회사 소식, AI 혁신, 연구 하이라이트, 업계 동향, 과학적 인사이트를 공유하며 신기술을 생명공학, 헬스케어, 생명과학의 실제 응용과 연결합니다."
+      },
+      {
+        "type": "paragraph",
+        "text": "회사 발표, 연구 하이라이트, AI 혁신, 업계 행사, 협력, 그리고 생명공학·헬스케어·생명과학을 변화시키는 신기술 등 **BioGenAI Solutions**의 최신 소식을 확인하세요."
+      },
+      {
+        "type": "paragraph",
+        "text": "**인공지능, 기계 학습, 생성적 AI, 에이전틱 AI, 생물정보학, 계산 생물학**이 과학적 발견과 정밀 의학의 미래를 어떻게 만들어 가고 있는지 살펴보세요."
+      },
+      {
+        "type": "paragraph",
+        "text": "당사 뉴스에서 다루는 주요 내용:"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "**회사 소식** — BioGenAI Solutions의 새로운 역량, 프로젝트, 협력 및 주요 성과에 관한 소식.",
+          "**AI & 기술** — 기계 학습, 딥 러닝, 생성적 AI, LLM, RAG, 에이전틱 AI 및 신기술 분야의 발전.",
+          "**연구 하이라이트** — AI와 생명과학 분야의 새로운 연구, 출판물, 실험 및 과학적 발견.",
+          "**헬스케어 & 생명과학** — 생명공학, 정밀 의학, 신약 개발, 생물정보학, 헬스케어 AI 분야의 주요 발전.",
+          "**행사 & 발표** — BioGenAI가 참여하는 컨퍼런스, 기술 발표, 워크숍, 밋업 및 교육 활동.",
+          "**파트너십 & 협력** — 생명공학, 제약, 헬스케어, 연구 및 기술 기관과의 새로운 기회와 협력."
+        ]
+      }
+    ],
+    "featuredHeading": "주요 뉴스",
+    "featuredTag": "Featured"
+  },
+  "partners": {
+    "title": "파트너",
+    "bgImage": "/assets/img/who-we-serve-bg.png",
+    "lead": "BioGenAI Solutions는 의미 있는 혁신이 협력을 통해 이루어진다고 믿습니다.",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "**과학적 전문성, 헬스케어 지식, 첨단 기술, 인공지능**을 결합한 조직과 협력하여 복잡한 과제를 해결하고 생명공학, 헬스케어, 생명과학 분야의 혁신을 가속화합니다."
+      }
+    ],
+    "focus": "당사 파트너십의 초점:",
+    "items": [
+      {
+        "icon": "biotech",
+        "title": "생명공학 & 제약 기업",
+        "text": "AI 기반 신약 개발, 바이오마커 연구, 유전체학, 정밀 의학, 예측 분석 분야에서 협력합니다."
+      },
+      {
+        "icon": "provider",
+        "title": "헬스케어 기관",
+        "text": "임상 데이터, 헬스케어 분석, 워크플로 자동화, 상호 운용성, 의사 결정 지원을 위한 지능형 솔루션을 개발합니다."
+      },
+      {
+        "icon": "research",
+        "title": "연구 & 학술 기관",
+        "text": "AI, 생물통계학, 생물정보학, 계산 생물학 및 새로운 과학 기술 분야의 공동 연구 추진."
+      },
+      {
+        "icon": "cloud",
+        "title": "AI & 기술 파트너",
+        "text": "클라우드 컴퓨팅, 기계 학습, 생성적 AI, RAG, 에이전틱 AI 및 데이터 기술을 결합하여 확장 가능한 솔루션을 구축합니다."
+      },
+      {
+        "icon": "data",
+        "title": "데이터 & 과학 파트너",
+        "text": "전문 데이터셋, 과학 지식, 분석 전문성을 연결하여 연구와 발견을 가속화합니다."
+      },
+      {
+        "icon": "partners",
+        "title": "혁신 & 전략 파트너",
+        "text": "혁신적인 아이디어를 실용적이고 책임 있으며 파급력 있는 AI 솔루션으로 전환하는 장기적인 관계를 구축합니다."
+      }
+    ],
+    "carouselLabel": "파트너 캐러셀 탐색",
+    "closing": "우리는 함께 과학을 발전시키고, 발견을 가속화하며, 차세대 지능형 헬스케어 및 생명과학 솔루션을 구축합니다.",
+    "button": "지금 BioGenAI Solutions에 문의하세요"
+  },
+  "about": {
+    "title": "회사 소개",
+    "bgImage": "/assets/img/about-bg.png",
+    "paragraphs": [
+      "BioGenAI Solutions는 책임감 있고 인간 중심의 혁신을 통해 헬스케어 및 생명 과학을 변화시키는 데 전념하는 전문 인공지능, 생물정보학 및 헬스케어 기술 컨설팅 회사입니다.",
+      "우리는 헬스케어 제공자, 생명공학 회사, 제약 조직, 연구 기관 및 대기업이 LLM, RAG, 에이전틱 AI, 기계 학습, 심층 학습, 데이터 엔지니어링, 생물정보학, 유전체학 및 HL7 상호운용성의 힘을 활용하여 발견을 가속화하고, 환자 결과를 개선하며, 복잡한 데이터에서 실행 가능한 통찰력을 얻도록 돕습니다."
+    ],
+    "founder": {
+      "initials": "EB",
+      "name": "어니스트 보낫, 박사",
+      "role": "창립자 및 책임자 — 데이터 과학 교수, 수석 AI 엔지니어, 생물정보학 과학자",
+      "bio": "25년 이상의 소프트웨어 엔지니어링 경험과 8년 이상의 고급 기계 학습, 생성적 AI, 에이전틱 AI, 생물통계학, 생물정보학 및 계산 생물학 솔루션 개발 경험을 보유하고 있습니다."
+    },
+    "stats": [
+      {
+        "value": "29+",
+        "label": "소프트웨어 엔지니어링 경력"
+      },
+      {
+        "value": "18+",
+        "label": "기계 학습 및 생성적 AI 경력"
+      },
+      {
+        "value": "20",
+        "label": "서비스 제공 산업"
+      },
+      {
+        "value": "24h",
+        "label": "응답 시간 약속"
+      }
+    ]
+  },
+  "contact": {
+    "title": "연락처",
+    "bgImage": "/assets/img/contact-bg.png",
+    "lead": "양식을 작성하시면 저희 팀이 24시간 이내에 연락드리겠습니다.",
+    "disclaimer": "BioGenAI Solutions에서는 귀하의 신뢰를 소중히 여기며 귀하의 정보의 기밀성과 보안을 유지하기 위해 최선을 다하고 있습니다. 저희 웹사이트를 통해 제출된 모든 정보는 귀하의 요청에 응답하고, 전문 컨설팅 서비스를 제공하며, 인공지능, 생물통계학, 생물정보학, 정밀 의학, 헬스케어 기술 및 생명 과학의 관련 발전에 대해 귀하에게 정보를 제공하는 데만 사용됩니다. 언제든지 커뮤니케이션을 구독 취소하실 수 있습니다. 데이터 보호 및 개인 정보 보호 관행에 대해 더 알아보시려면 저희 개인정보 보호정책을 검토해 주시기 바랍니다.",
+    "form": {
+      "honeypot": "사람이라면 이 항목을 입력하지 마세요:",
+      "firstName": "이름",
+      "lastName": "성",
+      "email": "이메일",
+      "jobTitle": "직책",
+      "company": "회사",
+      "interest": "관심 분야",
+      "comments": "댓글",
+      "interestPlaceholder": "옵션 선택",
+      "interestOptions": [
+        "기계 학습",
+        "데이터 엔지니어링",
+        "딥 러닝",
+        "생성적 AI",
+        "AI 에이전트",
+        "AI 기술",
+        "AI 자동화",
+        "생물정보학",
+        "생물통계학",
+        "계산 생물학",
+        "정밀 의학",
+        "약물 발견",
+        "헬스케어 통합",
+        "대형 언어 모델",
+        "검색 증강 생성",
+        "다중 에이전트 시스템",
+        "기타"
+      ],
+      "commentsPlaceholder": "프로젝트나 질문에 대해 말씀해 주세요…",
+      "recaptcha": "reCAPTCHA로 보호됨",
+      "submit": "제출",
+      "error": "제출하기 전에 필수 항목을 입력해 주세요.",
+      "success": "감사합니다 — 귀하의 메시지가 준비되었습니다. 24시간 이내에 응답하겠습니다."
+    }
+  },
+  "footer": {
+    "tagline": "정밀 의학과 헬스케어 혁신을 위한 고급의 확장 가능한 AI 및 생물정보학 솔루션.",
+    "exploreHeading": "탐색",
+    "companyHeading": "회사",
+    "legalHeading": "법적 고지",
+    "links": {
+      "solutions": "솔루션",
+      "services": "서비스",
+      "research": "연구",
+      "news": "뉴스",
+      "partners": "파트너",
+      "about": "회사 소개",
+      "principles": "비전 및 미션",
+      "contact": "연락처",
+      "legal": "법적 고지",
+      "privacy": "개인정보 보호정책",
+      "terms": "서비스 약관"
+    },
+    "copyright": "BioGenAI Solutions. 모든 권리 보유."
+  }
+}

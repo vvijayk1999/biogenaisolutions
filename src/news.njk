@@ -1,0 +1,29 @@
+---
+# One page per news article, from content/news/<slug>.md (English only).
+pagination:
+  data: site.news
+  size: 1
+  alias: article
+permalink: "/news/{{ article.slug }}/index.html"
+---
+{%- extends "base.njk" -%}
+{%- set lang = site.english.lang -%}
+{%- set c = site.english.c -%}
+{%- set newsMenu = site.english.news.menu -%}
+{%- set pageTitle = article.title + ' — BioGenAI Solutions' -%}
+{%- set pageDescription = article.summary | plain -%}
+{%- set pageCss = true -%}
+
+{%- block main %}
+<article class="section article">
+<div class="container article-inner">
+<a href="/#news" class="article-back">← Back to News</a>
+<p class="article-meta"><span class="news-date">{{ article.date | localDate('en') }}</span> <span class="article-category">{{ article.category }}</span></p>
+<h1 class="article-title">{{ article.title }}</h1>
+<p class="article-summary">{{ article.summary | md | safe }}</p>
+<div class="article-body">
+{{ article.body | markdown | safe }}
+</div>
+</div>
+</article>
+{%- endblock %}

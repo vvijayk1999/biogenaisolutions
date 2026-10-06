@@ -1,0 +1,30 @@
+# Netlify builds the site with Eleventy on every push to main, including the
+# commits the CMS and the translation workflow make.
+[build]
+  command = "npm run build"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Pretty URLs for the section pages (served as folders with index.html),
+# so /privacy resolves without the trailing slash.
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms"
+  to = "/terms/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/legal"
+  to = "/legal/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/news/:slug"
+  to = "/news/:slug/index.html"
+  status = 200

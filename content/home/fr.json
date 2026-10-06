@@ -1,0 +1,1504 @@
+{
+  "meta": {
+    "title": "BioGenAI Solutions — IA avancée pour l'industrie biotechnologique.",
+    "description": "BioGenAI Solutions propose des solutions intelligentes en IA et en IA Générative pour la biostatistique, la bioinformatique, la biologie computationnelle, les sciences de la vie et les soins de santé. Nous aidons les organisations de biotechnologie, de pharmacie et de soins de santé à transformer des données biologiques et cliniques complexes en informations exploitables qui accélèrent la découverte scientifique, améliorent la prise de décision et font progresser la médecine de précision."
+  },
+  "ui": {
+    "brandLabel": "Accueil BioGenAI Solutions",
+    "logoAlt": "Logo BioGenAI Solutions",
+    "primaryNavLabel": "Principale",
+    "searchLabel": "Recherche",
+    "languageTitle": "Choisir la langue",
+    "languageMenuLabel": "Langue",
+    "contactButton": "Contactez-nous",
+    "menuToggleLabel": "Afficher/masquer le menu",
+    "searchPlaceholder": "Rechercher sur le site…",
+    "searchInputLabel": "Recherche",
+    "searchCloseLabel": "Fermer la recherche",
+    "searchEmpty": "Aucun résultat trouvé",
+    "previousCard": "Carte précédente",
+    "nextCard": "Carte suivante",
+    "slideLabel": "{n} sur {total}",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "readMore": "En savoir plus",
+    "footerNavLabel": "Pied de page"
+  },
+  "nav": {
+    "home": "Accueil",
+    "solutions": "Solutions",
+    "services": "Services",
+    "research": "Recherche",
+    "news": "Actualités",
+    "partners": "Partenaires",
+    "about": "À propos",
+    "contact": "Contact",
+    "solutionsHeading": "Solutions",
+    "servicesHeading": "Services",
+    "researchHeading": "Recherche",
+    "newsHeading": "Dernières nouvelles de BioGenAI Solutions",
+    "aboutHeading": "À propos",
+    "researchSeries": "Applications de l’Intelligence Artificielle en biostatistique, bioinformatique & biologie computationnelle",
+    "researchPapers": "Recherches publiées & Articles techniques",
+    "aboutAbout": "À propos",
+    "aboutPrinciples": "Vision, Mission & Philosophie",
+    "aboutContact": "Contact"
+  },
+  "hero": {
+    "bgImage": "/assets/img/hero-bg.png",
+    "eyebrow": "IA avancée pour l'industrie biotechnologique.",
+    "titleLead": "IA intelligente et",
+    "titleHighlight": "Solutions IA Générative",
+    "titleTrail": "pour la biostatistique, la bioinformatique, la biologie computationnelle, les sciences de la vie et la santé.",
+    "subtitle": "BioGenAI Solutions propose des solutions intelligentes en IA et en IA Générative pour la biostatistique, la bioinformatique, la biologie computationnelle, les sciences de la vie et les soins de santé. Nous aidons les organisations de biotechnologie, de pharmacie et de soins de santé à transformer des données biologiques et cliniques complexes en informations exploitables qui accélèrent la découverte scientifique, améliorent la prise de décision et font progresser la médecine de précision.",
+    "primaryButton": "Engagez la conversation",
+    "secondaryButton": "Explorer les Solutions",
+    "tags": [
+      "IA Générative",
+      "Agent IA",
+      "COMPÉTENCES IA",
+      "Automatisation IA"
+    ]
+  },
+  "capabilities": {
+    "label": "Capacités principales",
+    "items": [
+      "Apprentissage Automatique",
+      "Ingénierie des Données",
+      "Apprentissage Profond",
+      "IA Générative",
+      "Agent IA",
+      "COMPÉTENCES IA",
+      "Automatisation IA",
+      "Bioinformatique",
+      "Biostatistique",
+      "Biologie Computationnelle",
+      "Médecine de Précision",
+      "Découverte de Médicaments",
+      "Intégration des Soins de Santé",
+      "Modèles de Langage de Grande Taille",
+      "Génération Augmentée par Récupération",
+      "Systèmes Multi-Agents"
+    ]
+  },
+  "solutions": {
+    "title": "Solutions",
+    "bgImage": "/assets/img/solutions-bg.png",
+    "lead": "Pourquoi BioGenAI Solutions ?",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "BioGenAI réunit des disciplines souvent cloisonnées :"
+      },
+      {
+        "type": "highlight",
+        "text": "Intelligence Artificielle + Apprentissage Automatique + IA Générative + IA Agentique + Biostatistique + Bioinformatique + Biologie Computationnelle + Ingénierie des Données + Santé"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette approche multidisciplinaire nous permet de comprendre à la fois **la science derrière le problème et l’ingénierie nécessaire pour construire la solution.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nous aidons les organisations de biotechnologie, pharmaceutiques, de santé et de recherche à passer de jeux de données complexes et d’idées innovantes à des modèles prédictifs, des applications d’IA intelligentes et des solutions scientifiques évolutives."
+      }
+    ],
+    "carouselLabel": "Solutions",
+    "items": [
+      {
+        "icon": "ml",
+        "title": "Apprentissage automatique & Analyse prédictive",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Nous développons des modèles prédictifs qui identifient des motifs et des relations au sein de jeux de données scientifiques et de santé complexes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nos capacités comprennent :"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Classification** — Classification des maladies, des patients et des données génomiques, moléculaires et biologiques",
+              "**Régression** — Prédire des résultats cliniques, biologiques et opérationnels continus",
+              "**Clustering** — Découvrir des populations de patients, des sous-types de maladies et des motifs biologiques cachés",
+              "**Apprentissage d’ensemble** — Combiner plusieurs modèles pour améliorer les performances prédictives",
+              "**Analyse prédictive** — Transformer les données historiques et réelles en informations exploitables pour l’avenir"
+            ]
+          }
+        ]
+      },
+      {
+        "icon": "neural",
+        "title": "Deep Learning",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Nous appliquons des réseaux de neurones avancés à des données biomédicales complexes et de grande dimension."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le Deep Learning peut soutenir :"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Analyse génomique et de séquences ADN/ARN",
+              "Analyse de séquences protéiques",
+              "Imagerie médicale",
+              "Pathologie numérique",
+              "Analyse de données moléculaires",
+              "Traitement de textes cliniques",
+              "Données biomédicales multimodales"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "En associant le Deep Learning à l’expertise scientifique du domaine, nous aidons les organisations à extraire des informations pertinentes de jeux de données difficiles à analyser avec des méthodes traditionnelles."
+          }
+        ]
+      },
+      {
+        "icon": "nlp",
+        "title": "Traitement du langage naturel",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Les organisations de santé et de sciences de la vie génèrent d’énormes quantités d’informations non structurées à travers les notes cliniques, les publications scientifiques, les rapports de laboratoire, les documents de recherche et les documents réglementaires."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nos solutions de **traitement du langage naturel (NLP)** aident à transformer ces informations en connaissances structurées."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les applications comprennent :"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Extraction d’informations cliniques",
+              "Analyse de la littérature biomédicale",
+              "Classification de documents scientifiques",
+              "Reconnaissance d’entités médicales",
+              "Découverte de connaissances en recherche",
+              "Analyse de textes cliniques et scientifiques"
+            ]
+          }
+        ]
+      },
+      {
+        "icon": "xai",
+        "title": "IA explicable",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La précision seule ne suffit pas pour de nombreuses applications scientifiques et de santé."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI intègre des techniques d’**IA explicable (XAI)** pour aider les scientifiques, chercheurs et décideurs à comprendre les facteurs qui influencent les prédictions des modèles."
+          },
+          {
+            "type": "paragraph",
+            "text": "L’explicabilité peut soutenir :"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Analyse de l’importance des variables",
+              "Interprétation des biomarqueurs",
+              "Validation des modèles",
+              "Investigation scientifique",
+              "Évaluation des risques",
+              "Supervision humaine"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Notre objectif est de développer des systèmes d’IA non seulement puissants, mais aussi **transparents, interprétables et scientifiquement pertinents**."
+          }
+        ]
+      },
+      {
+        "icon": "disease",
+        "title": "Prédiction de maladies",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "L’apprentissage automatique peut identifier des relations complexes entre des variables cliniques, génomiques, de laboratoire, environnementales et démographiques."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI développe des approches prédictives pouvant soutenir la recherche portant sur :"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Prédiction du risque de maladie",
+              "Classification des maladies",
+              "Progression de la maladie",
+              "Stratification du risque des patients",
+              "Prévision des résultats cliniques"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Ces modèles peuvent aider les chercheurs à mieux comprendre les schémas pathologiques et à identifier les variables associées aux résultats des patients."
+          }
+        ]
+      },
+      {
+        "icon": "biomarker",
+        "title": "Découverte de biomarqueurs",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Les biomarqueurs sont de plus en plus importants pour la détection des maladies, la stratification des patients, le développement de médicaments et la médecine de précision."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nous associons **apprentissage automatique, biostatistique, bioinformatique et IA explicable** pour étudier des biomarqueurs potentiels dans :"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Données génomiques",
+              "Données d’expression génique",
+              "Données protéomiques",
+              "Mesures de laboratoire",
+              "Caractéristiques cliniques",
+              "Jeux de données multi-omiques"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "L’IA peut aider les chercheurs à hiérarchiser des variables biologiques potentiellement importantes parmi des milliers, voire des millions de caractéristiques candidates."
+          }
+        ]
+      },
+      {
+        "icon": "drug",
+        "title": "Découverte de médicaments & Prédiction de la réponse aux médicaments",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "L’Intelligence Artificielle crée de nouvelles opportunités tout au long du cycle de découverte et de développement des médicaments."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI applique l’IA à l’analyse d’informations biologiques, moléculaires, expérimentales et cliniques pouvant soutenir :"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Identification de cibles thérapeutiques",
+              "Priorisation des candidats",
+              "Analyse moléculaire",
+              "Prédiction de la réponse aux médicaments",
+              "Modélisation de la toxicité",
+              "Stratification des patients",
+              "Recherche sur le repositionnement de médicaments"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Associer l’apprentissage automatique prédictif à l’IA Générative et Agentique peut créer des workflows de recherche plus intelligents qui relient les données expérimentales aux connaissances scientifiques."
+          }
+        ]
+      },
+      {
+        "icon": "precision",
+        "title": "Médecine de Précision",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La médecine de précision exige de comprendre les différences entre les patients plutôt que de traiter chaque population de patients comme identique."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nos approches d’IA peuvent intégrer :"
+          },
+          {
+            "type": "highlight",
+            "text": "Génomique + Biomarqueurs + Données cliniques + Données de laboratoire + Caractéristiques des patients"
+          },
+          {
+            "type": "paragraph",
+            "text": "afin de soutenir la recherche sur la stratification des patients, le risque de maladie, la réponse au traitement et la médecine personnalisée."
+          },
+          {
+            "type": "note",
+            "text": "L’objectif est de transformer des données patients complexes en connaissances pouvant faire progresser des approches de soins plus individualisées."
+          }
+        ]
+      },
+      {
+        "icon": "genai",
+        "title": "L’IA Générative au service de l’intelligence scientifique",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Les modèles prédictifs répondent à des questions telles que :"
+          },
+          {
+            "type": "highlight",
+            "text": "\"Que va-t-il probablement se passer ?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "L’IA Générative peut aider à répondre à une autre question importante :"
+          },
+          {
+            "type": "highlight",
+            "text": "\"Que nous apprennent nos connaissances à ce sujet ?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI combine des modèles prédictifs avec des **grands modèles de langage et l’IA Générative** pour créer des systèmes intelligents capables d’interagir avec l’information scientifique en langage naturel."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les applications comprennent :"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Assistants de recherche scientifique",
+              "Assistants de connaissances biomédicales",
+              "Automatisation des revues de littérature",
+              "Synthèse de la recherche",
+              "Extraction d’informations cliniques",
+              "Réponse aux questions scientifiques",
+              "Analyse intelligente de documents"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Les scientifiques peuvent ainsi interagir plus naturellement avec des informations de recherche complexes tout en réduisant le temps nécessaire pour rechercher et analyser de vastes collections de documents."
+          }
+        ]
+      },
+      {
+        "icon": "rag",
+        "title": "Génération augmentée par récupération",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "On ne peut pas attendre des grands modèles de langage seuls qu’ils contiennent toutes les connaissances scientifiques spécialisées d’une organisation."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI utilise la **génération augmentée par récupération (RAG)** pour connecter les systèmes d’IA Générative à des informations organisationnelles et scientifiques fiables."
+          },
+          {
+            "type": "paragraph",
+            "text": "Un système RAG peut récupérer des informations pertinentes à partir de :"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Publications scientifiques",
+              "Documents de recherche",
+              "Connaissances cliniques",
+              "Bases de données internes",
+              "Résultats expérimentaux",
+              "Jeux de données biomédicales",
+              "Référentiels de connaissances d’entreprise"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Les informations récupérées fournissent un contexte supplémentaire au système d’IA, ce qui aide à produire des réponses fondées sur des sources pertinentes."
+          }
+        ]
+      },
+      {
+        "icon": "agent",
+        "title": "IA Agentique pour l’automatisation intelligente",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La prochaine évolution de l’IA va au-delà des modèles d’apprentissage automatique isolés et des chatbots autonomes."
+          },
+          {
+            "type": "paragraph",
+            "text": "L’**IA Agentique** permet à des composants d’IA spécialisés de collaborer, d’utiliser des outils, d’accéder aux connaissances, d’évaluer des résultats et d’exécuter des workflows en plusieurs étapes."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI développe des architectures d’IA Agentique pour des applications scientifiques et de santé dans lesquelles des agents spécialisés assument différentes responsabilités."
+          },
+          {
+            "type": "paragraph",
+            "text": "Par exemple :"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "Agent de données",
+              "Agent de biostatistique",
+              "Agent d’apprentissage automatique",
+              "Agent de connaissances scientifiques",
+              "Agent de validation",
+              "Revue humaine"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Chaque composant se concentre sur une responsabilité précise, tandis que le système global coordonne l’ensemble du workflow."
+          },
+          {
+            "type": "note",
+            "text": "Cette approche peut offrir davantage de **modularité, d’évolutivité, d’explicabilité, de maintenabilité et de contrôle** qu’une application d’IA monolithique unique."
+          }
+        ]
+      },
+      {
+        "icon": "layers",
+        "title": "Au-delà de l’apprentissage automatique traditionnel",
+        "blocks": [
+          {
+            "type": "highlight",
+            "text": "Apprentissage Automatique + IA Générative + RAG + IA Agentique"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI ne considère pas l’apprentissage automatique et l’IA Générative comme des technologies concurrentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Elles résolvent des problèmes différents et peuvent devenir bien plus puissantes lorsqu’elles sont intégrées de manière appropriée."
+          },
+          {
+            "type": "paragraph",
+            "text": "Un workflow BioGenAI moderne peut se présenter ainsi :"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Données biologiques & cliniques",
+              "Analyse biostatistique",
+              "Prédiction par apprentissage automatique",
+              "IA explicable",
+              "Récupération de connaissances scientifiques (RAG)",
+              "Raisonnement par IA Générative",
+              "Validation de l’IA Agentique & Automatisation des workflows",
+              "Revue scientifique humaine"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Cette architecture associe les capacités prédictives de l’apprentissage automatique aux capacités de connaissance, d’interaction en langage naturel, d’orchestration et d’automatisation de l’IA moderne."
+          }
+        ]
+      },
+      {
+        "icon": "lifecycle",
+        "title": "Des données à l’IA en production",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Notre travail couvre l’ensemble du cycle de vie de l’IA :"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "Question scientifique",
+              "Ingénierie des Données",
+              "Biostatistique",
+              "Apprentissage Automatique",
+              "Validation",
+              "Explicabilité",
+              "IA Générative",
+              "IA Agentique",
+              "Déploiement",
+              "Surveillance"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Toute solution commence par le problème — pas par l’algorithme."
+          },
+          {
+            "type": "note",
+            "text": "Nous évaluons l’objectif scientifique ou métier, analysons les données disponibles, sélectionnons les méthodologies appropriées, développons et validons des modèles, et déterminons comment l’IA peut être intégrée de manière responsable aux workflows existants de l’organisation."
+          }
+        ]
+      },
+      {
+        "icon": "shield",
+        "title": "Une IA responsable et centrée sur l’humain",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La santé et la biotechnologie exigent un niveau d’exigence plus élevé dans le développement de l’IA."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI estime que l’IA avancée doit soutenir — et non remplacer — l’expertise scientifique et une prise de décision humaine responsable."
+          },
+          {
+            "type": "paragraph",
+            "text": "Notre approche met l’accent sur :"
+          },
+          {
+            "type": "highlight",
+            "text": "Rigueur scientifique • Explicabilité • Validation • Qualité des données • Confidentialité • Sécurité • Supervision humaine • IA responsable"
+          },
+          {
+            "type": "note",
+            "text": "L’objectif n’est pas simplement de créer des algorithmes plus sophistiqués. Il s’agit de créer **des systèmes d’IA que les scientifiques, les chercheurs, les professionnels de santé et les organisations peuvent comprendre et utiliser de manière responsable.**"
+          }
+        ]
+      }
+    ]
+  },
+  "services": {
+    "title": "Services",
+    "bgImage": "/assets/img/capabilities-bg.png",
+    "lead": "Pourquoi choisir les services de BioGenAI ?",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "De nombreuses entreprises technologiques comprennent le logiciel. Certaines comprennent l’Intelligence Artificielle. D’autres se spécialisent dans l’analytique scientifique."
+      },
+      {
+        "type": "paragraph",
+        "text": "**BioGenAI réunit ces disciplines.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "Notre expertise couvre :"
+      },
+      {
+        "type": "highlight",
+        "text": "IA + Apprentissage Automatique + IA Générative + IA Agentique + Biostatistique + Bioinformatique + Biologie Computationnelle + Ingénierie des Données + Génie Logiciel + Santé"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette combinaison nous permet de comprendre à la fois **l’enjeu scientifique et la technologie nécessaire pour y répondre.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nous ne nous contentons pas de fournir une technologie d’IA. Nous travaillons avec nos clients pour construire des solutions intelligentes et scientifiquement fondées, conçues autour de leurs données, workflows, objectifs et utilisateurs."
+      }
+    ],
+    "carouselLabel": "Services",
+    "items": [
+      {
+        "icon": "strategy",
+        "title": "Stratégie & Conseil en IA",
+        "tagline": "Transformer les opportunités de l’IA en solutions concrètes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Une adoption réussie de l’IA commence par l’identification des bons problèmes à résoudre."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI travaille avec les équipes scientifiques, techniques et métiers pour évaluer les opportunités, définir les besoins, sélectionner les technologies appropriées et élaborer des stratégies concrètes de mise en œuvre de l’IA."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Les services comprennent**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Élaboration de stratégie & de feuille de route IA",
+              "Évaluations de maturité en IA",
+              "Identification de cas d’usage de l’IA",
+              "Études de faisabilité technique",
+              "Conception d’architectures d’IA",
+              "Évaluation & Sélection des technologies",
+              "Développement de preuves de concept",
+              "Planification d’une IA responsable"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Notre objectif est d’aider nos clients à investir dans des initiatives d’IA qui apportent une réelle **valeur scientifique, opérationnelle et commerciale**."
+          }
+        ]
+      },
+      {
+        "icon": "ml",
+        "title": "Développement d’apprentissage automatique & d’IA prédictive",
+        "tagline": "Tirer l’intelligence de vos données",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI conçoit et développe des systèmes d’apprentissage automatique et de Deep Learning pour des jeux de données biologiques, cliniques, scientifiques et de santé complexes."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Capacités**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Classification",
+              "Régression",
+              "Clustering",
+              "Apprentissage d’ensemble",
+              "Deep Learning",
+              "Traitement du langage naturel",
+              "Vision par ordinateur",
+              "Analyse prédictive",
+              "IA explicable"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Les applications peuvent inclure **la prédiction de maladies, la stratification des patients, l’identification de biomarqueurs, la prédiction de la réponse aux médicaments, la classification de séquences biologiques, la prévision des résultats cliniques et l’analytique en santé**."
+          },
+          {
+            "type": "note",
+            "text": "Nos services vont au-delà du développement de modèles et incluent l’ingénierie des variables, l’évaluation des modèles, l’explicabilité, la validation, le déploiement et la surveillance."
+          }
+        ]
+      },
+      {
+        "icon": "genai",
+        "title": "Développement d’IA Générative & de LLM",
+        "tagline": "Transformer les connaissances scientifiques en applications intelligentes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI développe des **applications d’IA Générative et de grands modèles de langage** sur mesure pour les organisations de biotechnologie, de santé et de recherche scientifique."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nous connectons des modèles de langage modernes aux connaissances organisationnelles, à la littérature scientifique, aux bases de données et aux applications existantes pour créer des systèmes intelligents adaptés à des workflows spécifiques."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Les services comprennent**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Applications d’IA Générative",
+              "Assistants scientifiques d’IA",
+              "Assistants d’IA pour la santé",
+              "Intégration de LLM",
+              "Traitement intelligent de documents",
+              "Réponse aux questions scientifiques",
+              "Extraction d’informations cliniques",
+              "Prompt engineering",
+              "Évaluation de modèles",
+              "Développement d’applications LLM"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Nous créons des applications d’IA qui améliorent l’accès aux connaissances tout en garantissant un niveau approprié de **précision, validation, sécurité et supervision humaine**."
+          }
+        ]
+      },
+      {
+        "icon": "rag",
+        "title": "RAG & Systèmes de connaissances scientifiques",
+        "tagline": "Connecter l’IA à des connaissances scientifiques fiables",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Les grands modèles de langage deviennent nettement plus utiles lorsqu’ils peuvent accéder aux informations fiables d’une organisation."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI conçoit des systèmes de **génération augmentée par récupération (RAG)** qui relient les modèles d’IA aux publications scientifiques, documents internes, bases de données, informations cliniques et connaissances de l’entreprise."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Capacités RAG**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Recherche sémantique",
+              "Bases de données vectorielles",
+              "RAG hybride",
+              "RAG structuré",
+              "Text-to-SQL",
+              "Intégration de graphes de connaissances",
+              "Recherche de documents scientifiques",
+              "Assistants de connaissances d’entreprise",
+              "Évaluation & Validation RAG"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Ces systèmes permettent aux chercheurs et aux professionnels de poser des questions en langage naturel et d’obtenir des réponses fondées sur des informations organisationnelles ou scientifiques pertinentes."
+          }
+        ]
+      },
+      {
+        "icon": "agent",
+        "title": "Développement d’IA Agentique",
+        "tagline": "Construire des systèmes intelligents capables de raisonner, collaborer & agir",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI développe des **systèmes d’IA Agentique** capables de coordonner des agents d’IA spécialisés, d’accéder aux outils et aux données, d’exécuter des workflows, d’évaluer les résultats et de collaborer avec des experts humains."
+          },
+          {
+            "type": "paragraph",
+            "text": "Plutôt que de s’appuyer sur un seul modèle d’IA, les architectures multi-agents peuvent répartir des problèmes complexes entre des agents spécialisés."
+          },
+          {
+            "type": "paragraph",
+            "text": "Un workflow scientifique pourrait comprendre :"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "Agent de données",
+              "Agent de bioinformatique",
+              "Agent d’apprentissage automatique",
+              "Agent de recherche",
+              "Agent de validation",
+              "Revue humaine"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "**Les services comprennent**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Développement d’agents d’IA",
+              "Architectures multi-agents",
+              "Conception de workflows agentiques",
+              "Agents d’IA outillés",
+              "Agents de recherche scientifique",
+              "Agents de workflows de santé",
+              "Systèmes avec humain dans la boucle",
+              "Validation & Surveillance des agents"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "L’IA Agentique peut aider à automatiser des workflows complexes tout en préservant la supervision humaine aux points de décision critiques."
+          }
+        ]
+      },
+      {
+        "icon": "genomics",
+        "title": "Bioinformatique & Biologie Computationnelle",
+        "tagline": "Transformer les données biologiques en connaissances scientifiques",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI apporte une expertise computationnelle pour analyser et interpréter des informations biologiques complexes."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Domaines d’expertise**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Génomique",
+              "Analyse de séquences ADN/ARN",
+              "Transcriptomique",
+              "Protéomique",
+              "Analyse de séquences protéiques",
+              "Multi-omique",
+              "Découverte de biomarqueurs",
+              "Exploration de données biologiques",
+              "Modélisation computationnelle"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Nous intégrons **la bioinformatique à l’apprentissage automatique et à l’IA moderne** pour aider les chercheurs à identifier des motifs, classer des séquences biologiques, étudier des biomarqueurs et extraire des connaissances pertinentes de jeux de données de grande dimension."
+          }
+        ]
+      },
+      {
+        "icon": "stats",
+        "title": "Biostatistique & Analytique avancée",
+        "tagline": "La rigueur scientifique au service de décisions intelligentes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Les modèles d’IA sont les plus performants lorsqu’ils s’appuient sur une méthodologie statistique rigoureuse."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI propose des services de biostatistique et d’analytique avancée pour aider les organisations à comprendre leurs données, tester des hypothèses, évaluer l’incertitude et développer des workflows analytiques scientifiquement solides."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Les services comprennent**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Analyse exploratoire des données",
+              "Modélisation statistique",
+              "Plan d’expérience",
+              "Modélisation prédictive",
+              "Analyse de survie",
+              "Analyse des caractéristiques",
+              "Analytique clinique & biomédicale",
+              "Évaluation des performances des modèles"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Nous associons **Biostatistique + Apprentissage automatique + IA** pour créer des solutions analytiques à la fois technologiquement avancées et scientifiquement pertinentes."
+          }
+        ]
+      },
+      {
+        "icon": "data",
+        "title": "Ingénierie des données pour l’IA & les sciences de la vie",
+        "tagline": "Bâtir le socle de données des systèmes intelligents",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "L’IA n’est fiable que dans la mesure où les données sur lesquelles elle repose le sont."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI conçoit des architectures de données et des pipelines d’ingénierie qui préparent les informations biologiques, cliniques, de recherche et opérationnelles pour l’analytique et les applications d’IA."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Les services comprennent**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Ingénierie des Données",
+              "Pipelines ETL/ELT",
+              "Intégration des données",
+              "Nettoyage & Transformation des données",
+              "Entrepôts de données",
+              "Data lakes",
+              "Développement de bases de données",
+              "Développement d’API",
+              "Plateformes de données cloud",
+              "Pipelines de données prêts pour l’IA"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Nous aidons les organisations à passer de jeux de données fragmentés à des environnements de données intégrés, fiables et évolutifs."
+          }
+        ]
+      },
+      {
+        "icon": "hl7",
+        "title": "Intégration des données de santé",
+        "tagline": "Connecter les systèmes cliniques et les applications intelligentes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "L’IA en santé nécessite souvent une intégration entre systèmes cliniques, bases de données, API et applications d’entreprise."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI propose des services d’interopérabilité et d’intégration en santé pour aider les organisations à connecter leurs données en toute sécurité à travers leurs environnements technologiques."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Capacités**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Intégration HL7",
+              "Intégration FHIR",
+              "Intégration DSE/DME",
+              "API de santé",
+              "Pipelines de données cliniques",
+              "Intégration de bases de données",
+              "Migration des données de santé",
+              "Transformation des données cliniques"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Ces capacités fournissent le socle de données nécessaire à l’analytique, aux assistants d’IA, aux modèles prédictifs et aux workflows de santé intelligents."
+          }
+        ]
+      },
+      {
+        "icon": "code",
+        "title": "Développement de logiciels scientifiques",
+        "tagline": "Transformer les idées scientifiques en applications de production",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Les modèles et prototypes de recherche ne créent de la valeur que lorsqu’ils peuvent être transformés en applications utilisables."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI propose un génie logiciel scientifique sur mesure pour transformer des concepts de recherche et des modèles d’IA en applications évolutives."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Services de développement**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Applications d’IA",
+              "Applications web scientifiques",
+              "Plateformes de recherche",
+              "Applications d’analyse de données",
+              "Applications cliniques",
+              "Tableaux de bord & Visualisation",
+              "Systèmes backend",
+              "API & Microservices",
+              "Applications de bases de données"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Notre approche du génie logiciel associe exigences scientifiques et pratiques de développement modernes pour faire passer les projets **du prototype à la production**."
+          }
+        ]
+      },
+      {
+        "icon": "cloud",
+        "title": "IA cloud, MLOps & Déploiement",
+        "tagline": "Faire passer l’IA de l’expérimentation à la production",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Développer un modèle performant ne représente qu’une partie du cycle de vie de l’IA."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI aide les organisations à déployer, surveiller, maintenir et faire évoluer des solutions d’IA en environnement de production."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Les services comprennent**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Architecture d’IA dans le cloud",
+              "Déploiement de modèles",
+              "MLOps",
+              "Pipelines IA/ML",
+              "Conteneurisation",
+              "Déploiement d’API",
+              "CI/CD",
+              "Surveillance des performances",
+              "Gestion des versions des modèles",
+              "Amélioration continue"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Nous prenons en charge des environnements cloud modernes et des architectures évolutives conçues pour les charges de travail d’IA en entreprise."
+          }
+        ]
+      },
+      {
+        "icon": "training",
+        "title": "Formation IA & Transfert de connaissances",
+        "tagline": "Développer l’expertise en IA au sein de votre organisation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La technologie crée davantage de valeur lorsque les équipes savent l’utiliser efficacement."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI propose des programmes de formation technique et de transfert de connaissances sur mesure pour les scientifiques, chercheurs, développeurs, professionnels des données, responsables techniques et organisations qui adoptent l’IA."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Domaines de formation**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Intelligence Artificielle",
+              "Apprentissage Automatique",
+              "IA Générative",
+              "Grands modèles de langage",
+              "RAG",
+              "IA Agentique",
+              "Python",
+              "Science des données",
+              "Bioinformatique",
+              "IA responsable"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "La formation peut être adaptée aux technologies, jeux de données, workflows et objectifs métiers d’une organisation."
+          }
+        ]
+      },
+      {
+        "icon": "lifecycle",
+        "title": "Notre modèle de services de bout en bout",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI peut accompagner une initiative dans son ensemble ou apporter une expertise spécialisée à une étape précise."
+          },
+          {
+            "type": "stages",
+            "items": [
+              {
+                "name": "Découvrir",
+                "text": "Comprendre l’enjeu scientifique ou métier et identifier où l’IA peut créer de la valeur.",
+                "flow": [
+                  "Stratégie",
+                  "Besoins",
+                  "Évaluation des données",
+                  "Faisabilité"
+                ]
+              },
+              {
+                "name": "Développer",
+                "text": "Concevoir et construire la solution scientifique et technique appropriée.",
+                "flow": [
+                  "Ingénierie des Données",
+                  "Biostatistique",
+                  "Bioinformatique",
+                  "Apprentissage Automatique",
+                  "IA Générative",
+                  "IA Agentique"
+                ]
+              },
+              {
+                "name": "Valider",
+                "text": "Évaluer si la solution fonctionne de manière fiable pour l’usage prévu.",
+                "flow": [
+                  "Tests",
+                  "Évaluation de modèles",
+                  "Explicabilité",
+                  "Validation de l’IA",
+                  "Revue humaine"
+                ]
+              },
+              {
+                "name": "Déployer",
+                "text": "Transformer des prototypes en applications évolutives.",
+                "flow": [
+                  "Génie logiciel",
+                  "Cloud",
+                  "API",
+                  "MLOps",
+                  "Intégration"
+                ]
+              },
+              {
+                "name": "Améliorer",
+                "text": "Continuer à surveiller et à améliorer le système à mesure que les besoins, les données et les technologies d’IA évoluent.",
+                "flow": [
+                  "Surveillance",
+                  "Optimisation",
+                  "Mises à jour des modèles",
+                  "Innovation continue"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "principles": {
+    "title": "Vision, Mission & Philosophie",
+    "bgImage": "/assets/img/what-drives-us-bg.png",
+    "lead": "Ce qui nous motive",
+    "items": [
+      {
+        "icon": "vision",
+        "title": "Vision",
+        "text": "Révolutionner les soins de santé et les sciences de la vie en livrant des solutions GenAI intelligentes et personnalisées qui permettent des décisions transformantes."
+      },
+      {
+        "icon": "mission",
+        "title": "Mission",
+        "text": "Relier la médecine de précision et les solutions GenAI responsables pour offrir des soins de santé personnalisés et faire avancer les sciences de la vie."
+      },
+      {
+        "icon": "philosophy",
+        "title": "Philosophie",
+        "text": "Nous construisons une GenAI centrée sur l'humain et éthiquement fondée qui personnalise les soins, renforce les décisions et favorise la collaboration pour transformer ensemble les soins de santé et les sciences de la vie."
+      }
+    ]
+  },
+  "research": {
+    "title": "Recherche",
+    "bgImage": "/assets/img/research-bg.png",
+    "lead": "Ce qui distingue BioGenAI Research, c’est notre approche multidisciplinaire.",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "Nous relions **l’innovation en IA aux connaissances biologiques, cliniques et statistiques**, ce qui nous permet d’étudier des problèmes complexes sous un angle à la fois scientifique et technique."
+      },
+      {
+        "type": "paragraph",
+        "text": "Notre recherche met l’accent sur :"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "**Innovation scientifique appliquée** — Une recherche conçue pour résoudre des problèmes concrets en biotechnologie, en santé et en sciences de la vie.",
+          "**Technologies d’IA avancées** — Apprentissage Automatique, Deep Learning, IA Générative, LLM, RAG, IA Agentique et IA multimodale.",
+          "**Expertise en sciences de la vie** — Bioinformatique, génomique, biologie computationnelle, biostatistique, médecine de précision et découverte de médicaments.",
+          "**De la recherche à la solution** — Transformer des concepts de recherche en prototypes, en applications intelligentes et en solutions d’IA prêtes pour la production.",
+          "**Rigueur scientifique & Validation** — Évaluer les modèles, les méthodologies, les limites, l’explicabilité et la reproductibilité.",
+          "**IA responsable** — Favoriser la transparence, la confidentialité, la sécurité, la supervision humaine et un usage scientifique responsable."
+        ]
+      }
+    ],
+    "series": {
+      "icon": "research",
+      "title": "Artificial Intelligence Applications in Biostatistics, Bioinformatics & Computational Biology",
+      "url": "https://ernest-bonat.medium.com/machine-learning-applications-in-genomics-life-sciences-by-ernest-bonat-ph-d-83598e67ccbc",
+      "tagline": "Série de recherche par Ernest Bonat, Ph.D.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Notre collection de recherche phare, **Applications de l’Intelligence Artificielle en biostatistique, bioinformatique et biologie computationnelle**, examine l’évolution et l’application concrète de l’IA dans la santé et les sciences de la vie."
+        },
+        {
+          "type": "paragraph",
+          "text": "La recherche explore comment des technologies telles que **l’apprentissage automatique, les grands modèles de langage, le RAG, l’IA Générative, l’IA Agentique, les modèles de fondation biologiques, l’IA multimodale et la biologie computationnelle avancée** transforment la découverte scientifique et la santé. La collection a été publiée à l’origine en 2018 et mise à jour en juin 2026."
+        }
+      ]
+    },
+    "papersHeading": "Recherches publiées & Articles techniques",
+    "papers": [
+      {
+        "title": "“Developing and Deploying Hybrid AI Clinical Reasoning Systems”",
+        "url": "https://ernest-bonat.medium.com/developing-and-deploying-hybrid-ai-clinical-reasoning-systems-d5afffb56583",
+        "credit": "Ernest Bonat, Ph.D., Apr 22, 2026."
+      },
+      {
+        "title": "“Machine Learning Classification of Structural Protein Sequences for Drug Discovery”",
+        "url": "https://ernest-bonat.medium.com/machine-learning-classification-of-structural-protein-sequences-for-drug-discovery-48d7057e43b0",
+        "credit": "Paul London, M.S., Ernest Bonat, Ph.D., Jan 23, 2026."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 1: The Architecture)”",
+        "url": "https://medium.com/@kltejas5/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-1-the-4014f82ed815",
+        "credit": "Tejas Kumar Leelavathi, MS CS; Suyash Sreekumar, MS CS, Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 2: Text Embeddings)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-retrieval-augmented-generation-ff4e296e00b6",
+        "credit": "Suyash Sreekumar, MS CS · Tejas Kumar Leelavathi, MS CS · Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 3: Vector Databases and Retrieval)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-3-vector-af9cbc9515b5",
+        "credit": "Suyash Sreekumar, MS CS; Tejas Kumar Leelavathi, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 4: Prompt Engineering)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-4-prompt-b182c03224ef",
+        "credit": "Suyash Sreekumar, MS CS; Tejas Kumar Leelavathi, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 5: Evaluation with RAGAS)”",
+        "url": "https://medium.com/@kltejas5/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-5-c6fbde04a91a",
+        "credit": "Tejas Kumar Leelavathi, MS CS.; Suyash Sreekumar, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“Talking to Macromolecules: A GenAI Chatbot Assistant for Bioinformatics and Computational Biology”",
+        "url": "https://ernest-bonat.medium.com/talking-to-macromolecules-a-genai-chatbot-assistant-for-bioinformatics-and-computational-biology-3f437c566c9d",
+        "credit": "Ernest Bonat, Ph.D.· Chad Turner. May 24, 2025."
+      },
+      {
+        "title": "“From Data to Diagnostics: Advanced GenAI Solutions for Disease Prediction”",
+        "url": "https://ernest-bonat.medium.com/from-data-to-diagnostics-advanced-genai-solutions-for-disease-prediction-5aefa726f499",
+        "credit": "Ernest Bonat, Ph.D., Chad Turner. Apr 9, 2025."
+      },
+      {
+        "title": "“Advanced Paternity DNA Sequence Classification Using Dynamic Programming and Machine Learning Algorithms. Part 2”",
+        "url": "https://ernest-bonat.medium.com/advanced-paternity-dna-sequence-classification-using-dynamic-programming-and-machine-learning-889622345316",
+        "credit": "Ernest Bonat, Ph.D., Mohamed Abdulaziz Eisa, B.Sc. AI, Jan 19, 2025."
+      },
+      {
+        "title": "“Advanced Synthetic DNA Sequence Generation and Preprocessing for Natural Language Processing”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-synthetic-sequence-generation-and-preprocessing-for-natural-language-processing-7a06a051b3c1",
+        "credit": "Ernest Bonat, Ph.D., Jan 13, 2025."
+      },
+      {
+        "title": "“Using Machine Learning Models for Breast Cancer Diagnosis — A complete Machine Learning Project Workflow for Life Sciences”",
+        "url": "https://ernest-bonat.medium.com/using-machine-learning-models-for-breast-cancer-diagnosis-a-complete-machine-learning-project-8af316843a8e",
+        "credit": "Ernest Bonat, Ph.D., Chad Turner, Nov 9, 2024."
+      },
+      {
+        "title": "“Advanced Paternity DNA Sequence Classification Using Dynamic Programming and Machine Learning Algorithms. Part 1”",
+        "url": "https://ernest-bonat.medium.com/advanced-paternity-dna-sequence-classification-using-dynamic-programming-and-machine-learning-bb84c1470883",
+        "credit": "Ernest Bonat, Ph.D., Mohamed Abdulaziz Eisa, B.Sc. AI, Sep 12, 2024."
+      },
+      {
+        "title": "“Q & A ChatBot — A Generative AI Application Using Large Language Models”",
+        "url": "https://medium.com/@pankaja.ambalgi/ce4119f70c2f",
+        "credit": "Pankaja Ambalgi, M.S., Ernest Bonat, Ph.D., Jul/31/2024."
+      },
+      {
+        "title": "“Apply Machine Learning Algorithms for Classification Drug Discovery Data”",
+        "url": "https://ernest-bonat.medium.com/apply-machine-learning-algorithms-for-classification-drug-discovery-data-a37c71416414",
+        "credit": "Ernest Bonat, Ph.D., Apr 27, 2024."
+      },
+      {
+        "title": "“DNA Sequences Preprocessing Using PySpark Library”",
+        "url": "https://ernest-bonat.medium.com/dna-sequences-preprocessing-using-pyspark-library-029146dad65e",
+        "credit": "Ernest Bonat, Ph.D., Feb 24, 2024."
+      },
+      {
+        "title": "“ETL Package Development with 3-Tier Architecture for Data Engineering”",
+        "url": "https://ernest-bonat.medium.com/elt-package-development-with-3-tier-architecture-for-data-engineering-6e212330fe61",
+        "credit": "Ernest Bonat, Ph.D., Jan 23, 2024."
+      },
+      {
+        "title": "“Advanced DNA Sequence Text Classification Using Natural Language Processing”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-sequence-text-classification-using-natural-language-processing-8860c3c05692",
+        "credit": "Ernest Bonat, Ph.D., Dec 22, 2023."
+      },
+      {
+        "title": "“Fast DNA Sequence Data Loading — List vs. NumPy Array”",
+        "url": "https://ernest-bonat.medium.com/fast-dna-sequence-data-loading-list-vs-numpy-array-f106346179f0",
+        "credit": "Ernest Bonat, Ph.D., Aug 9, 2023."
+      },
+      {
+        "title": "“DNA Sequence String Conversion to Label Encoder for Machine Learning Algorithms”",
+        "url": "https://ernest-bonat.medium.com/dna-sequence-string-conversion-to-label-encoder-for-machine-learning-algorithms-8c3dac20437a",
+        "credit": "Ernest Bonat, Ph.D., April 18, 2023."
+      },
+      {
+        "title": "“Advanced DNA Sequences Preprocessing for Deep Learning Networks”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-sequences-preprocessing-for-deep-learning-networks-9bf294c19d08",
+        "credit": "Ernest Bonat, Ph.D., Mar 29, 2023."
+      },
+      {
+        "title": "“Building Machine Learning Clustering Models for Gene Expression RNA-Seq Data”",
+        "url": "https://ernest-bonat.medium.com/building-machine-learning-clustering-models-for-gene-expression-rna-seq-data-d0e5af10416d",
+        "credit": "Ernest Bonat, Ph.D., Dec 28, 2022."
+      },
+      {
+        "title": "“RNA-Seq Gene Expression Classification Using Machine Learning Algorithms”",
+        "url": "https://ernest-bonat.medium.com/rna-seq-gene-expression-classification-using-machine-learning-algorithms-de862e60bfd0",
+        "credit": "Ernest Bonat, Ph.D., Aug 6, 2022."
+      },
+      {
+        "title": "“Web Deployment of Genomics Machine Learning Models Using Flask Web Framework”",
+        "url": "https://ernest-bonat.medium.com/web-deployment-of-genomics-machine-learning-models-using-flask-web-framework-25db0526bca5",
+        "credit": "Ernest Bonat, Ph.D., June 18, 2022."
+      },
+      {
+        "title": "“Apply Machine Learning Algorithms for Genomics Data Classification”",
+        "url": "https://ernest-bonat.medium.com/apply-machine-learning-algorithms-for-genomics-data-classification-132972933723",
+        "credit": "Ernest Bonat, Ph.D., Bishes Rayamajhi, MS. February 03, 2021."
+      },
+      {
+        "title": "“Melanoma Skin Binary Image Classification using XGBoost Algorithm”",
+        "url": "https://medium.com/@tylereyarnell/melanoma-skin-binary-image-classification-using-xgboost-algorithm-f747c1338511",
+        "credit": "Tyler Yarnell, Ernest Bonat, Ph.D. April 10, 2019."
+      },
+      {
+        "title": "“Using C# to call Python RESTful API Web Services with Machine Learning Models”",
+        "url": "https://ernest-bonat.medium.com/using-c-to-call-python-restful-api-web-services-with-machine-learning-models-6d1af4b7787e",
+        "credit": "Ernest Bonat, Ph.D. Jan 24, 2018."
+      },
+      {
+        "title": "“Using C# to run Python Scripts with Machine Learning Models”",
+        "url": "https://medium.com/@ernest.bonat/using-c-to-run-python-scripts-with-machine-learning-models-a82cff74b027",
+        "credit": "Ernest Bonat, Ph.D. July 24, 2018."
+      },
+      {
+        "title": "“Refactoring Python Code for Machine Learning Projects. Python “Spaghetti Code” Everywhere!”",
+        "url": "https://ernest-bonat.medium.com/refactoring-python-code-for-machine-learning-projects-python-spaghetti-code-everywhere-daaa6c116bd1",
+        "credit": "Ernest Bonat, Ph.D., Jun 18, 2018."
+      }
+    ]
+  },
+  "news": {
+    "title": "Actualités & Perspectives",
+    "bgImage": "/assets/img/news-bg.png",
+    "lead": "Faire progresser l’innovation en IA dans la santé & les sciences de la vie",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "Restez informé des dernières avancées de BioGenAI Solutions. Nous partageons les nouvelles de l’entreprise, les innovations en IA, les faits marquants de la recherche, les évolutions du secteur et des éclairages scientifiques, en reliant les technologies émergentes à des applications concrètes en biotechnologie, en santé et en sciences de la vie."
+      },
+      {
+        "type": "paragraph",
+        "text": "Restez informé des dernières avancées de **BioGenAI Solutions**, notamment les annonces de l’entreprise, les faits marquants de la recherche, les innovations en IA, les événements du secteur, les collaborations et les technologies émergentes qui transforment la biotechnologie, la santé et les sciences de la vie."
+      },
+      {
+        "type": "paragraph",
+        "text": "Découvrez comment **l’Intelligence Artificielle, l’apprentissage automatique, l’IA Générative, l’IA Agentique, la bioinformatique et la biologie computationnelle** façonnent l’avenir de la découverte scientifique et de la médecine de précision."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nos actualités mettent l’accent sur :"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "**Actualités de l’entreprise** — Nouvelles de BioGenAI Solutions : nouvelles capacités, projets, collaborations et étapes clés de l’entreprise.",
+          "**IA & Technologie** — Avancées en Apprentissage Automatique, Deep Learning, IA Générative, LLM, RAG, IA Agentique et technologies émergentes.",
+          "**Faits marquants de la recherche** — Nouvelles recherches, publications, expériences et découvertes scientifiques en IA et en sciences de la vie.",
+          "**Santé & Sciences de la vie** — Avancées majeures en biotechnologie, médecine de précision, découverte de médicaments, bioinformatique et IA en santé.",
+          "**Événements & Présentations** — Conférences, présentations techniques, ateliers, meetups et activités pédagogiques impliquant BioGenAI.",
+          "**Partenariats & Collaboration** — Nouvelles opportunités et collaborations avec des organisations de biotechnologie, pharmaceutiques, de santé, de recherche et technologiques."
+        ]
+      }
+    ],
+    "featuredHeading": "Actualités à la une",
+    "featuredTag": "Featured"
+  },
+  "partners": {
+    "title": "Partenaires",
+    "bgImage": "/assets/img/who-we-serve-bg.png",
+    "lead": "Chez BioGenAI Solutions, nous croyons qu’une innovation porteuse de sens naît de la collaboration.",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "Nous nous associons à des organisations qui réunissent **expertise scientifique, connaissance du secteur de la santé, technologies avancées et Intelligence Artificielle** pour relever des défis complexes et accélérer l’innovation en biotechnologie, en santé et en sciences de la vie."
+      }
+    ],
+    "focus": "Nos partenariats portent sur :",
+    "items": [
+      {
+        "icon": "biotech",
+        "title": "Entreprises de biotechnologie & pharmaceutiques",
+        "text": "Collaborer sur la découverte de médicaments pilotée par l’IA, la recherche de biomarqueurs, la génomique, la médecine de précision et l’analyse prédictive."
+      },
+      {
+        "icon": "provider",
+        "title": "Organisations de santé",
+        "text": "Développer des solutions intelligentes pour les données cliniques, l’analytique en santé, l’automatisation des workflows, l’interopérabilité et l’aide à la décision."
+      },
+      {
+        "icon": "research",
+        "title": "Institutions de recherche & universitaires",
+        "text": "Faire progresser la recherche collaborative en IA, biostatistique, bioinformatique, biologie computationnelle et technologies scientifiques émergentes."
+      },
+      {
+        "icon": "cloud",
+        "title": "Partenaires IA & Technologie",
+        "text": "Associer cloud computing, apprentissage automatique, IA Générative, RAG, IA Agentique et technologies de données pour créer des solutions évolutives."
+      },
+      {
+        "icon": "data",
+        "title": "Partenaires de données & scientifiques",
+        "text": "Relier des jeux de données spécialisés, des connaissances scientifiques et une expertise analytique pour accélérer la recherche et la découverte."
+      },
+      {
+        "icon": "partners",
+        "title": "Partenaires d’innovation & stratégiques",
+        "text": "Construire des relations durables qui transforment des idées innovantes en solutions d’IA concrètes, responsables et à fort impact."
+      }
+    ],
+    "carouselLabel": "Navigation du carrousel des partenaires",
+    "closing": "Ensemble, nous faisons progresser la science, accélérons la découverte et construisons la prochaine génération de solutions intelligentes pour la santé et les sciences de la vie.",
+    "button": "Contactez BioGenAI Solutions dès aujourd’hui"
+  },
+  "about": {
+    "title": "À propos",
+    "bgImage": "/assets/img/about-bg.png",
+    "paragraphs": [
+      "BioGenAI Solutions est une entreprise de conseil spécialisée en Intelligence Artificielle, Bioinformatique et Technologie de la Santé, dédiée à la transformation des soins de santé et des sciences de la vie grâce à une innovation responsable et centrée sur l'humain.",
+      "Nous aidons les fournisseurs de soins de santé, les entreprises de biotechnologie, les organisations pharmaceutiques, les institutions de recherche et les entreprises à tirer parti de la puissance des LLM, RAG, AI Agentique, Apprentissage Machine, Apprentissage Profond, Ingénierie des Données, Bioinformatique, Génomique et interopérabilité HL7 pour accélérer la découverte, améliorer les résultats des patients et débloquer des insights exploitables à partir de données complexes."
+    ],
+    "founder": {
+      "initials": "EB",
+      "name": "Ernest Bonat, Ph.D.",
+      "role": "Fondateur & Principal — Professeur de Science des Données, Ingénieur AI Senior, Scientifique en Bioinformatique",
+      "bio": "Plus de 25 ans d'expérience en ingénierie logicielle et plus de 8 ans à développer des solutions avancées en Apprentissage Machine, AI Générative, AI Agentique, Biostatistiques, Bioinformatique et Biologie Computationnelle."
+    },
+    "stats": [
+      {
+        "value": "29+",
+        "label": "Années d'ingénierie logicielle"
+      },
+      {
+        "value": "18+",
+        "label": "Années en ML & AI Générative"
+      },
+      {
+        "value": "20",
+        "label": "Secteurs desservis"
+      },
+      {
+        "value": "24h",
+        "label": "Engagement de temps de réponse"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "bgImage": "/assets/img/contact-bg.png",
+    "lead": "Remplissez le formulaire et notre équipe vous répondra dans les 24 heures.",
+    "disclaimer": "Chez BioGenAI Solutions, nous valorisons votre confiance et nous engageons à maintenir la confidentialité et la sécurité de vos informations. Toute information soumise via notre site web est utilisée exclusivement pour répondre à vos demandes, fournir des services de conseil professionnels et vous tenir informé des développements pertinents en Intelligence Artificielle, Biostatistiques, Bioinformatique, Médecine de Précision, Technologie de la Santé et Sciences de la Vie. Vous pouvez vous désinscrire des communications à tout moment. Veuillez consulter notre Politique de Confidentialité pour en savoir plus sur nos pratiques de protection des données et de confidentialité.",
+    "form": {
+      "honeypot": "Ne remplissez pas ce champ si vous êtes humain :",
+      "firstName": "Prénom",
+      "lastName": "Nom de Famille",
+      "email": "E-mail",
+      "jobTitle": "Titre du Poste",
+      "company": "Société",
+      "interest": "Intéressé par",
+      "comments": "Commentaires",
+      "interestPlaceholder": "Sélectionnez une option",
+      "interestOptions": [
+        "Apprentissage Automatique",
+        "Ingénierie des Données",
+        "Apprentissage Profond",
+        "IA Générative",
+        "Agent IA",
+        "COMPÉTENCES IA",
+        "Automatisation IA",
+        "Bioinformatique",
+        "Biostatistique",
+        "Biologie Computationnelle",
+        "Médecine de Précision",
+        "Découverte de Médicaments",
+        "Intégration des Soins de Santé",
+        "Modèles de Langage de Grande Taille",
+        "Génération Augmentée par Récupération",
+        "Systèmes Multi-Agents",
+        "Autres"
+      ],
+      "commentsPlaceholder": "Parlez-nous de votre projet ou question…",
+      "recaptcha": "Protégé par reCAPTCHA",
+      "submit": "Soumettre",
+      "error": "Veuillez remplir les champs obligatoires avant d’envoyer.",
+      "success": "Merci — votre message a été préparé. Nous répondrons dans les 24 heures."
+    }
+  },
+  "footer": {
+    "tagline": "Solutions avancées et évolutives en IA et bioinformatique pour la médecine de précision et l'innovation en santé.",
+    "exploreHeading": "Explorer",
+    "companyHeading": "Société",
+    "legalHeading": "Légal",
+    "links": {
+      "solutions": "Solutions",
+      "services": "Services",
+      "research": "Recherche",
+      "news": "Actualités",
+      "partners": "Partenaires",
+      "about": "À propos",
+      "principles": "Vision & Mission",
+      "contact": "Contact",
+      "legal": "Légal",
+      "privacy": "Politique de Confidentialité",
+      "terms": "Conditions de Service"
+    },
+    "copyright": "BioGenAI Solutions. Tous droits réservés."
+  }
+}

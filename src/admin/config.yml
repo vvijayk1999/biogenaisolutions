@@ -1,0 +1,457 @@
+# Decap CMS — content manager for the BioGenAI Solutions website.
+#
+# Open https://<site>/admin and sign in with the email and password from
+# your Netlify Identity invitation. Every save is committed to the main
+# branch (through Netlify Git Gateway); Netlify then rebuilds the site
+# (about a minute). When English text changes, a GitHub Action translates it
+# into the other ten languages and commits that too (a few minutes).
+#
+# Edit English only. The other languages are filled in automatically; see the
+# "Translations" collection for corrections.
+
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: 'Create {{collection}} “{{slug}}”'
+    update: 'Update {{collection}} “{{slug}}”'
+    delete: 'Delete {{collection}} “{{slug}}”'
+    uploadMedia: 'Upload “{{path}}”'
+    deleteMedia: 'Delete “{{path}}”'
+
+# Local editing without GitHub: run `npx decap-server` and `npm start`, then
+# open http://localhost:8080/admin/.
+local_backend: true
+
+media_folder: content/uploads
+public_folder: /uploads
+
+site_url: https://biogenaisolutions.com
+display_url: https://biogenaisolutions.com
+logo_url: /assets/img/logo.png
+
+# ---------------------------------------------------------------------------
+# Shared definitions (YAML anchors, reused below with *name)
+# ---------------------------------------------------------------------------
+
+# Card and section bodies are a list of blocks. Each block picks its own
+# layout, so the text fields only ever need **bold** for emphasis.
+x-block-types: &block_types
+  - label: Paragraph
+    name: paragraph
+    widget: object
+    summary: '{{fields.text}}'
+    fields:
+      - { label: Text, name: text, widget: text, hint: 'Wrap words in **double asterisks** to make them bold.' }
+  - label: Highlight line
+    name: highlight
+    widget: object
+    summary: '{{fields.text}}'
+    fields:
+      - { label: Text, name: text, widget: text, hint: 'A stand-alone line set in an accent panel, e.g. "Machine Learning + Generative AI + RAG".' }
+  - label: Closing note
+    name: note
+    widget: object
+    summary: '{{fields.text}}'
+    fields:
+      - { label: Text, name: text, widget: text, hint: 'A concluding remark, separated from the text above by a divider.' }
+  - label: Bullet list
+    name: bullets
+    widget: object
+    fields:
+      - { label: Items, name: items, widget: list, field: { label: Item, name: item, widget: text }, hint: 'One entry per item. **Bold** works here too.' }
+  - label: Numbered list
+    name: numbered
+    widget: object
+    fields:
+      - { label: Items, name: items, widget: list, field: { label: Item, name: item, widget: text }, hint: 'Numbered automatically; do not type the numbers.' }
+  - label: Pills
+    name: bubbles
+    widget: object
+    fields:
+      - { label: Items, name: items, widget: list, field: { label: Item, name: item, widget: string }, hint: 'Short labels shown as rounded pills, several per row.' }
+  - label: Flow (A → B → C)
+    name: flow
+    widget: object
+    fields:
+      - { label: Steps, name: items, widget: list, field: { label: Step, name: item, widget: string }, hint: 'Shown as a chain of connected pills.' }
+  - label: Numbered steps
+    name: steps
+    widget: object
+    fields:
+      - { label: Steps, name: items, widget: list, field: { label: Step, name: item, widget: string }, hint: 'A numbered pipeline that wraps; good for long chains.' }
+  - label: Stages
+    name: stages
+    widget: object
+    fields:
+      - label: Stages
+        name: items
+        widget: list
+        summary: '{{fields.name}}'
+        fields:
+          - { label: Name, name: name, widget: string }
+          - { label: Description, name: text, widget: text, required: false }
+          - { label: Chain, name: flow, widget: list, required: false, field: { label: Step, name: item, widget: string } }
+
+x-icons: &icons [ml, neural, nlp, xai, disease, biomarker, drug, precision, genai, rag, agent, layers, lifecycle, shield, strategy, genomics, stats, data, hl7, code, cloud, training, provider, biotech, pharma, research, enterprise, vision, mission, philosophy, partners, default]
+
+x-strings: &strings { label: Items, name: items, widget: list, field: { label: Item, name: item, widget: string } }
+
+# Every field of the home page. The English page and each translation use it.
+x-home-fields: &home_fields
+  - label: Search engines
+    name: meta
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Page title, name: title, widget: string, hint: 'Shown in the browser tab and in search results.' }
+      - { label: Description, name: description, widget: text, hint: 'Shown under the title in search results.' }
+
+  - label: Hero (top of the page)
+    name: hero
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Background image, name: bgImage, widget: image }
+      - { label: Eyebrow, name: eyebrow, widget: string }
+      - { label: Title — before the gradient, name: titleLead, widget: string }
+      - { label: Title — gradient words, name: titleHighlight, widget: string }
+      - { label: Title — after the gradient, name: titleTrail, widget: text }
+      - { label: Subtitle, name: subtitle, widget: text }
+      - { label: Main button, name: primaryButton, widget: string }
+      - { label: Second button, name: secondaryButton, widget: string }
+      - { label: Tags on the logo card, name: tags, widget: list, field: { label: Tag, name: tag, widget: string } }
+
+  - label: Core capabilities strip
+    name: capabilities
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Label, name: label, widget: string }
+      - *strings
+
+  - label: Solutions
+    name: solutions
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Heading, name: title, widget: string }
+      - { label: Lead line, name: lead, widget: string }
+      - { label: Background image, name: bgImage, widget: image }
+      - { label: Intro (over the image), name: intro, widget: list, typeKey: type, types: *block_types }
+      - label: Cards
+        name: items
+        widget: list
+        summary: '{{fields.title}}'
+        hint: 'Card titles also make up the Solutions menu.'
+        fields:
+          - { label: Icon, name: icon, widget: select, options: *icons }
+          - { label: Title, name: title, widget: string }
+          - { label: Tagline, name: tagline, widget: string, required: false }
+          - { label: Body, name: blocks, widget: list, typeKey: type, types: *block_types }
+      - { label: Carousel name (screen readers), name: carouselLabel, widget: string }
+
+  - label: Services
+    name: services
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Heading, name: title, widget: string }
+      - { label: Lead line, name: lead, widget: string }
+      - { label: Background image, name: bgImage, widget: image }
+      - { label: Intro (over the image), name: intro, widget: list, typeKey: type, types: *block_types }
+      - label: Cards
+        name: items
+        widget: list
+        summary: '{{fields.title}}'
+        hint: 'Card titles also make up the Services menu.'
+        fields:
+          - { label: Icon, name: icon, widget: select, options: *icons }
+          - { label: Title, name: title, widget: string }
+          - { label: Tagline, name: tagline, widget: string, required: false }
+          - { label: Body, name: blocks, widget: list, typeKey: type, types: *block_types }
+      - { label: Carousel name (screen readers), name: carouselLabel, widget: string }
+
+  - label: Vision, Mission & Philosophy
+    name: principles
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Heading, name: title, widget: string }
+      - { label: Lead line, name: lead, widget: string }
+      - { label: Background image, name: bgImage, widget: image }
+      - label: Cards
+        name: items
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+          - { label: Icon, name: icon, widget: select, options: *icons }
+          - { label: Title, name: title, widget: string }
+          - { label: Text, name: text, widget: text }
+
+  - label: Research
+    name: research
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Heading, name: title, widget: string }
+      - { label: Lead line, name: lead, widget: string }
+      - { label: Background image, name: bgImage, widget: image }
+      - { label: Intro (over the image), name: intro, widget: list, typeKey: type, types: *block_types }
+      - label: Research series card
+        name: series
+        widget: object
+        fields:
+          - { label: Icon, name: icon, widget: select, options: *icons }
+          - { label: Title, name: title, widget: string, hint: 'Stays in English in every language.' }
+          - { label: Link, name: url, widget: string }
+          - { label: Tagline, name: tagline, widget: string }
+          - { label: Body, name: blocks, widget: list, typeKey: type, types: *block_types }
+      - { label: Papers heading, name: papersHeading, widget: string }
+      - label: Published papers
+        name: papers
+        widget: list
+        summary: '{{fields.title}}'
+        hint: 'Newest first. Titles and author lines stay in English in every language.'
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Link, name: url, widget: string }
+          - { label: Authors and date, name: credit, widget: string }
+
+  - label: News section
+    name: news
+    widget: object
+    collapsed: true
+    hint: 'The articles themselves are in the News collection.'
+    fields:
+      - { label: Heading, name: title, widget: string }
+      - { label: Lead line, name: lead, widget: string }
+      - { label: Background image, name: bgImage, widget: image }
+      - { label: Intro (over the image), name: intro, widget: list, typeKey: type, types: *block_types }
+      - { label: Featured heading, name: featuredHeading, widget: string }
+      - { label: Featured tag, name: featuredTag, widget: string }
+
+  - label: Partners
+    name: partners
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Heading, name: title, widget: string }
+      - { label: Lead line, name: lead, widget: string }
+      - { label: Background image, name: bgImage, widget: image }
+      - { label: Intro (over the image), name: intro, widget: list, typeKey: type, types: *block_types }
+      - { label: Line above the carousel, name: focus, widget: string }
+      - label: Partner cards
+        name: items
+        widget: list
+        summary: '{{fields.title}}'
+        fields:
+          - { label: Icon, name: icon, widget: select, options: *icons }
+          - { label: Title, name: title, widget: string }
+          - { label: Text, name: text, widget: text }
+      - { label: Carousel name (screen readers), name: carouselLabel, widget: string }
+      - { label: Closing text, name: closing, widget: text }
+      - { label: Button, name: button, widget: string }
+
+  - label: About
+    name: about
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Heading, name: title, widget: string }
+      - { label: Background image, name: bgImage, widget: image }
+      - { label: Paragraphs, name: paragraphs, widget: list, field: { label: Paragraph, name: paragraph, widget: text } }
+      - label: Founder
+        name: founder
+        widget: object
+        fields:
+          - { label: Initials, name: initials, widget: string }
+          - { label: Name, name: name, widget: string }
+          - { label: Role, name: role, widget: string }
+          - { label: Bio, name: bio, widget: text }
+      - label: Stats
+        name: stats
+        widget: list
+        summary: '{{fields.value}} {{fields.label}}'
+        fields:
+          - { label: Number, name: value, widget: string }
+          - { label: Label, name: label, widget: string }
+
+  - label: Contact
+    name: contact
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Heading, name: title, widget: string }
+      - { label: Background image, name: bgImage, widget: image }
+      - { label: Lead line, name: lead, widget: string }
+      - { label: Privacy note, name: disclaimer, widget: text }
+      - label: Form
+        name: form
+        widget: object
+        collapsed: true
+        fields:
+          - { label: First name label, name: firstName, widget: string }
+          - { label: Last name label, name: lastName, widget: string }
+          - { label: Email label, name: email, widget: string }
+          - { label: Job title label, name: jobTitle, widget: string }
+          - { label: Company label, name: company, widget: string }
+          - { label: Interest label, name: interest, widget: string }
+          - { label: Interest placeholder, name: interestPlaceholder, widget: string }
+          - { label: Interest options, name: interestOptions, widget: list, field: { label: Option, name: option, widget: string } }
+          - { label: Comments label, name: comments, widget: string }
+          - { label: Comments placeholder, name: commentsPlaceholder, widget: string }
+          - { label: reCAPTCHA note, name: recaptcha, widget: string }
+          - { label: Submit button, name: submit, widget: string }
+          - { label: Error message, name: error, widget: string }
+          - { label: Success message, name: success, widget: string }
+          - { label: Spam-trap label (hidden), name: honeypot, widget: string }
+
+  - label: Footer
+    name: footer
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Tagline, name: tagline, widget: text }
+      - { label: '"Explore" heading', name: exploreHeading, widget: string }
+      - { label: '"Company" heading', name: companyHeading, widget: string }
+      - { label: '"Legal" heading', name: legalHeading, widget: string }
+      - label: Link labels
+        name: links
+        widget: object
+        collapsed: true
+        fields:
+          - { label: Solutions, name: solutions, widget: string }
+          - { label: Services, name: services, widget: string }
+          - { label: Research, name: research, widget: string }
+          - { label: News, name: news, widget: string }
+          - { label: Partners, name: partners, widget: string }
+          - { label: About, name: about, widget: string }
+          - { label: Vision & Mission, name: principles, widget: string }
+          - { label: Contact, name: contact, widget: string }
+          - { label: Legal, name: legal, widget: string }
+          - { label: Privacy Policy, name: privacy, widget: string }
+          - { label: Terms of Service, name: terms, widget: string }
+      - { label: Copyright (after © year), name: copyright, widget: string }
+
+  - label: Menu
+    name: nav
+    widget: object
+    collapsed: true
+    fields:
+      - { label: Home, name: home, widget: string }
+      - { label: Solutions, name: solutions, widget: string }
+      - { label: Services, name: services, widget: string }
+      - { label: Research, name: research, widget: string }
+      - { label: News, name: news, widget: string }
+      - { label: Partners, name: partners, widget: string }
+      - { label: About, name: about, widget: string }
+      - { label: Contact, name: contact, widget: string }
+      - { label: Solutions menu heading, name: solutionsHeading, widget: string }
+      - { label: Services menu heading, name: servicesHeading, widget: string }
+      - { label: Research menu heading, name: researchHeading, widget: string }
+      - { label: Research menu — series link, name: researchSeries, widget: string }
+      - { label: Research menu — papers link, name: researchPapers, widget: string }
+      - { label: News menu heading, name: newsHeading, widget: string }
+      - { label: About menu heading, name: aboutHeading, widget: string }
+      - { label: About menu — About, name: aboutAbout, widget: string }
+      - { label: About menu — Vision & Mission, name: aboutPrinciples, widget: string }
+      - { label: About menu — Contact, name: aboutContact, widget: string }
+
+  - label: Interface labels
+    name: ui
+    widget: object
+    collapsed: true
+    hint: 'Button captions and the labels screen readers announce.'
+    fields:
+      - { label: Contact button (top right), name: contactButton, widget: string }
+      - { label: Read more link, name: readMore, widget: string }
+      - { label: Search placeholder, name: searchPlaceholder, widget: string }
+      - { label: No search results, name: searchEmpty, widget: string }
+      - { label: 'Slide position, e.g. "{n} of {total}"', name: slideLabel, widget: string, hint: 'Keep {n} and {total}.' }
+      - { label: Logo description, name: logoAlt, widget: string }
+      - { label: Home link (screen readers), name: brandLabel, widget: string }
+      - { label: Main menu (screen readers), name: primaryNavLabel, widget: string }
+      - { label: Footer menu (screen readers), name: footerNavLabel, widget: string }
+      - { label: Search button, name: searchLabel, widget: string }
+      - { label: Search field, name: searchInputLabel, widget: string }
+      - { label: Close search, name: searchCloseLabel, widget: string }
+      - { label: Language button tooltip, name: languageTitle, widget: string }
+      - { label: Language menu, name: languageMenuLabel, widget: string }
+      - { label: Mobile menu button, name: menuToggleLabel, widget: string }
+      - { label: Previous card, name: previousCard, widget: string }
+      - { label: Next card, name: nextCard, widget: string }
+      - { label: Previous, name: previous, widget: string }
+      - { label: Next, name: next, widget: string }
+
+# ---------------------------------------------------------------------------
+# Collections
+# ---------------------------------------------------------------------------
+collections:
+  - name: home
+    label: Home page
+    description: 'Everything on the home page, in English. Changes are translated into the other languages automatically within a few minutes of saving.'
+    format: json
+    editor: { preview: false }
+    files:
+      - name: en
+        label: Home page (English)
+        file: content/home/en.json
+        fields: *home_fields
+
+  - name: news
+    label: News
+    label_singular: News article
+    description: 'News articles, in English. The newest four appear in the News menu. Titles, summaries and categories are translated automatically for the home page cards; the article pages stay in English.'
+    folder: content/news
+    extension: md
+    format: frontmatter
+    create: true
+    slug: '{{slug}}'
+    summary: '{{title}} — {{date}}'
+    sortable_fields: [date, title]
+    preview_path: 'news/{{slug}}'
+    editor: { preview: false }
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Date, name: date, widget: datetime, format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false, picker_utc: true }
+      - { label: Category, name: category, widget: string, hint: 'Shown above the title, e.g. "Research & Innovation".' }
+      - { label: Summary, name: summary, widget: text, hint: 'The teaser on the home page card, and the description search engines show.' }
+      - { label: Featured, name: featured, widget: boolean, default: false, required: false, hint: 'Shows this article in the large card at the top of the News section. Turn it on for one article at a time.' }
+      - { label: Draft, name: draft, widget: boolean, default: false, required: false, hint: 'Drafts are saved but not shown on the site.' }
+      - { label: Article, name: body, widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list, quote], editor_components: [] }
+
+  - name: pages
+    label: Legal pages
+    description: 'Legal, Privacy Policy and Terms of Service. English only.'
+    format: frontmatter
+    editor: { preview: false }
+    files:
+      - name: legal
+        label: Legal
+        file: content/pages/legal.md
+        fields: &page_fields
+          - { label: Title, name: title, widget: string }
+          - { label: Description (search engines), name: description, widget: text }
+          - { label: Last updated, name: updated, widget: string, hint: 'As shown on the page, e.g. "October 2026".' }
+          - { label: Sign-off lines, name: signoff, widget: list, required: false, field: { label: Line, name: line, widget: string }, hint: 'Bold lines at the end of the page. Optional.' }
+          - { label: Text, name: body, widget: markdown, buttons: [bold, italic, link, heading-two, heading-three, bulleted-list, numbered-list], editor_components: [] }
+      - { name: privacy, label: Privacy Policy, file: content/pages/privacy.md, fields: *page_fields }
+      - { name: terms, label: Terms of Service, file: content/pages/terms.md, fields: *page_fields }
+
+  - name: translations
+    label: Translations
+    description: 'The home page in the other languages, kept up to date automatically from the English page. Edit here only to correct a translation: a correction stays until the English text it came from changes, and is then replaced by a new translation. To add or remove cards or sections, edit the English page instead.'
+    format: json
+    editor: { preview: false }
+    files:
+      - { name: es, label: Español, file: content/home/es.json, fields: *home_fields }
+      - { name: fr, label: Français, file: content/home/fr.json, fields: *home_fields }
+      - { name: de, label: Deutsch, file: content/home/de.json, fields: *home_fields }
+      - { name: ar, label: العربية, file: content/home/ar.json, fields: *home_fields }
+      - { name: pt, label: Português, file: content/home/pt.json, fields: *home_fields }
+      - { name: ru, label: Русский, file: content/home/ru.json, fields: *home_fields }
+      - { name: uk, label: Українська, file: content/home/uk.json, fields: *home_fields }
+      - { name: ko, label: 한국어, file: content/home/ko.json, fields: *home_fields }
+      - { name: zh-CN, label: 中文 (简体), file: content/home/zh-CN.json, fields: *home_fields }
+      - { name: yue, label: 粵語, file: content/home/yue.json, fields: *home_fields }

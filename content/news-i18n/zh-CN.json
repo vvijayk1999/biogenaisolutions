@@ -1,0 +1,37 @@
+{
+  "ai-for-genomics-and-protein-research": {
+    "title": "面向基因组学与蛋白质研究的人工智能",
+    "summary": "结合机器学习、深度学习和生物数据分析，揭示 DNA、RNA、蛋白质和多组学数据集中的模式。",
+    "category": "Bioinformatics"
+  },
+  "biogenai-advances-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI 推进用于临床编码的自主人工智能",
+    "summary": "BioGenAI Solutions 正在探索智能多代理架构，将临床信息抽取、语义检索、人工智能辅助的医疗编码选择与验证相结合，以支持更准确、更高效的临床编码工作流。",
+    "category": "自主人工智能 · 医疗人工智能 · 临床智能"
+  },
+  "biogenai-expands-ai-solutions-for-healthcare-and-life-sciences": {
+    "title": "BioGenAI 扩展面向医疗健康与生命科学的人工智能解决方案",
+    "summary": "BioGenAI 持续在机器学习、生成式人工智能、自主人工智能、RAG、生物信息学和科学软件工程领域发展专业人工智能能力。",
+    "category": "Company News"
+  },
+  "biogenai-presents-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI 发布用于临床编码的自主人工智能",
+    "summary": "探讨多代理人工智能架构如何将临床信息转化为经过验证的医疗编码建议。",
+    "category": "Events"
+  },
+  "from-generative-ai-to-agentic-ai": {
+    "title": "从生成式人工智能到自主人工智能",
+    "summary": "探讨智能代理如何让人工智能超越问答，走向推理、工具使用、验证和工作流自动化。",
+    "category": "Artificial Intelligence"
+  },
+  "new-hybrid-rag-approaches-for-scientific-and-healthcare-data": {
+    "title": "面向科学与医疗数据的新型混合 RAG 方法",
+    "summary": "探讨语义检索、结构化数据、Text-to-SQL 和人工智能代理如何协同工作，改善科学知识的获取。",
+    "category": "Research & Innovation"
+  },
+  "predictive-ai-for-life-sciences": {
+    "title": "面向生命科学的预测性人工智能",
+    "summary": "机器学习持续为疾病预测、生物标志物发现、药物反应建模和精准医学提供强大的方法。",
+    "category": "Machine Learning"
+  }
+}

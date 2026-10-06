@@ -1,0 +1,1504 @@
+{
+  "meta": {
+    "title": "BioGenAI Solutions — Fortschrittliche KI für die Biotechnologiebranche.",
+    "description": "BioGenAI Solutions bietet intelligente KI- und Generative KI-Lösungen für Biostatistik, Bioinformatik, Computational Biology, Lebenswissenschaften und Gesundheitswesen. Wir unterstützen Biotechnologie-, Pharma- und Gesundheitsorganisationen dabei, komplexe biologische und klinische Daten in umsetzbare Erkenntnisse zu verwandeln, die wissenschaftliche Entdeckungen beschleunigen, die Entscheidungsfindung verbessern und die Präzisionsmedizin vorantreiben."
+  },
+  "ui": {
+    "brandLabel": "BioGenAI Solutions Startseite",
+    "logoAlt": "BioGenAI Solutions Logo",
+    "primaryNavLabel": "Hauptnavigation",
+    "searchLabel": "Suche",
+    "languageTitle": "Sprache auswählen",
+    "languageMenuLabel": "Sprache",
+    "contactButton": "Kontaktieren Sie uns",
+    "menuToggleLabel": "Menü umschalten",
+    "searchPlaceholder": "Durchsuchen Sie die Seite…",
+    "searchInputLabel": "Suche",
+    "searchCloseLabel": "Suche schließen",
+    "searchEmpty": "Keine Ergebnisse gefunden",
+    "previousCard": "Vorherige Karte",
+    "nextCard": "Nächste Karte",
+    "slideLabel": "{n} von {total}",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "readMore": "Mehr lesen",
+    "footerNavLabel": "Fußzeile"
+  },
+  "nav": {
+    "home": "Startseite",
+    "solutions": "Lösungen",
+    "services": "Dienstleistungen",
+    "research": "Forschung",
+    "news": "Nachrichten",
+    "partners": "Partner",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "solutionsHeading": "Lösungen",
+    "servicesHeading": "Dienstleistungen",
+    "researchHeading": "Forschung",
+    "newsHeading": "Neueste von BioGenAI Solutions",
+    "aboutHeading": "Über uns",
+    "researchSeries": "Anwendungen der Künstlichen Intelligenz in Biostatistik, Bioinformatik & Computational Biology",
+    "researchPapers": "Veröffentlichte Forschung & Fachartikel",
+    "aboutAbout": "Über uns",
+    "aboutPrinciples": "Vision, Mission & Philosophie",
+    "aboutContact": "Kontakt"
+  },
+  "hero": {
+    "bgImage": "/assets/img/hero-bg.png",
+    "eyebrow": "Fortschrittliche KI für die Biotechnologiebranche.",
+    "titleLead": "Intelligente KI und",
+    "titleHighlight": "Generative KI-Lösungen",
+    "titleTrail": "für Biostatistik, Bioinformatik, Computational Biology, Lebenswissenschaften und Gesundheitswesen.",
+    "subtitle": "BioGenAI Solutions bietet intelligente KI- und Generative KI-Lösungen für Biostatistik, Bioinformatik, Computational Biology, Lebenswissenschaften und Gesundheitswesen. Wir unterstützen Biotechnologie-, Pharma- und Gesundheitsorganisationen dabei, komplexe biologische und klinische Daten in umsetzbare Erkenntnisse zu verwandeln, die wissenschaftliche Entdeckungen beschleunigen, die Entscheidungsfindung verbessern und die Präzisionsmedizin vorantreiben.",
+    "primaryButton": "Ein Gespräch beginnen",
+    "secondaryButton": "Lösungen erkunden",
+    "tags": [
+      "Generative KI",
+      "KI-Agent",
+      "KI-FÄHIGKEITEN",
+      "KI-Automatisierung"
+    ]
+  },
+  "capabilities": {
+    "label": "Kernkompetenzen",
+    "items": [
+      "Maschinelles Lernen",
+      "Datenengineering",
+      "Tiefes Lernen",
+      "Generative KI",
+      "KI-Agent",
+      "KI-FÄHIGKEITEN",
+      "KI-Automatisierung",
+      "Bioinformatik",
+      "Biostatistik",
+      "Computational Biology",
+      "Präzisionsmedizin",
+      "Arzneimittelentdeckung",
+      "Integration im Gesundheitswesen",
+      "Große Sprachmodelle",
+      "Retrieval-Augmented Generation",
+      "Multi-Agenten-Systeme"
+    ]
+  },
+  "solutions": {
+    "title": "Lösungen",
+    "bgImage": "/assets/img/solutions-bg.png",
+    "lead": "Warum BioGenAI Solutions?",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "BioGenAI vereint Disziplinen, die oft getrennt sind:"
+      },
+      {
+        "type": "highlight",
+        "text": "Künstliche Intelligenz + Maschinelles Lernen + Generative KI + Agentische KI + Biostatistik + Bioinformatik + Computational Biology + Data Engineering + Gesundheitswesen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dieser multidisziplinäre Ansatz ermöglicht es uns, sowohl die **Wissenschaft hinter dem Problem als auch das zur Lösung erforderliche Engineering zu verstehen.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wir helfen Organisationen aus Biotechnologie, Pharma, Gesundheitswesen und Forschung, von komplexen Datensätzen und innovativen Ideen zu prädiktiven Modellen, intelligenten KI-Anwendungen und skalierbaren wissenschaftlichen Lösungen zu gelangen."
+      }
+    ],
+    "carouselLabel": "Lösungen",
+    "items": [
+      {
+        "icon": "ml",
+        "title": "Maschinelles Lernen & prädiktive Analytik",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Wir entwickeln prädiktive Modelle, die Muster und Zusammenhänge in komplexen wissenschaftlichen und medizinischen Datensätzen erkennen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Unsere Kompetenzen umfassen:"
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**Klassifikation** — Klassifikation von Krankheiten, Patienten, genomischen, molekularen und biologischen Daten",
+              "**Regression** — Kontinuierliche klinische, biologische und betriebliche Ergebnisse vorhersagen",
+              "**Clustering** — Patientenpopulationen, Krankheitssubtypen und verborgene biologische Muster entdecken",
+              "**Ensemble Learning** — Mehrere Modelle kombinieren, um die Vorhersageleistung zu verbessern",
+              "**Prädiktive Analytik** — Historische und reale Daten in umsetzbare Zukunftserkenntnisse verwandeln"
+            ]
+          }
+        ]
+      },
+      {
+        "icon": "neural",
+        "title": "Deep Learning",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Wir wenden fortschrittliche neuronale Netze auf komplexe und hochdimensionale biomedizinische Daten an."
+          },
+          {
+            "type": "paragraph",
+            "text": "Deep Learning kann Folgendes unterstützen:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Genomische und DNA-/RNA-Sequenzanalyse",
+              "Proteinsequenzanalyse",
+              "Medizinische Bildgebung",
+              "Digitale Pathologie",
+              "Analyse molekularer Daten",
+              "Verarbeitung klinischer Texte",
+              "Multimodale biomedizinische Daten"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Durch die Verbindung von Deep Learning mit wissenschaftlichem Fachwissen helfen wir Organisationen, aussagekräftige Informationen aus Datensätzen zu gewinnen, die mit herkömmlichen Methoden schwer zu analysieren sind."
+          }
+        ]
+      },
+      {
+        "icon": "nlp",
+        "title": "Verarbeitung natürlicher Sprache",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Organisationen im Gesundheitswesen und in den Lebenswissenschaften erzeugen enorme Mengen unstrukturierter Informationen durch klinische Notizen, wissenschaftliche Publikationen, Laborberichte, Forschungsdokumente und regulatorische Unterlagen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Unsere Lösungen zur **Verarbeitung natürlicher Sprache (NLP)** helfen, diese Informationen in strukturiertes Wissen zu verwandeln."
+          },
+          {
+            "type": "paragraph",
+            "text": "Anwendungen umfassen:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Klinische Informationsextraktion",
+              "Analyse biomedizinischer Literatur",
+              "Klassifikation wissenschaftlicher Dokumente",
+              "Erkennung medizinischer Entitäten",
+              "Wissensentdeckung in der Forschung",
+              "Klinische und wissenschaftliche Textanalytik"
+            ]
+          }
+        ]
+      },
+      {
+        "icon": "xai",
+        "title": "Erklärbare KI",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Genauigkeit allein reicht für viele wissenschaftliche und medizinische Anwendungen nicht aus."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI setzt Techniken der **erklärbaren KI (XAI)** ein, damit Wissenschaftler, Forschende und Entscheidungsträger die Faktoren verstehen, die Modellvorhersagen beeinflussen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Erklärbarkeit kann Folgendes unterstützen:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Analyse der Merkmalswichtigkeit",
+              "Interpretation von Biomarkern",
+              "Modellvalidierung",
+              "Wissenschaftliche Untersuchung",
+              "Risikobewertung",
+              "Menschliche Aufsicht"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Unser Ziel ist es, KI-Systeme zu entwickeln, die nicht nur leistungsstark, sondern auch **transparent, interpretierbar und wissenschaftlich aussagekräftig** sind."
+          }
+        ]
+      },
+      {
+        "icon": "disease",
+        "title": "Krankheitsvorhersage",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Maschinelles Lernen kann komplexe Zusammenhänge zwischen klinischen, genomischen, laborbezogenen, umweltbezogenen und demografischen Variablen erkennen."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI entwickelt prädiktive Ansätze, die Forschung in folgenden Bereichen unterstützen können:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Vorhersage des Krankheitsrisikos",
+              "Krankheitsklassifikation",
+              "Krankheitsverlauf",
+              "Stratifizierung des Patientenrisikos",
+              "Prognose klinischer Ergebnisse"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Diese Modelle können Forschenden helfen, Krankheitsmuster besser zu verstehen und Variablen zu identifizieren, die mit Patientenergebnissen zusammenhängen."
+          }
+        ]
+      },
+      {
+        "icon": "biomarker",
+        "title": "Biomarker-Entdeckung",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Biomarker werden immer wichtiger für Krankheitserkennung, Patientenstratifizierung, Arzneimittelentwicklung und Präzisionsmedizin."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wir kombinieren **Maschinelles Lernen, Biostatistik, Bioinformatik und erklärbare KI**, um potenzielle Biomarker zu untersuchen in:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Genomische Daten",
+              "Genexpressionsdaten",
+              "Proteomische Daten",
+              "Labormessungen",
+              "Klinische Merkmale",
+              "Multi-Omics-Datensätze"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "KI kann Forschenden helfen, potenziell wichtige biologische Variablen aus Tausenden oder Millionen von Kandidatenmerkmalen zu priorisieren."
+          }
+        ]
+      },
+      {
+        "icon": "drug",
+        "title": "Arzneimittelentdeckung & Vorhersage des Arzneimittelansprechens",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Künstliche Intelligenz eröffnet neue Möglichkeiten im gesamten Lebenszyklus der Arzneimittelentdeckung und -entwicklung."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI setzt KI ein, um biologische, molekulare, experimentelle und klinische Informationen zu analysieren, die Folgendes unterstützen können:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Identifikation therapeutischer Zielstrukturen",
+              "Priorisierung von Kandidaten",
+              "Molekulare Analyse",
+              "Vorhersage des Arzneimittelansprechens",
+              "Toxizitätsmodellierung",
+              "Patientenstratifizierung",
+              "Forschung zur Arzneimittel-Umwidmung"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Die Kombination von prädiktivem Maschinellem Lernen mit Generativer und Agentischer KI kann intelligentere Forschungs-Workflows schaffen, die experimentelle Daten mit wissenschaftlichem Wissen verbinden."
+          }
+        ]
+      },
+      {
+        "icon": "precision",
+        "title": "Präzisionsmedizin",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Präzisionsmedizin erfordert, die Unterschiede zwischen Patienten zu verstehen, statt jede Patientenpopulation als identisch zu behandeln."
+          },
+          {
+            "type": "paragraph",
+            "text": "Unsere KI-Ansätze können Folgendes integrieren:"
+          },
+          {
+            "type": "highlight",
+            "text": "Genomik + Biomarker + Klinische Daten + Labordaten + Patientenmerkmale"
+          },
+          {
+            "type": "paragraph",
+            "text": "um Forschung zu Patientenstratifizierung, Krankheitsrisiko, Therapieansprechen und personalisierter Medizin zu unterstützen."
+          },
+          {
+            "type": "note",
+            "text": "Ziel ist es, komplexe Patientendaten in Erkenntnisse zu verwandeln, die individuellere Ansätze in der Gesundheitsversorgung voranbringen können."
+          }
+        ]
+      },
+      {
+        "icon": "genai",
+        "title": "Generative KI für wissenschaftliche Intelligenz",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Prädiktive Modelle beantworten Fragen wie:"
+          },
+          {
+            "type": "highlight",
+            "text": "\"Was wird wahrscheinlich geschehen?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Generative KI kann helfen, eine weitere wichtige Frage zu beantworten:"
+          },
+          {
+            "type": "highlight",
+            "text": "\"Was sagt uns unser Wissen darüber?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI kombiniert prädiktive Modelle mit **großen Sprachmodellen und Generativer KI**, um intelligente Systeme zu schaffen, die in natürlicher Sprache mit wissenschaftlichen Informationen interagieren können."
+          },
+          {
+            "type": "paragraph",
+            "text": "Anwendungen umfassen:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Wissenschaftliche Forschungsassistenten",
+              "Biomedizinische Wissensassistenten",
+              "Automatisierung von Literaturrecherchen",
+              "Zusammenfassung von Forschung",
+              "Klinische Informationsextraktion",
+              "Beantwortung wissenschaftlicher Fragen",
+              "Intelligente Dokumentenanalyse"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "So können Wissenschaftler natürlicher mit komplexen Forschungsinformationen interagieren und zugleich den Zeitaufwand für das Durchsuchen und Analysieren großer Dokumentensammlungen verringern."
+          }
+        ]
+      },
+      {
+        "icon": "rag",
+        "title": "Retrieval-Augmented Generation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Von großen Sprachmodellen allein sollte man nicht erwarten, dass sie das gesamte spezialisierte wissenschaftliche Wissen einer Organisation enthalten."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI nutzt **Retrieval-Augmented Generation (RAG)**, um Systeme der Generativen KI mit vertrauenswürdigen organisatorischen und wissenschaftlichen Informationen zu verbinden."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ein RAG-System kann relevante Informationen abrufen aus:"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Wissenschaftliche Publikationen",
+              "Forschungsdokumente",
+              "Klinisches Wissen",
+              "Interne Datenbanken",
+              "Experimentelle Ergebnisse",
+              "Biomedizinische Datensätze",
+              "Wissensdatenbanken von Unternehmen"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Die abgerufenen Informationen liefern dem KI-System zusätzlichen Kontext und helfen, Antworten zu erzeugen, die auf relevanten Quellen beruhen."
+          }
+        ]
+      },
+      {
+        "icon": "agent",
+        "title": "Agentische KI für intelligente Automatisierung",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Die nächste Entwicklungsstufe der KI geht über einzelne Modelle des Maschinellen Lernens und eigenständige Chatbots hinaus."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Agentische KI** ermöglicht es spezialisierten KI-Komponenten, zusammenzuarbeiten, Werkzeuge zu nutzen, auf Wissen zuzugreifen, Ergebnisse zu bewerten und mehrstufige Workflows auszuführen."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI entwickelt agentische KI-Architekturen für wissenschaftliche und medizinische Anwendungen, in denen spezialisierte Agenten unterschiedliche Aufgaben übernehmen können."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zum Beispiel:"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "Daten-Agent",
+              "Biostatistik-Agent",
+              "Agent für Maschinelles Lernen",
+              "Agent für wissenschaftliches Wissen",
+              "Validierungs-Agent",
+              "Menschliche Prüfung"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Jede Komponente konzentriert sich auf eine bestimmte Aufgabe, während das Gesamtsystem den vollständigen Workflow koordiniert."
+          },
+          {
+            "type": "note",
+            "text": "Dieser Ansatz kann mehr **Modularität, Skalierbarkeit, Erklärbarkeit, Wartbarkeit und Kontrolle** bieten als eine einzelne monolithische KI-Anwendung."
+          }
+        ]
+      },
+      {
+        "icon": "layers",
+        "title": "Über klassisches Maschinelles Lernen hinaus",
+        "blocks": [
+          {
+            "type": "highlight",
+            "text": "Maschinelles Lernen + Generative KI + RAG + Agentische KI"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI betrachtet Maschinelles Lernen und Generative KI nicht als konkurrierende Technologien."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sie lösen unterschiedliche Probleme und können deutlich leistungsfähiger werden, wenn sie sinnvoll integriert werden."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ein moderner BioGenAI-Workflow kann so aussehen:"
+          },
+          {
+            "type": "steps",
+            "items": [
+              "Biologische & klinische Daten",
+              "Biostatistische Analyse",
+              "Vorhersage durch Maschinelles Lernen",
+              "Erklärbare KI",
+              "Abruf wissenschaftlichen Wissens (RAG)",
+              "Schlussfolgern mit Generativer KI",
+              "Validierung agentischer KI & Workflow-Automatisierung",
+              "Wissenschaftliche Prüfung durch Menschen"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Diese Architektur verbindet die Vorhersagefähigkeiten des Maschinellen Lernens mit den Wissens-, Sprachinteraktions-, Orchestrierungs- und Automatisierungsfähigkeiten moderner KI."
+          }
+        ]
+      },
+      {
+        "icon": "lifecycle",
+        "title": "Von den Daten zur produktiven KI",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Unsere Arbeit deckt den gesamten KI-Lebenszyklus ab:"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "Wissenschaftliche Fragestellung",
+              "Data Engineering",
+              "Biostatistik",
+              "Maschinelles Lernen",
+              "Validierung",
+              "Erklärbarkeit",
+              "Generative KI",
+              "Agentische KI",
+              "Bereitstellung",
+              "Überwachung"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Jede Lösung beginnt mit dem Problem – nicht mit dem Algorithmus."
+          },
+          {
+            "type": "note",
+            "text": "Wir bewerten das wissenschaftliche oder geschäftliche Ziel, verstehen die verfügbaren Daten, wählen geeignete Methoden aus, entwickeln und validieren Modelle und bestimmen, wie KI verantwortungsvoll in die bestehenden Workflows der Organisation integriert werden kann."
+          }
+        ]
+      },
+      {
+        "icon": "shield",
+        "title": "Verantwortungsvolle und menschenzentrierte KI",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Gesundheitswesen und Biotechnologie erfordern einen höheren Standard der KI-Entwicklung."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI ist überzeugt, dass fortschrittliche KI wissenschaftliche Expertise und verantwortungsvolle menschliche Entscheidungen unterstützen – nicht ersetzen – sollte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Unser Ansatz legt Wert auf:"
+          },
+          {
+            "type": "highlight",
+            "text": "Wissenschaftliche Strenge • Erklärbarkeit • Validierung • Datenqualität • Datenschutz • Sicherheit • Menschliche Aufsicht • Verantwortungsvolle KI"
+          },
+          {
+            "type": "note",
+            "text": "Das Ziel ist nicht einfach, immer ausgefeiltere Algorithmen zu entwickeln. Es geht darum, **KI-Systeme zu schaffen, die Wissenschaftler, Forschende, Fachkräfte im Gesundheitswesen und Organisationen verstehen und verantwortungsvoll nutzen können.**"
+          }
+        ]
+      }
+    ]
+  },
+  "services": {
+    "title": "Dienstleistungen",
+    "bgImage": "/assets/img/capabilities-bg.png",
+    "lead": "Warum BioGenAI Services wählen?",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "Viele Technologieunternehmen verstehen Software. Manche verstehen Künstliche Intelligenz. Andere sind auf wissenschaftliche Analytik spezialisiert."
+      },
+      {
+        "type": "paragraph",
+        "text": "**BioGenAI vereint diese Disziplinen.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "Unsere Expertise umfasst:"
+      },
+      {
+        "type": "highlight",
+        "text": "KI + Maschinelles Lernen + Generative KI + Agentische KI + Biostatistik + Bioinformatik + Computational Biology + Data Engineering + Software Engineering + Gesundheitswesen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Diese Kombination ermöglicht es uns, sowohl die **wissenschaftliche Herausforderung als auch die zu ihrer Lösung erforderliche Technologie zu verstehen.**"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wir liefern nicht einfach KI-Technologie. Wir arbeiten mit unseren Kunden zusammen, um intelligente, wissenschaftlich fundierte Lösungen zu entwickeln, die auf ihre Daten, Workflows, Ziele und Nutzer zugeschnitten sind."
+      }
+    ],
+    "carouselLabel": "Dienstleistungen",
+    "items": [
+      {
+        "icon": "strategy",
+        "title": "KI-Strategie & Beratung",
+        "tagline": "KI-Chancen in praxisnahe Lösungen verwandeln",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Erfolgreiche KI-Einführung beginnt damit, die richtigen Probleme zu identifizieren."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI arbeitet mit wissenschaftlichen, technischen und geschäftlichen Teams zusammen, um Chancen zu bewerten, Anforderungen zu definieren, geeignete Technologien auszuwählen und praxisnahe Strategien zur KI-Implementierung zu entwickeln."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Leistungen umfassen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Entwicklung von KI-Strategie & Roadmap",
+              "Bewertungen der KI-Reife",
+              "Identifikation von KI-Anwendungsfällen",
+              "Technische Machbarkeitsstudien",
+              "KI-Architekturdesign",
+              "Technologiebewertung & -auswahl",
+              "Entwicklung von Proofs of Concept",
+              "Planung verantwortungsvoller KI"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Unser Ziel ist es, Kunden dabei zu helfen, in KI-Initiativen zu investieren, die echten **wissenschaftlichen, betrieblichen und geschäftlichen Mehrwert** schaffen."
+          }
+        ]
+      },
+      {
+        "icon": "ml",
+        "title": "Entwicklung von Maschinellem Lernen & prädiktiver KI",
+        "tagline": "Intelligenz aus Ihren Daten gewinnen",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI entwirft und entwickelt Systeme für Maschinelles Lernen und Deep Learning für komplexe biologische, klinische, wissenschaftliche und medizinische Datensätze."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Kompetenzen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Klassifikation",
+              "Regression",
+              "Clustering",
+              "Ensemble Learning",
+              "Deep Learning",
+              "Verarbeitung natürlicher Sprache",
+              "Computer Vision",
+              "Prädiktive Analytik",
+              "Erklärbare KI"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Zu den Anwendungen können **Krankheitsvorhersage, Patientenstratifizierung, Biomarker-Identifikation, Vorhersage des Arzneimittelansprechens, Klassifikation biologischer Sequenzen, Prognose klinischer Ergebnisse und Gesundheitsanalytik** gehören."
+          },
+          {
+            "type": "note",
+            "text": "Unsere Leistungen gehen über die Modellentwicklung hinaus und umfassen Feature Engineering, Modellbewertung, Erklärbarkeit, Validierung, Bereitstellung und Überwachung."
+          }
+        ]
+      },
+      {
+        "icon": "genai",
+        "title": "Entwicklung von Generativer KI & LLMs",
+        "tagline": "Wissenschaftliches Wissen in intelligente Anwendungen verwandeln",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI entwickelt maßgeschneiderte **Anwendungen mit Generativer KI und großen Sprachmodellen** für Organisationen aus Biotechnologie, Gesundheitswesen und Wissenschaft."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wir verbinden moderne Sprachmodelle mit organisatorischem Wissen, wissenschaftlicher Literatur, Datenbanken und bestehenden Anwendungen, um intelligente Systeme zu schaffen, die auf bestimmte Workflows zugeschnitten sind."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Leistungen umfassen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Anwendungen der Generativen KI",
+              "Wissenschaftliche KI-Assistenten",
+              "KI-Assistenten für das Gesundheitswesen",
+              "LLM-Integration",
+              "Intelligente Dokumentenverarbeitung",
+              "Beantwortung wissenschaftlicher Fragen",
+              "Klinische Informationsextraktion",
+              "Prompt Engineering",
+              "Modellbewertung",
+              "Entwicklung von LLM-Anwendungen"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Wir konzentrieren uns auf KI-Anwendungen, die den Zugang zu Wissen verbessern und dabei angemessene **Genauigkeit, Validierung, Sicherheit und menschliche Aufsicht** gewährleisten."
+          }
+        ]
+      },
+      {
+        "icon": "rag",
+        "title": "RAG & wissenschaftliche Wissenssysteme",
+        "tagline": "KI mit vertrauenswürdigem wissenschaftlichem Wissen verbinden",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Große Sprachmodelle werden deutlich nützlicher, wenn sie auf die vertrauenswürdigen Informationen einer Organisation zugreifen können."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI entwirft **Retrieval-Augmented-Generation-(RAG-)**Systeme, die KI-Modelle mit wissenschaftlichen Publikationen, internen Dokumenten, Datenbanken, klinischen Informationen und Unternehmenswissen verbinden."
+          },
+          {
+            "type": "paragraph",
+            "text": "**RAG-Kompetenzen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Semantische Suche",
+              "Vektordatenbanken",
+              "Hybrides RAG",
+              "Strukturiertes RAG",
+              "Text-to-SQL",
+              "Integration von Wissensgraphen",
+              "Abruf wissenschaftlicher Dokumente",
+              "Wissensassistenten für Unternehmen",
+              "RAG-Bewertung & -Validierung"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Diese Systeme ermöglichen es Forschenden und Fachleuten, Fragen in natürlicher Sprache zu stellen und Antworten zu erhalten, die auf relevanten organisatorischen oder wissenschaftlichen Informationen beruhen."
+          }
+        ]
+      },
+      {
+        "icon": "agent",
+        "title": "Entwicklung agentischer KI",
+        "tagline": "Intelligente Systeme bauen, die schlussfolgern, zusammenarbeiten & handeln",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI entwickelt **agentische KI-Systeme**, die spezialisierte KI-Agenten koordinieren, auf Werkzeuge und Daten zugreifen, Workflows ausführen, Ergebnisse bewerten und mit menschlichen Fachleuten zusammenarbeiten können."
+          },
+          {
+            "type": "paragraph",
+            "text": "Statt sich auf ein einzelnes KI-Modell zu verlassen, können Multi-Agenten-Architekturen komplexe Probleme auf spezialisierte Agenten aufteilen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ein wissenschaftlicher Workflow könnte Folgendes umfassen:"
+          },
+          {
+            "type": "flow",
+            "items": [
+              "Daten-Agent",
+              "Bioinformatik-Agent",
+              "Agent für Maschinelles Lernen",
+              "Forschungs-Agent",
+              "Validierungs-Agent",
+              "Menschliche Prüfung"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "**Leistungen umfassen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Entwicklung von KI-Agenten",
+              "Multi-Agenten-Architekturen",
+              "Design agentischer Workflows",
+              "Werkzeugfähige KI-Agenten",
+              "Wissenschaftliche Forschungsagenten",
+              "Agenten für Workflows im Gesundheitswesen",
+              "Human-in-the-Loop-Systeme",
+              "Validierung & Überwachung von Agenten"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Agentische KI kann anspruchsvolle Workflows automatisieren und dabei die menschliche Aufsicht an kritischen Entscheidungspunkten bewahren."
+          }
+        ]
+      },
+      {
+        "icon": "genomics",
+        "title": "Bioinformatik & Computational Biology",
+        "tagline": "Biologische Daten in wissenschaftliches Wissen verwandeln",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI bietet rechnergestützte Expertise für die Analyse und Interpretation komplexer biologischer Informationen."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Fachgebiete**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Genomik",
+              "DNA-/RNA-Sequenzanalyse",
+              "Transkriptomik",
+              "Proteomik",
+              "Proteinsequenzanalyse",
+              "Multi-Omics",
+              "Biomarker-Entdeckung",
+              "Biologisches Data Mining",
+              "Computergestützte Modellierung"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Wir integrieren **Bioinformatik mit Maschinellem Lernen und moderner KI**, damit Forschende Muster erkennen, biologische Sequenzen klassifizieren, Biomarker untersuchen und aussagekräftiges Wissen aus hochdimensionalen Datensätzen gewinnen können."
+          }
+        ]
+      },
+      {
+        "icon": "stats",
+        "title": "Biostatistik & fortgeschrittene Analytik",
+        "tagline": "Wissenschaftliche Strenge hinter intelligenten Entscheidungen",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "KI-Modelle sind am stärksten, wenn sie durch eine fundierte statistische Methodik gestützt werden."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI bietet Biostatistik und fortgeschrittene Analytik, damit Organisationen ihre Daten verstehen, Hypothesen testen, Unsicherheit bewerten und wissenschaftlich belastbare Analyse-Workflows entwickeln können."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Leistungen umfassen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Explorative Datenanalyse",
+              "Statistische Modellierung",
+              "Versuchsplanung",
+              "Prädiktive Modellierung",
+              "Überlebenszeitanalyse",
+              "Merkmalsanalyse",
+              "Klinische & biomedizinische Analytik",
+              "Bewertung der Modellleistung"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Wir kombinieren **Biostatistik + Maschinelles Lernen + KI**, um Analyselösungen zu schaffen, die technologisch fortschrittlich und wissenschaftlich aussagekräftig sind."
+          }
+        ]
+      },
+      {
+        "icon": "data",
+        "title": "Data Engineering für KI & Lebenswissenschaften",
+        "tagline": "Die Datengrundlage für intelligente Systeme schaffen",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "KI ist nur so zuverlässig wie die Daten, auf denen sie beruht."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI entwirft Datenarchitekturen und Engineering-Pipelines, die biologische, klinische, Forschungs- und Betriebsinformationen für Analytik und KI-Anwendungen aufbereiten."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Leistungen umfassen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Data Engineering",
+              "ETL-/ELT-Pipelines",
+              "Datenintegration",
+              "Datenbereinigung & -transformation",
+              "Data Warehousing",
+              "Data Lakes",
+              "Datenbankentwicklung",
+              "API-Entwicklung",
+              "Cloud-Datenplattformen",
+              "KI-fähige Datenpipelines"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Wir helfen Organisationen, von fragmentierten Datensätzen zu integrierten, zuverlässigen und skalierbaren Datenumgebungen zu gelangen."
+          }
+        ]
+      },
+      {
+        "icon": "hl7",
+        "title": "Datenintegration im Gesundheitswesen",
+        "tagline": "Klinische Systeme und intelligente Anwendungen verbinden",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "KI im Gesundheitswesen erfordert häufig die Integration über klinische Systeme, Datenbanken, APIs und Unternehmensanwendungen hinweg."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI bietet Interoperabilitäts- und Integrationsleistungen im Gesundheitswesen, damit Organisationen Daten sicher über ihre Technologieumgebungen hinweg verbinden können."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Kompetenzen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "HL7-Integration",
+              "FHIR-Integration",
+              "EHR/EMR-Integration",
+              "APIs für das Gesundheitswesen",
+              "Klinische Datenpipelines",
+              "Datenbankintegration",
+              "Datenmigration im Gesundheitswesen",
+              "Transformation klinischer Daten"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Diese Kompetenzen bilden die Datengrundlage für Analytik, KI-Assistenten, prädiktive Modelle und intelligente Workflows im Gesundheitswesen."
+          }
+        ]
+      },
+      {
+        "icon": "code",
+        "title": "Wissenschaftliche Softwareentwicklung",
+        "tagline": "Wissenschaftliche Ideen in produktive Anwendungen verwandeln",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Forschungsmodelle und Prototypen schaffen erst dann Wert, wenn sie in nutzbare Anwendungen überführt werden können."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI bietet maßgeschneidertes wissenschaftliches Software Engineering, um Forschungskonzepte und KI-Modelle in skalierbare Anwendungen zu überführen."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Entwicklungsleistungen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "KI-Anwendungen",
+              "Wissenschaftliche Webanwendungen",
+              "Forschungsplattformen",
+              "Datenanalyse-Anwendungen",
+              "Klinische Anwendungen",
+              "Dashboards & Visualisierung",
+              "Backend-Systeme",
+              "APIs & Microservices",
+              "Datenbankanwendungen"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Unser Software-Engineering-Ansatz verbindet wissenschaftliche Anforderungen mit modernen Entwicklungspraktiken, um Projekte **vom Prototyp zur Produktion** zu bringen."
+          }
+        ]
+      },
+      {
+        "icon": "cloud",
+        "title": "Cloud-KI, MLOps & Bereitstellung",
+        "tagline": "KI vom Experiment in die Produktion bringen",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ein erfolgreiches Modell zu entwickeln ist nur ein Teil des KI-Lebenszyklus."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI hilft Organisationen, KI-Lösungen in Produktionsumgebungen bereitzustellen, zu überwachen, zu warten und zu skalieren."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Leistungen umfassen**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Cloud-KI-Architektur",
+              "Modellbereitstellung",
+              "MLOps",
+              "KI-/ML-Pipelines",
+              "Containerisierung",
+              "API-Bereitstellung",
+              "CI/CD",
+              "Leistungsüberwachung",
+              "Modellversionierung",
+              "Kontinuierliche Verbesserung"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Wir unterstützen moderne Cloud-Umgebungen und skalierbare Architekturen für KI-Workloads in Unternehmen."
+          }
+        ]
+      },
+      {
+        "icon": "training",
+        "title": "KI-Schulung & Wissenstransfer",
+        "tagline": "KI-Expertise in Ihrer Organisation aufbauen",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Technologie schafft größeren Mehrwert, wenn Teams verstehen, wie sie sie effektiv einsetzen."
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI bietet maßgeschneiderte technische Schulungs- und Wissenstransferprogramme für Wissenschaftler, Forschende, Entwickler, Datenfachleute, technische Führungskräfte und Organisationen, die KI einführen."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Schulungsbereiche**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "Künstliche Intelligenz",
+              "Maschinelles Lernen",
+              "Generative KI",
+              "Große Sprachmodelle",
+              "RAG",
+              "Agentische KI",
+              "Python",
+              "Data Science",
+              "Bioinformatik",
+              "Verantwortungsvolle KI"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "Schulungen können auf die Technologien, Datensätze, Workflows und Geschäftsziele einer Organisation zugeschnitten werden."
+          }
+        ]
+      },
+      {
+        "icon": "lifecycle",
+        "title": "Unser End-to-End-Leistungsmodell",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI kann eine gesamte Initiative begleiten oder spezialisierte Expertise in einer bestimmten Phase einbringen."
+          },
+          {
+            "type": "stages",
+            "items": [
+              {
+                "name": "Entdecken",
+                "text": "Die wissenschaftliche oder geschäftliche Herausforderung verstehen und erkennen, wo KI Mehrwert schaffen kann.",
+                "flow": [
+                  "Strategie",
+                  "Anforderungen",
+                  "Datenbewertung",
+                  "Machbarkeit"
+                ]
+              },
+              {
+                "name": "Entwickeln",
+                "text": "Die passende wissenschaftliche und technische Lösung entwerfen und entwickeln.",
+                "flow": [
+                  "Data Engineering",
+                  "Biostatistik",
+                  "Bioinformatik",
+                  "Maschinelles Lernen",
+                  "Generative KI",
+                  "Agentische KI"
+                ]
+              },
+              {
+                "name": "Validieren",
+                "text": "Bewerten, ob die Lösung für ihren vorgesehenen Zweck zuverlässig funktioniert.",
+                "flow": [
+                  "Testen",
+                  "Modellbewertung",
+                  "Erklärbarkeit",
+                  "KI-Validierung",
+                  "Menschliche Prüfung"
+                ]
+              },
+              {
+                "name": "Bereitstellen",
+                "text": "Prototypen in skalierbare Anwendungen verwandeln.",
+                "flow": [
+                  "Software Engineering",
+                  "Cloud",
+                  "APIs",
+                  "MLOps",
+                  "Integration"
+                ]
+              },
+              {
+                "name": "Verbessern",
+                "text": "Das System weiter überwachen und verbessern, während sich Anforderungen, Daten und KI-Technologien weiterentwickeln.",
+                "flow": [
+                  "Überwachung",
+                  "Optimierung",
+                  "Modellaktualisierungen",
+                  "Kontinuierliche Innovation"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "principles": {
+    "title": "Vision, Mission & Philosophie",
+    "bgImage": "/assets/img/what-drives-us-bg.png",
+    "lead": "Was uns antreibt",
+    "items": [
+      {
+        "icon": "vision",
+        "title": "Vision",
+        "text": "Die Gesundheitsversorgung und Lebenswissenschaften zu revolutionieren, indem intelligente, personalisierte GenAI-Lösungen bereitgestellt werden, die lebensverändernde Entscheidungen ermöglichen."
+      },
+      {
+        "icon": "mission",
+        "title": "Mission",
+        "text": "Die Präzisionsmedizin und verantwortungsvolle GenAI-Lösungen zu verbinden, um personalisierte Gesundheitsversorgung zu bieten und die Lebenswissenschaften voranzubringen."
+      },
+      {
+        "icon": "philosophy",
+        "title": "Philosophie",
+        "text": "Wir entwickeln menschenzentrierte, ethisch fundierte GenAI, die die Versorgung personalisiert, Entscheidungen stärkt und die Zusammenarbeit fördert, um das Gesundheitswesen und die Lebenswissenschaften gemeinsam zu transformieren."
+      }
+    ]
+  },
+  "research": {
+    "title": "Forschung",
+    "bgImage": "/assets/img/research-bg.png",
+    "lead": "Was BioGenAI Research auszeichnet, ist unser multidisziplinärer Ansatz.",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "Wir verbinden **KI-Innovation mit biologischem, klinischem und statistischem Wissen** und können so komplexe Probleme sowohl aus wissenschaftlicher als auch aus technischer Perspektive untersuchen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Unsere Forschung konzentriert sich auf:"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "**Angewandte wissenschaftliche Innovation** — Forschung, die reale Probleme in Biotechnologie, Gesundheitswesen und Lebenswissenschaften löst.",
+          "**Fortschrittliche KI-Technologien** — Maschinelles Lernen, Deep Learning, Generative KI, LLMs, RAG, Agentische KI und multimodale KI.",
+          "**Expertise in den Lebenswissenschaften** — Bioinformatik, Genomik, Computational Biology, Biostatistik, Präzisionsmedizin und Arzneimittelentdeckung.",
+          "**Von der Forschung zur Lösung** — Forschungskonzepte in Prototypen, intelligente Anwendungen und produktionsreife KI-Lösungen überführen.",
+          "**Wissenschaftliche Strenge & Validierung** — Bewertung von Modellen, Methoden, Grenzen, Erklärbarkeit und Reproduzierbarkeit.",
+          "**Verantwortungsvolle KI** — Förderung von Transparenz, Datenschutz, Sicherheit, menschlicher Aufsicht und verantwortungsvoller wissenschaftlicher Nutzung."
+        ]
+      }
+    ],
+    "series": {
+      "icon": "research",
+      "title": "Artificial Intelligence Applications in Biostatistics, Bioinformatics & Computational Biology",
+      "url": "https://ernest-bonat.medium.com/machine-learning-applications-in-genomics-life-sciences-by-ernest-bonat-ph-d-83598e67ccbc",
+      "tagline": "Forschungsreihe von Ernest Bonat, Ph.D.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Unsere wichtigste Forschungsreihe, **Anwendungen der Künstlichen Intelligenz in Biostatistik, Bioinformatik und Computational Biology**, untersucht die Entwicklung und praktische Anwendung von KI im Gesundheitswesen und in den Lebenswissenschaften."
+        },
+        {
+          "type": "paragraph",
+          "text": "Die Forschung untersucht, wie Technologien wie **Maschinelles Lernen, große Sprachmodelle, RAG, Generative KI, Agentische KI, biologische Foundation Models, multimodale KI und fortgeschrittene Computational Biology** wissenschaftliche Entdeckung und Gesundheitswesen verändern. Die Reihe wurde ursprünglich 2018 veröffentlicht und im Juni 2026 aktualisiert."
+        }
+      ]
+    },
+    "papersHeading": "Veröffentlichte Forschung & Fachartikel",
+    "papers": [
+      {
+        "title": "“Developing and Deploying Hybrid AI Clinical Reasoning Systems”",
+        "url": "https://ernest-bonat.medium.com/developing-and-deploying-hybrid-ai-clinical-reasoning-systems-d5afffb56583",
+        "credit": "Ernest Bonat, Ph.D., Apr 22, 2026."
+      },
+      {
+        "title": "“Machine Learning Classification of Structural Protein Sequences for Drug Discovery”",
+        "url": "https://ernest-bonat.medium.com/machine-learning-classification-of-structural-protein-sequences-for-drug-discovery-48d7057e43b0",
+        "credit": "Paul London, M.S., Ernest Bonat, Ph.D., Jan 23, 2026."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 1: The Architecture)”",
+        "url": "https://medium.com/@kltejas5/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-1-the-4014f82ed815",
+        "credit": "Tejas Kumar Leelavathi, MS CS; Suyash Sreekumar, MS CS, Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 2: Text Embeddings)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-retrieval-augmented-generation-ff4e296e00b6",
+        "credit": "Suyash Sreekumar, MS CS · Tejas Kumar Leelavathi, MS CS · Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 3: Vector Databases and Retrieval)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-3-vector-af9cbc9515b5",
+        "credit": "Suyash Sreekumar, MS CS; Tejas Kumar Leelavathi, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 4: Prompt Engineering)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-4-prompt-b182c03224ef",
+        "credit": "Suyash Sreekumar, MS CS; Tejas Kumar Leelavathi, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 5: Evaluation with RAGAS)”",
+        "url": "https://medium.com/@kltejas5/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-5-c6fbde04a91a",
+        "credit": "Tejas Kumar Leelavathi, MS CS.; Suyash Sreekumar, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“Talking to Macromolecules: A GenAI Chatbot Assistant for Bioinformatics and Computational Biology”",
+        "url": "https://ernest-bonat.medium.com/talking-to-macromolecules-a-genai-chatbot-assistant-for-bioinformatics-and-computational-biology-3f437c566c9d",
+        "credit": "Ernest Bonat, Ph.D.· Chad Turner. May 24, 2025."
+      },
+      {
+        "title": "“From Data to Diagnostics: Advanced GenAI Solutions for Disease Prediction”",
+        "url": "https://ernest-bonat.medium.com/from-data-to-diagnostics-advanced-genai-solutions-for-disease-prediction-5aefa726f499",
+        "credit": "Ernest Bonat, Ph.D., Chad Turner. Apr 9, 2025."
+      },
+      {
+        "title": "“Advanced Paternity DNA Sequence Classification Using Dynamic Programming and Machine Learning Algorithms. Part 2”",
+        "url": "https://ernest-bonat.medium.com/advanced-paternity-dna-sequence-classification-using-dynamic-programming-and-machine-learning-889622345316",
+        "credit": "Ernest Bonat, Ph.D., Mohamed Abdulaziz Eisa, B.Sc. AI, Jan 19, 2025."
+      },
+      {
+        "title": "“Advanced Synthetic DNA Sequence Generation and Preprocessing for Natural Language Processing”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-synthetic-sequence-generation-and-preprocessing-for-natural-language-processing-7a06a051b3c1",
+        "credit": "Ernest Bonat, Ph.D., Jan 13, 2025."
+      },
+      {
+        "title": "“Using Machine Learning Models for Breast Cancer Diagnosis — A complete Machine Learning Project Workflow for Life Sciences”",
+        "url": "https://ernest-bonat.medium.com/using-machine-learning-models-for-breast-cancer-diagnosis-a-complete-machine-learning-project-8af316843a8e",
+        "credit": "Ernest Bonat, Ph.D., Chad Turner, Nov 9, 2024."
+      },
+      {
+        "title": "“Advanced Paternity DNA Sequence Classification Using Dynamic Programming and Machine Learning Algorithms. Part 1”",
+        "url": "https://ernest-bonat.medium.com/advanced-paternity-dna-sequence-classification-using-dynamic-programming-and-machine-learning-bb84c1470883",
+        "credit": "Ernest Bonat, Ph.D., Mohamed Abdulaziz Eisa, B.Sc. AI, Sep 12, 2024."
+      },
+      {
+        "title": "“Q & A ChatBot — A Generative AI Application Using Large Language Models”",
+        "url": "https://medium.com/@pankaja.ambalgi/ce4119f70c2f",
+        "credit": "Pankaja Ambalgi, M.S., Ernest Bonat, Ph.D., Jul/31/2024."
+      },
+      {
+        "title": "“Apply Machine Learning Algorithms for Classification Drug Discovery Data”",
+        "url": "https://ernest-bonat.medium.com/apply-machine-learning-algorithms-for-classification-drug-discovery-data-a37c71416414",
+        "credit": "Ernest Bonat, Ph.D., Apr 27, 2024."
+      },
+      {
+        "title": "“DNA Sequences Preprocessing Using PySpark Library”",
+        "url": "https://ernest-bonat.medium.com/dna-sequences-preprocessing-using-pyspark-library-029146dad65e",
+        "credit": "Ernest Bonat, Ph.D., Feb 24, 2024."
+      },
+      {
+        "title": "“ETL Package Development with 3-Tier Architecture for Data Engineering”",
+        "url": "https://ernest-bonat.medium.com/elt-package-development-with-3-tier-architecture-for-data-engineering-6e212330fe61",
+        "credit": "Ernest Bonat, Ph.D., Jan 23, 2024."
+      },
+      {
+        "title": "“Advanced DNA Sequence Text Classification Using Natural Language Processing”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-sequence-text-classification-using-natural-language-processing-8860c3c05692",
+        "credit": "Ernest Bonat, Ph.D., Dec 22, 2023."
+      },
+      {
+        "title": "“Fast DNA Sequence Data Loading — List vs. NumPy Array”",
+        "url": "https://ernest-bonat.medium.com/fast-dna-sequence-data-loading-list-vs-numpy-array-f106346179f0",
+        "credit": "Ernest Bonat, Ph.D., Aug 9, 2023."
+      },
+      {
+        "title": "“DNA Sequence String Conversion to Label Encoder for Machine Learning Algorithms”",
+        "url": "https://ernest-bonat.medium.com/dna-sequence-string-conversion-to-label-encoder-for-machine-learning-algorithms-8c3dac20437a",
+        "credit": "Ernest Bonat, Ph.D., April 18, 2023."
+      },
+      {
+        "title": "“Advanced DNA Sequences Preprocessing for Deep Learning Networks”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-sequences-preprocessing-for-deep-learning-networks-9bf294c19d08",
+        "credit": "Ernest Bonat, Ph.D., Mar 29, 2023."
+      },
+      {
+        "title": "“Building Machine Learning Clustering Models for Gene Expression RNA-Seq Data”",
+        "url": "https://ernest-bonat.medium.com/building-machine-learning-clustering-models-for-gene-expression-rna-seq-data-d0e5af10416d",
+        "credit": "Ernest Bonat, Ph.D., Dec 28, 2022."
+      },
+      {
+        "title": "“RNA-Seq Gene Expression Classification Using Machine Learning Algorithms”",
+        "url": "https://ernest-bonat.medium.com/rna-seq-gene-expression-classification-using-machine-learning-algorithms-de862e60bfd0",
+        "credit": "Ernest Bonat, Ph.D., Aug 6, 2022."
+      },
+      {
+        "title": "“Web Deployment of Genomics Machine Learning Models Using Flask Web Framework”",
+        "url": "https://ernest-bonat.medium.com/web-deployment-of-genomics-machine-learning-models-using-flask-web-framework-25db0526bca5",
+        "credit": "Ernest Bonat, Ph.D., June 18, 2022."
+      },
+      {
+        "title": "“Apply Machine Learning Algorithms for Genomics Data Classification”",
+        "url": "https://ernest-bonat.medium.com/apply-machine-learning-algorithms-for-genomics-data-classification-132972933723",
+        "credit": "Ernest Bonat, Ph.D., Bishes Rayamajhi, MS. February 03, 2021."
+      },
+      {
+        "title": "“Melanoma Skin Binary Image Classification using XGBoost Algorithm”",
+        "url": "https://medium.com/@tylereyarnell/melanoma-skin-binary-image-classification-using-xgboost-algorithm-f747c1338511",
+        "credit": "Tyler Yarnell, Ernest Bonat, Ph.D. April 10, 2019."
+      },
+      {
+        "title": "“Using C# to call Python RESTful API Web Services with Machine Learning Models”",
+        "url": "https://ernest-bonat.medium.com/using-c-to-call-python-restful-api-web-services-with-machine-learning-models-6d1af4b7787e",
+        "credit": "Ernest Bonat, Ph.D. Jan 24, 2018."
+      },
+      {
+        "title": "“Using C# to run Python Scripts with Machine Learning Models”",
+        "url": "https://medium.com/@ernest.bonat/using-c-to-run-python-scripts-with-machine-learning-models-a82cff74b027",
+        "credit": "Ernest Bonat, Ph.D. July 24, 2018."
+      },
+      {
+        "title": "“Refactoring Python Code for Machine Learning Projects. Python “Spaghetti Code” Everywhere!”",
+        "url": "https://ernest-bonat.medium.com/refactoring-python-code-for-machine-learning-projects-python-spaghetti-code-everywhere-daaa6c116bd1",
+        "credit": "Ernest Bonat, Ph.D., Jun 18, 2018."
+      }
+    ]
+  },
+  "news": {
+    "title": "Nachrichten & Einblicke",
+    "bgImage": "/assets/img/news-bg.png",
+    "lead": "KI-Innovation im Gesundheitswesen & in den Lebenswissenschaften vorantreiben",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "Bleiben Sie über die neuesten Entwicklungen bei BioGenAI Solutions informiert. Wir teilen Unternehmensneuigkeiten, KI-Innovationen, Forschungshighlights, Branchenentwicklungen und wissenschaftliche Erkenntnisse und verbinden neue Technologien mit realen Anwendungen in Biotechnologie, Gesundheitswesen und Lebenswissenschaften."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bleiben Sie über die neuesten Entwicklungen bei **BioGenAI Solutions** informiert – darunter Unternehmensankündigungen, Forschungshighlights, KI-Innovationen, Branchenveranstaltungen, Kooperationen und neue Technologien, die Biotechnologie, Gesundheitswesen und Lebenswissenschaften verändern."
+      },
+      {
+        "type": "paragraph",
+        "text": "Entdecken Sie, wie **Künstliche Intelligenz, Maschinelles Lernen, Generative KI, Agentische KI, Bioinformatik und Computational Biology** die Zukunft der wissenschaftlichen Entdeckung und der Präzisionsmedizin prägen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Unsere Nachrichten konzentrieren sich auf:"
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "**Unternehmensnachrichten** — Neuigkeiten zu BioGenAI Solutions, neuen Kompetenzen, Projekten, Kooperationen und Meilensteinen des Unternehmens.",
+          "**KI & Technologie** — Entwicklungen in Maschinellem Lernen, Deep Learning, Generativer KI, LLMs, RAG, Agentischer KI und neuen Technologien.",
+          "**Forschungshighlights** — Neue Forschung, Publikationen, Experimente und wissenschaftliche Entdeckungen in KI und Lebenswissenschaften.",
+          "**Gesundheitswesen & Lebenswissenschaften** — Wichtige Entwicklungen in Biotechnologie, Präzisionsmedizin, Arzneimittelentdeckung, Bioinformatik und KI im Gesundheitswesen.",
+          "**Veranstaltungen & Vorträge** — Konferenzen, Fachvorträge, Workshops, Meetups und Bildungsaktivitäten mit BioGenAI.",
+          "**Partnerschaften & Zusammenarbeit** — Neue Möglichkeiten und Kooperationen mit Organisationen aus Biotechnologie, Pharma, Gesundheitswesen, Forschung und Technologie."
+        ]
+      }
+    ],
+    "featuredHeading": "Ausgewählte Nachrichten",
+    "featuredTag": "Featured"
+  },
+  "partners": {
+    "title": "Partner",
+    "bgImage": "/assets/img/who-we-serve-bg.png",
+    "lead": "Bei BioGenAI Solutions sind wir überzeugt, dass bedeutende Innovation durch Zusammenarbeit entsteht.",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "Wir arbeiten mit Organisationen zusammen, die **wissenschaftliche Expertise, Wissen über das Gesundheitswesen, fortschrittliche Technologie und Künstliche Intelligenz** vereinen, um komplexe Herausforderungen zu lösen und Innovation in Biotechnologie, Gesundheitswesen und Lebenswissenschaften zu beschleunigen."
+      }
+    ],
+    "focus": "Unsere Partnerschaften konzentrieren sich auf:",
+    "items": [
+      {
+        "icon": "biotech",
+        "title": "Biotechnologie- & Pharmaunternehmen",
+        "text": "Zusammenarbeit bei KI-gestützter Arzneimittelentdeckung, Biomarkerforschung, Genomik, Präzisionsmedizin und prädiktiver Analytik."
+      },
+      {
+        "icon": "provider",
+        "title": "Organisationen des Gesundheitswesens",
+        "text": "Intelligente Lösungen für klinische Daten, Gesundheitsanalytik, Workflow-Automatisierung, Interoperabilität und Entscheidungsunterstützung entwickeln."
+      },
+      {
+        "icon": "research",
+        "title": "Forschungs- & akademische Einrichtungen",
+        "text": "Kooperative Forschung in KI, Biostatistik, Bioinformatik, Computational Biology und neuen wissenschaftlichen Technologien vorantreiben."
+      },
+      {
+        "icon": "cloud",
+        "title": "KI- & Technologiepartner",
+        "text": "Cloud Computing, Maschinelles Lernen, Generative KI, RAG, Agentische KI und Datentechnologien kombinieren, um skalierbare Lösungen zu entwickeln."
+      },
+      {
+        "icon": "data",
+        "title": "Daten- & Wissenschaftspartner",
+        "text": "Spezialisierte Datensätze, wissenschaftliches Wissen und analytische Expertise verbinden, um Forschung und Entdeckung zu beschleunigen."
+      },
+      {
+        "icon": "partners",
+        "title": "Innovations- & strategische Partner",
+        "text": "Langfristige Beziehungen aufbauen, die innovative Ideen in praxisnahe, verantwortungsvolle und wirkungsstarke KI-Lösungen verwandeln."
+      }
+    ],
+    "carouselLabel": "Navigation des Partner-Karussells",
+    "closing": "Gemeinsam bringen wir die Wissenschaft voran, beschleunigen Entdeckungen und entwickeln die nächste Generation intelligenter Lösungen für Gesundheitswesen und Lebenswissenschaften.",
+    "button": "Kontaktieren Sie BioGenAI Solutions noch heute"
+  },
+  "about": {
+    "title": "Über uns",
+    "bgImage": "/assets/img/about-bg.png",
+    "paragraphs": [
+      "BioGenAI Solutions ist ein spezialisiertes Beratungsunternehmen für Künstliche Intelligenz, Bioinformatik und Gesundheitstechnologie, das sich der Transformation des Gesundheitswesens und der Lebenswissenschaften durch verantwortungsvolle, menschenzentrierte Innovation widmet.",
+      "Wir helfen Gesundheitsdienstleistern, Biotechnologieunternehmen, pharmazeutischen Organisationen, Forschungseinrichtungen und Unternehmen, die Leistungsfähigkeit von LLMs, RAG, agentischer KI, maschinellem Lernen, Deep Learning, Datenengineering, Bioinformatik, Genomik und HL7-Interoperabilität zu nutzen, um Entdeckungen zu beschleunigen, die Patientenergebnisse zu verbessern und umsetzbare Erkenntnisse aus komplexen Daten zu gewinnen."
+    ],
+    "founder": {
+      "initials": "EB",
+      "name": "Ernest Bonat, Ph.D.",
+      "role": "Gründer & Hauptverantwortlicher — Professor für Datenwissenschaft, Senior AI Engineer, Bioinformatiker",
+      "bio": "Über 25 Jahre Erfahrung in der Softwareentwicklung und mehr als 8 Jahre in der Entwicklung fortschrittlicher Lösungen in den Bereichen maschinelles Lernen, generative KI, agentische KI, Biostatistik, Bioinformatik und computergestützte Biologie."
+    },
+    "stats": [
+      {
+        "value": "29+",
+        "label": "Jahre Softwareentwicklung"
+      },
+      {
+        "value": "18+",
+        "label": "Jahre ML & Generative KI"
+      },
+      {
+        "value": "20",
+        "label": "Bediente Branchen"
+      },
+      {
+        "value": "24h",
+        "label": "Verpflichtung zur Reaktionszeit"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "bgImage": "/assets/img/contact-bg.png",
+    "lead": "Füllen Sie das Formular aus, und unser Team wird sich innerhalb von 24 Stunden bei Ihnen melden.",
+    "disclaimer": "Bei BioGenAI Solutions schätzen wir Ihr Vertrauen und verpflichten uns, die Vertraulichkeit und Sicherheit Ihrer Informationen zu wahren. Alle über unsere Website übermittelten Informationen werden ausschließlich verwendet, um auf Ihre Anfragen zu reagieren, professionelle Beratungsdienste anzubieten und Sie über relevante Entwicklungen in den Bereichen Künstliche Intelligenz, Biostatistik, Bioinformatik, Präzisionsmedizin, Gesundheitstechnologie und Lebenswissenschaften zu informieren. Sie können sich jederzeit von unseren Mitteilungen abmelden. Bitte lesen Sie unsere Datenschutzrichtlinie, um mehr über unsere Praktiken zum Datenschutz und zur Privatsphäre zu erfahren.",
+    "form": {
+      "honeypot": "Nicht ausfüllen, wenn Sie ein Mensch sind:",
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "email": "E-Mail",
+      "jobTitle": "Berufsbezeichnung",
+      "company": "Unternehmen",
+      "interest": "Interessiert an",
+      "comments": "Kommentare",
+      "interestPlaceholder": "Wählen Sie eine Option",
+      "interestOptions": [
+        "Maschinelles Lernen",
+        "Datenengineering",
+        "Tiefes Lernen",
+        "Generative KI",
+        "KI-Agent",
+        "KI-Fähigkeiten",
+        "KI-Automatisierung",
+        "Bioinformatik",
+        "Biostatistik",
+        "Computational Biology",
+        "Präzisionsmedizin",
+        "Arzneimittelentdeckung",
+        "Integration im Gesundheitswesen",
+        "Große Sprachmodelle",
+        "Retrieval-Augmented Generation",
+        "Multi-Agenten-Systeme",
+        "Sonstiges"
+      ],
+      "commentsPlaceholder": "Erzählen Sie uns von Ihrem Projekt oder Ihrer Frage…",
+      "recaptcha": "Geschützt durch reCAPTCHA",
+      "submit": "Absenden",
+      "error": "Bitte füllen Sie die Pflichtfelder aus, bevor Sie absenden.",
+      "success": "Vielen Dank — Ihre Nachricht wurde vorbereitet. Wir werden innerhalb von 24 Stunden antworten."
+    }
+  },
+  "footer": {
+    "tagline": "Fortschrittliche, skalierbare KI- und Bioinformatiklösungen für präzise Medizin und Innovation im Gesundheitswesen.",
+    "exploreHeading": "Erforschen",
+    "companyHeading": "Unternehmen",
+    "legalHeading": "Rechtliches",
+    "links": {
+      "solutions": "Lösungen",
+      "services": "Dienstleistungen",
+      "research": "Forschung",
+      "news": "Nachrichten",
+      "partners": "Partner",
+      "about": "Über uns",
+      "principles": "Vision & Mission",
+      "contact": "Kontakt",
+      "legal": "Rechtliches",
+      "privacy": "Datenschutzrichtlinie",
+      "terms": "Nutzungsbedingungen"
+    },
+    "copyright": "BioGenAI Solutions. Alle Rechte vorbehalten."
+  }
+}

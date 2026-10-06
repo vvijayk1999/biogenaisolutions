@@ -1,0 +1,1504 @@
+{
+  "meta": {
+    "title": "BioGenAI Solutions — 先進的人工智能應用於生物科技行業。",
+    "description": "BioGenAI Solutions 提供智能人工智能及生成式人工智能解決方案，專注於生物統計學、生物信息學、計算生物學、生命科學及醫療保健。我們幫助生物技術、製藥及醫療機構將複雜的生物及臨床數據轉化為可行的智慧，加速科學發現，改善決策，推進精準醫療。"
+  },
+  "ui": {
+    "brandLabel": "BioGenAI Solutions 首頁",
+    "logoAlt": "BioGenAI Solutions 標誌",
+    "primaryNavLabel": "主導航",
+    "searchLabel": "搜尋",
+    "languageTitle": "選擇語言",
+    "languageMenuLabel": "語言",
+    "contactButton": "聯絡我們",
+    "menuToggleLabel": "切換菜單",
+    "searchPlaceholder": "搜尋網站……",
+    "searchInputLabel": "搜尋",
+    "searchCloseLabel": "關閉搜索",
+    "searchEmpty": "未找到結果",
+    "previousCard": "上一張卡片",
+    "nextCard": "下一張卡片",
+    "slideLabel": "第 {n} 張，共 {total} 張",
+    "previous": "上一個",
+    "next": "下一個",
+    "readMore": "閱讀更多",
+    "footerNavLabel": "頁腳"
+  },
+  "nav": {
+    "home": "首頁",
+    "solutions": "解決方案",
+    "services": "服務",
+    "research": "研究",
+    "news": "新聞",
+    "partners": "合作伙伴",
+    "about": "關於我們",
+    "contact": "聯絡我們",
+    "solutionsHeading": "解決方案",
+    "servicesHeading": "服務",
+    "researchHeading": "研究",
+    "newsHeading": "來自BioGenAI Solutions的最新消息",
+    "aboutHeading": "關於我們",
+    "researchSeries": "人工智能在生物統計學、生物信息學與計算生物學中的應用",
+    "researchPapers": "已發表研究與技術論文",
+    "aboutAbout": "關於我們",
+    "aboutPrinciples": "願景、使命與哲學",
+    "aboutContact": "聯絡我們"
+  },
+  "hero": {
+    "bgImage": "/assets/img/hero-bg.png",
+    "eyebrow": "先進的人工智能應用於生物科技行業。",
+    "titleLead": "智能人工智能及",
+    "titleHighlight": "生成式人工智能解決方案",
+    "titleTrail": "適用於生物統計學、生物信息學、計算生物學、生命科學及醫療保健。",
+    "subtitle": "BioGenAI Solutions 提供智能人工智能及生成式人工智能解決方案，專注於生物統計學、生物信息學、計算生物學、生命科學及醫療保健。我們幫助生物技術、製藥及醫療機構將複雜的生物及臨床數據轉化為可行的智慧，加速科學發現，改善決策，推進精準醫療。",
+    "primaryButton": "開始對話",
+    "secondaryButton": "探索解決方案",
+    "tags": [
+      "生成式人工智能",
+      "人工智能代理",
+      "人工智能技能",
+      "人工智能自動化"
+    ]
+  },
+  "capabilities": {
+    "label": "核心能力",
+    "items": [
+      "機器學習",
+      "數據工程",
+      "深度學習",
+      "生成式人工智能",
+      "人工智能代理",
+      "人工智能技能",
+      "人工智能自動化",
+      "生物信息學",
+      "生物統計學",
+      "計算生物學",
+      "精準醫療",
+      "藥物發現",
+      "醫療整合",
+      "大型語言模型",
+      "檢索增強生成",
+      "多代理系統"
+    ]
+  },
+  "solutions": {
+    "title": "解決方案",
+    "bgImage": "/assets/img/solutions-bg.png",
+    "lead": "為什麼選擇 BioGenAI Solutions？",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "BioGenAI 將通常彼此割裂的學科融為一體："
+      },
+      {
+        "type": "highlight",
+        "text": "人工智能 + 機器學習 + 生成式人工智能 + 自主人工智能 + 生物統計學 + 生物信息學 + 計算生物學 + 數據工程 + 醫療健康"
+      },
+      {
+        "type": "paragraph",
+        "text": "這種多學科方法使我們既能理解**問題背後的科學，也能理解構建解決方案所需的工程。**"
+      },
+      {
+        "type": "paragraph",
+        "text": "我們幫助生物技術、製藥、醫療和科研機構從複雜的數據集和創新構想出發，走向預測模型、智能人工智能應用和可擴展的科學解決方案。"
+      }
+    ],
+    "carouselLabel": "解決方案",
+    "items": [
+      {
+        "icon": "ml",
+        "title": "機器學習與預測分析",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "我們開發預測模型，識別複雜科學和醫療數據集中的模式與關係。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們的能力包括："
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "**分類** — 疾病、病人、基因組、分子和生物學分類",
+              "**迴歸** — 預測連續型臨床、生物學和運營結果",
+              "**聚類** — 發現病人羣體、疾病亞型和隱藏的生物學模式",
+              "**集成學習** — 組合多個模型以提升預測性能",
+              "**預測分析** — 將歷史數據和真實世界數據轉化為可執行的前瞻性洞察"
+            ]
+          }
+        ]
+      },
+      {
+        "icon": "neural",
+        "title": "深度學習",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "我們將先進的神經網絡應用於複雜的高維生物醫學數據。"
+          },
+          {
+            "type": "paragraph",
+            "text": "深度學習可以支持："
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "基因組與 DNA/RNA 序列分析",
+              "蛋白質序列分析",
+              "醫學影像",
+              "數字病理學",
+              "分子數據分析",
+              "臨床文本處理",
+              "多模態生物醫學數據"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "通過將深度學習與科學領域知識相結合，我們幫助各機構從傳統方法難以分析的數據集中提取有價值的資訊。"
+          }
+        ]
+      },
+      {
+        "icon": "nlp",
+        "title": "自然語言處理",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "醫療健康和生命科學機構通過臨床記錄、科學文獻、實驗室報告、研究文檔和監管材料產生海量非結構化資訊。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們的**自然語言處理（NLP）**解決方案幫助將這些資訊轉化為結構化知識。"
+          },
+          {
+            "type": "paragraph",
+            "text": "應用包括："
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "臨床資訊抽取",
+              "生物醫學文獻分析",
+              "科學文檔分類",
+              "醫學實體識別",
+              "研究知識發現",
+              "臨床與科學文本分析"
+            ]
+          }
+        ]
+      },
+      {
+        "icon": "xai",
+        "title": "可解釋人工智能",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "對於許多科學和醫療應用而言，僅有準確性是不夠的。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 採用**可解釋人工智能（XAI）**技術，幫助科學家、研究人員和決策者理解影響模型預測的因素。"
+          },
+          {
+            "type": "paragraph",
+            "text": "可解釋性可以支持："
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "特徵重要性分析",
+              "生物標誌物解讀",
+              "模型驗證",
+              "科學調查",
+              "風險評估",
+              "人工監督"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "我們的目標是開發不僅強大，而且**透明、可解釋並具有科學意義**的人工智能系統。"
+          }
+        ]
+      },
+      {
+        "icon": "disease",
+        "title": "疾病預測",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "機器學習能夠識別臨床、基因組、實驗室、環境和人口統計變量之間的複雜關係。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 開發的預測方法可支持以下領域的研究："
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "疾病風險預測",
+              "疾病分類",
+              "疾病進展",
+              "病人風險分層",
+              "臨床結局預測"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "這些模型可以幫助研究人員更好地理解疾病模式，並識別與病人結局相關的變量。"
+          }
+        ]
+      },
+      {
+        "icon": "biomarker",
+        "title": "生物標誌物發現",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "生物標誌物在疾病檢測、病人分層、藥物開發和精準醫療中日益重要。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們結合**機器學習、生物統計學、生物信息學和可解釋人工智能**，在以下領域研究潛在的生物標誌物："
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "基因組數據",
+              "基因表達數據",
+              "蛋白質組數據",
+              "實驗室測量數據",
+              "臨床特徵",
+              "多組學數據集"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "人工智能可以幫助研究人員從成千上萬甚至數百萬個候選特徵中，優先篩選出可能重要的生物學變量。"
+          }
+        ]
+      },
+      {
+        "icon": "drug",
+        "title": "藥物發現與藥物反應預測",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "人工智能正在為藥物發現和開發的整個生命週期創造新的機遇。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 運用人工智能分析生物學、分子、實驗和臨床資訊，以支持："
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "治療靶點識別",
+              "候選對象優先級排序",
+              "分子分析",
+              "藥物反應預測",
+              "毒性建模",
+              "病人分層",
+              "藥物重定位研究"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "將預測性機器學習與生成式和自主人工智能相結合，可以打造更智能的研究工作流，將實驗數據與科學知識聯繫起來。"
+          }
+        ]
+      },
+      {
+        "icon": "precision",
+        "title": "精準醫療",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "精準醫療需要理解病人之間的差異，而不是將所有病人羣體一視同仁。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們的人工智能方法可以整合："
+          },
+          {
+            "type": "highlight",
+            "text": "基因組學 + 生物標誌物 + 臨床數據 + 實驗室數據 + 病人特徵"
+          },
+          {
+            "type": "paragraph",
+            "text": "以支持病人分層、疾病風險、治療反應和個性化醫學方面的研究。"
+          },
+          {
+            "type": "note",
+            "text": "目標是將複雜的病人數據轉化為洞察，推動更加個性化的醫療方法。"
+          }
+        ]
+      },
+      {
+        "icon": "genai",
+        "title": "面向科學智能的生成式人工智能",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "預測模型可以回答以下問題："
+          },
+          {
+            "type": "highlight",
+            "text": "\"可能會發生什麼？\""
+          },
+          {
+            "type": "paragraph",
+            "text": "生成式人工智能可以幫助回答另一個重要問題："
+          },
+          {
+            "type": "highlight",
+            "text": "\"我們的知識對此能告訴我們什麼？\""
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 將預測模型與**大語言模型和生成式人工智能**相結合，打造能夠以自然語言與科學資訊交互的智能系統。"
+          },
+          {
+            "type": "paragraph",
+            "text": "應用包括："
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "科學研究助手",
+              "生物醫學知識助手",
+              "文獻綜述自動化",
+              "研究摘要生成",
+              "臨床資訊抽取",
+              "科學問答",
+              "智能文檔分析"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "這讓科學家能夠更自然地與複雜的研究資訊交互，同時減少檢索和分析大型文檔集所需的時間。"
+          }
+        ]
+      },
+      {
+        "icon": "rag",
+        "title": "檢索增強生成",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "不應指望僅憑大語言模型本身就能涵蓋一個機構的全部專業科學知識。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 利用**檢索增強生成（RAG）**，將生成式人工智能系統與可信的機構資訊和科學資訊相連接。"
+          },
+          {
+            "type": "paragraph",
+            "text": "RAG 系統可以從以下來源檢索相關資訊："
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "科學文獻",
+              "研究文檔",
+              "臨床知識",
+              "內部數據庫",
+              "實驗結果",
+              "生物醫學數據集",
+              "企業知識庫"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "檢索到的資訊為人工智能系統提供了額外的上下文，有助於生成基於相關來源的回答。"
+          }
+        ]
+      },
+      {
+        "icon": "agent",
+        "title": "面向智能自動化的自主人工智能",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "人工智能的下一步演進將超越單一的機器學習模型和獨立的聊天機器人。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**自主人工智能**使專業化的人工智能組件能夠協作、使用工具、獲取知識、評估結果並執行多步驟工作流。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 為科學和醫療應用開發自主人工智能架構，由專業化代理承擔不同職責。"
+          },
+          {
+            "type": "paragraph",
+            "text": "例如："
+          },
+          {
+            "type": "flow",
+            "items": [
+              "數據代理",
+              "生物統計代理",
+              "機器學習代理",
+              "科學知識代理",
+              "驗證代理",
+              "人工審核"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "每個組件專注於特定職責，而整個系統負責協調完整的工作流。"
+          },
+          {
+            "type": "note",
+            "text": "與單一的整體式人工智能應用相比，這種方法可以提供更高的**模塊化、可擴展性、可解釋性、可維護性和可控性**。"
+          }
+        ]
+      },
+      {
+        "icon": "layers",
+        "title": "超越傳統機器學習",
+        "blocks": [
+          {
+            "type": "highlight",
+            "text": "機器學習 + 生成式人工智能 + RAG + 自主人工智能"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 並不認為機器學習與生成式人工智能是相互競爭的技術。"
+          },
+          {
+            "type": "paragraph",
+            "text": "它們解決的是不同的問題，適當整合後可以變得更加強大。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一個現代 BioGenAI 工作流可能如下所示："
+          },
+          {
+            "type": "steps",
+            "items": [
+              "生物學與臨床數據",
+              "生物統計分析",
+              "機器學習預測",
+              "可解釋人工智能",
+              "科學知識檢索（RAG）",
+              "生成式人工智能推理",
+              "自主人工智能驗證與工作流自動化",
+              "人工科學審核"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "該架構將機器學習的預測能力與現代人工智能的知識、自然語言交互、編排和自動化能力相結合。"
+          }
+        ]
+      },
+      {
+        "icon": "lifecycle",
+        "title": "從數據到生產級人工智能",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "我們的工作涵蓋完整的人工智能生命週期："
+          },
+          {
+            "type": "flow",
+            "items": [
+              "科學問題",
+              "數據工程",
+              "生物統計學",
+              "機器學習",
+              "驗證",
+              "可解釋性",
+              "生成式人工智能",
+              "自主人工智能",
+              "部署",
+              "監控"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "每個解決方案都從問題出發，而不是從算法出發。"
+          },
+          {
+            "type": "note",
+            "text": "我們評估科學或業務目標，瞭解現有數據，選擇合適的方法，開發並驗證模型，並確定如何將人工智能負責任地融入機構現有的工作流。"
+          }
+        ]
+      },
+      {
+        "icon": "shield",
+        "title": "負責任且以人為本的人工智能",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "醫療健康和生物技術對人工智能開發提出了更高的標準。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 認為，先進的人工智能應當支持而非取代科學專業知識和負責任的人類決策。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們的方法注重："
+          },
+          {
+            "type": "highlight",
+            "text": "科學嚴謹性 • 可解釋性 • 驗證 • 數據質量 • 隱私 • 安全 • 人工監督 • 負責任的人工智能"
+          },
+          {
+            "type": "note",
+            "text": "我們的目標不僅僅是打造更復雜的算法，而是打造**科學家、研究人員、醫療專業人員和機構能夠理解並負責任地使用的人工智能系統。**"
+          }
+        ]
+      }
+    ]
+  },
+  "services": {
+    "title": "服務",
+    "bgImage": "/assets/img/capabilities-bg.png",
+    "lead": "為什麼選擇 BioGenAI 服務？",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "許多科技公司懂軟件，有些懂人工智能，還有一些專注於科學分析。"
+      },
+      {
+        "type": "paragraph",
+        "text": "**BioGenAI 將這些學科融為一體。**"
+      },
+      {
+        "type": "paragraph",
+        "text": "我們的專業領域涵蓋："
+      },
+      {
+        "type": "highlight",
+        "text": "人工智能 + 機器學習 + 生成式人工智能 + 自主人工智能 + 生物統計學 + 生物信息學 + 計算生物學 + 數據工程 + 軟件工程 + 醫療健康"
+      },
+      {
+        "type": "paragraph",
+        "text": "這種結合使我們既能理解**科學挑戰，也能理解解決挑戰所需的技術。**"
+      },
+      {
+        "type": "paragraph",
+        "text": "我們不僅僅提供人工智能技術，而是與客户攜手，圍繞其數據、工作流、目標和用户，構建智能且具有科學依據的解決方案。"
+      }
+    ],
+    "carouselLabel": "服務",
+    "items": [
+      {
+        "icon": "strategy",
+        "title": "人工智能戰略與諮詢",
+        "tagline": "將人工智能機遇轉化為實用解決方案",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "成功採用人工智能，始於找準需要解決的問題。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 與科學、技術和業務團隊合作，評估機遇、明確需求、選擇合適的技術，並制定切實可行的人工智能實施策略。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**服務內容**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "人工智能戰略與路線圖制定",
+              "人工智能就緒度評估",
+              "人工智能用例識別",
+              "技術可行性研究",
+              "人工智能架構設計",
+              "技術評估與選型",
+              "概念驗證開發",
+              "負責任的人工智能規劃"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "我們的目標是幫助客户投資於能夠帶來切實**科學、運營和商業價值**的人工智能項目。"
+          }
+        ]
+      },
+      {
+        "icon": "ml",
+        "title": "機器學習與預測性人工智能開發",
+        "tagline": "從數據中獲取智能",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 為複雜的生物學、臨床、科學和醫療數據集設計並開發機器學習與深度學習系統。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**能力**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "分類",
+              "迴歸",
+              "聚類",
+              "集成學習",
+              "深度學習",
+              "自然語言處理",
+              "計算機視覺",
+              "預測分析",
+              "可解釋人工智能"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "應用可包括**疾病預測、病人分層、生物標誌物識別、藥物反應預測、生物序列分類、臨床結局預測和醫療健康分析**。"
+          },
+          {
+            "type": "note",
+            "text": "我們的服務不僅限於模型開發，還包括特徵工程、模型評估、可解釋性、驗證、部署和監控。"
+          }
+        ]
+      },
+      {
+        "icon": "genai",
+        "title": "生成式人工智能與大語言模型開發",
+        "tagline": "將科學知識轉化為智能應用",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 為生物技術、醫療健康和科研機構開發定製化的**生成式人工智能和大語言模型應用**。"
+          },
+          {
+            "type": "paragraph",
+            "text": "我們將現代語言模型與機構知識、科學文獻、數據庫和現有應用相連接，打造面向特定工作流的智能系統。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**服務內容**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "生成式人工智能應用",
+              "科學人工智能助手",
+              "醫療人工智能助手",
+              "大語言模型集成",
+              "智能文檔處理",
+              "科學問答",
+              "臨床資訊抽取",
+              "提示詞工程",
+              "模型評估",
+              "大語言模型應用開發"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "我們專注於打造能夠改善知識獲取的人工智能應用，同時保持適當的**準確性、驗證、安全性和人工監督**。"
+          }
+        ]
+      },
+      {
+        "icon": "rag",
+        "title": "RAG 與科學知識系統",
+        "tagline": "將人工智能與可信的科學知識相連接",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "當大語言模型能夠訪問機構的可信資訊時，其實用性會大幅提升。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 設計**檢索增強生成（RAG）**系統，將人工智能模型與科學文獻、內部文檔、數據庫、臨床資訊和企業知識相連接。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RAG 能力**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "語義搜索",
+              "向量數據庫",
+              "混合 RAG",
+              "結構化 RAG",
+              "Text-to-SQL",
+              "知識圖譜集成",
+              "科學文檔檢索",
+              "企業知識助手",
+              "RAG 評估與驗證"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "這些系統使研究人員和專業人士能夠用自然語言提問，並獲得基於相關機構資訊或科學資訊的回答。"
+          }
+        ]
+      },
+      {
+        "icon": "agent",
+        "title": "自主人工智能開發",
+        "tagline": "構建能夠推理、協作與行動的智能系統",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 開發**自主人工智能系統**，能夠協調專業化的人工智能代理、調用工具和數據、執行工作流、評估結果並與人類專家協作。"
+          },
+          {
+            "type": "paragraph",
+            "text": "多代理架構不依賴單一人工智能模型，而是可以將複雜問題分配給多個專業化代理。"
+          },
+          {
+            "type": "paragraph",
+            "text": "一個科學工作流可能包括："
+          },
+          {
+            "type": "flow",
+            "items": [
+              "數據代理",
+              "生物信息學代理",
+              "機器學習代理",
+              "研究代理",
+              "驗證代理",
+              "人工審核"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "**服務內容**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "人工智能代理開發",
+              "多代理架構",
+              "自主工作流設計",
+              "可調用工具的人工智能代理",
+              "科學研究代理",
+              "醫療工作流代理",
+              "人機協同系統",
+              "代理驗證與監控"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "自主人工智能可以幫助自動化複雜的工作流，同時在關鍵決策點保留人工監督。"
+          }
+        ]
+      },
+      {
+        "icon": "genomics",
+        "title": "生物信息學與計算生物學",
+        "tagline": "將生物數據轉化為科學知識",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 提供計算方面的專業能力，用於分析和解讀複雜的生物學資訊。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**專業領域**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "基因組學",
+              "DNA/RNA 序列分析",
+              "轉錄組學",
+              "蛋白質組學",
+              "蛋白質序列分析",
+              "多組學",
+              "生物標誌物發現",
+              "生物數據挖掘",
+              "計算建模"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "我們將**生物信息學與機器學習和現代人工智能**相融合，幫助研究人員識別模式、對生物序列進行分類、研究生物標誌物，並從高維數據集中提取有價值的知識。"
+          }
+        ]
+      },
+      {
+        "icon": "stats",
+        "title": "生物統計學與高級分析",
+        "tagline": "以科學嚴謹性支撐智能決策",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "有紮實統計方法支撐的人工智能模型才最為可靠。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 提供生物統計和高級分析服務，幫助各機構理解數據、檢驗假設、評估不確定性，並構建具備科學依據的分析工作流。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**服務內容**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "探索性數據分析",
+              "統計建模",
+              "實驗設計",
+              "預測建模",
+              "生存分析",
+              "特徵分析",
+              "臨床與生物醫學分析",
+              "模型性能評估"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "我們結合**生物統計學 + 機器學習 + 人工智能**，打造兼具技術先進性和科學意義的分析解決方案。"
+          }
+        ]
+      },
+      {
+        "icon": "data",
+        "title": "面向人工智能與生命科學的數據工程",
+        "tagline": "為智能系統打造數據基礎",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "人工智能的可靠性取決於其背後數據的可靠性。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 設計數據架構和工程管道，為分析和人工智能應用準備生物學、臨床、科研和運營資訊。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**服務內容**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "數據工程",
+              "ETL/ELT 管道",
+              "數據集成",
+              "數據清洗與轉換",
+              "數據倉庫",
+              "數據湖",
+              "數據庫開發",
+              "API 開發",
+              "雲數據平台",
+              "面向人工智能的數據管道"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "我們幫助各機構從分散的數據集走向集成、可靠且可擴展的數據環境。"
+          }
+        ]
+      },
+      {
+        "icon": "hl7",
+        "title": "醫療數據集成",
+        "tagline": "連接臨床系統與智能應用",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "醫療人工智能通常需要在臨床系統、數據庫、API 和企業應用之間進行集成。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 提供醫療互操作性與集成服務，幫助各機構在其技術環境之間安全地連接數據。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**能力**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "HL7 集成",
+              "FHIR 集成",
+              "電子健康檔案/電子病歷集成",
+              "醫療 API",
+              "臨床數據管道",
+              "數據庫集成",
+              "醫療數據遷移",
+              "臨床數據轉換"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "這些能力為分析、人工智能助手、預測模型和智能醫療工作流提供所需的數據基礎。"
+          }
+        ]
+      },
+      {
+        "icon": "code",
+        "title": "科學軟件開發",
+        "tagline": "將科學構想轉化為生產級應用",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "研究模型和原型只有轉化為可用的應用，才能創造價值。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 提供定製化的科學軟件工程服務，將研究構想和人工智能模型轉化為可擴展的應用。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**開發服務**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "人工智能應用",
+              "科學 Web 應用",
+              "研究平台",
+              "數據分析應用",
+              "臨床應用",
+              "儀表板與可視化",
+              "後端系統",
+              "API 與微服務",
+              "數據庫應用"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "我們的軟件工程方法將科學需求與現代開發實踐相結合，推動項目**從原型走向生產**。"
+          }
+        ]
+      },
+      {
+        "icon": "cloud",
+        "title": "雲端人工智能、MLOps 與部署",
+        "tagline": "推動人工智能從實驗走向生產",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "開發出成功的模型只是人工智能生命週期的一部分。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 幫助各機構在生產環境中部署、監控、維護和擴展人工智能解決方案。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**服務內容**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "雲端人工智能架構",
+              "模型部署",
+              "MLOps",
+              "AI/ML 管道",
+              "容器化",
+              "API 部署",
+              "CI/CD",
+              "性能監控",
+              "模型版本管理",
+              "持續改進"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "我們支持專為企業級人工智能工作負載設計的現代雲環境和可擴展架構。"
+          }
+        ]
+      },
+      {
+        "icon": "training",
+        "title": "人工智能培訓與知識轉移",
+        "tagline": "在您的機構內部建立人工智能能力",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "當團隊懂得如何有效使用技術時，技術才能創造更大的價值。"
+          },
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 為科學家、研究人員、開發人員、數據專業人員、技術負責人以及正在採用人工智能的機構提供定製化的技術培訓和知識轉移項目。"
+          },
+          {
+            "type": "paragraph",
+            "text": "**培訓領域**"
+          },
+          {
+            "type": "bubbles",
+            "items": [
+              "人工智能",
+              "機器學習",
+              "生成式人工智能",
+              "大型語言模型",
+              "RAG",
+              "自主人工智能",
+              "Python",
+              "數據科學",
+              "生物信息學",
+              "負責任的人工智能"
+            ]
+          },
+          {
+            "type": "note",
+            "text": "培訓可根據機構的技術、數據集、工作流和業務目標進行定製。"
+          }
+        ]
+      },
+      {
+        "icon": "lifecycle",
+        "title": "我們的端到端服務模式",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "BioGenAI 既可以支持整個項目，也可以在特定階段提供專業支持。"
+          },
+          {
+            "type": "stages",
+            "items": [
+              {
+                "name": "探索",
+                "text": "理解科學或業務挑戰，識別人工智能可以創造價值的環節。",
+                "flow": [
+                  "戰略",
+                  "需求",
+                  "數據評估",
+                  "可行性"
+                ]
+              },
+              {
+                "name": "開發",
+                "text": "設計並構建合適的科學與技術解決方案。",
+                "flow": [
+                  "數據工程",
+                  "生物統計學",
+                  "生物信息學",
+                  "機器學習",
+                  "生成式人工智能",
+                  "自主人工智能"
+                ]
+              },
+              {
+                "name": "驗證",
+                "text": "評估解決方案能否可靠地實現其預期用途。",
+                "flow": [
+                  "測試",
+                  "模型評估",
+                  "可解釋性",
+                  "人工智能驗證",
+                  "人工審核"
+                ]
+              },
+              {
+                "name": "部署",
+                "text": "將原型轉化為可擴展的應用。",
+                "flow": [
+                  "軟件工程",
+                  "雲",
+                  "API",
+                  "MLOps",
+                  "集成"
+                ]
+              },
+              {
+                "name": "改進",
+                "text": "隨著需求、數據和人工智能技術的發展，持續監控並改進系統。",
+                "flow": [
+                  "監控",
+                  "優化",
+                  "模型更新",
+                  "持續創新"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "principles": {
+    "title": "願景、使命與哲學",
+    "bgImage": "/assets/img/what-drives-us-bg.png",
+    "lead": "驅動我們的力量",
+    "items": [
+      {
+        "icon": "vision",
+        "title": "願景",
+        "text": "通過提供智能、個性化的GenAI解決方案，徹底改變醫療和生命科學，賦予改變生命的決策能力。"
+      },
+      {
+        "icon": "mission",
+        "title": "使命",
+        "text": "橋接精準醫療和負責任的GenAI解決方案，提供個性化醫療並推進生命科學。"
+      },
+      {
+        "icon": "philosophy",
+        "title": "哲學",
+        "text": "我們構建以人為本、倫理基礎的GenAI，個性化護理、賦予決策能力，並促進合作，共同改變醫療和生命科學。"
+      }
+    ]
+  },
+  "research": {
+    "title": "研究",
+    "bgImage": "/assets/img/research-bg.png",
+    "lead": "BioGenAI Research 的獨特之處在於我們的多學科方法。",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "我們將**人工智能創新與生物學、臨床和統計學知識**相結合，從而能夠從科學和工程兩個角度研究複雜問題。"
+      },
+      {
+        "type": "paragraph",
+        "text": "我們的研究重點："
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "**應用型科學創新** — 致力於解決生物技術、醫療健康和生命科學領域實際問題的研究。",
+          "**先進人工智能技術** — 機器學習、深度學習、生成式人工智能、大語言模型、RAG、自主人工智能和多模態人工智能。",
+          "**生命科學專長** — 生物信息學、基因組學、計算生物學、生物統計學、精準醫療和藥物發現。",
+          "**從研究到解決方案** — 將研究構想轉化為原型、智能應用和可投入生產的人工智能解決方案。",
+          "**科學嚴謹性與驗證** — 評估模型、方法、侷限性、可解釋性和可重複性。",
+          "**負責任的人工智能** — 支持透明度、隱私、安全、人工監督和負責任的科學使用。"
+        ]
+      }
+    ],
+    "series": {
+      "icon": "research",
+      "title": "Artificial Intelligence Applications in Biostatistics, Bioinformatics & Computational Biology",
+      "url": "https://ernest-bonat.medium.com/machine-learning-applications-in-genomics-life-sciences-by-ernest-bonat-ph-d-83598e67ccbc",
+      "tagline": "Ernest Bonat, Ph.D. 研究系列",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "我們的旗艦研究系列**《人工智能在生物統計學、生物信息學和計算生物學中的應用》**，探討了人工智能在醫療健康和生命科學領域的發展與實際應用。"
+        },
+        {
+          "type": "paragraph",
+          "text": "該研究探討了**機器學習、大語言模型、RAG、生成式人工智能、自主人工智能、生物基礎模型、多模態人工智能和高級計算生物學**等技術如何變革科學發現與醫療健康。該系列最初發表於 2018 年，並於 2026 年 6 月更新。"
+        }
+      ]
+    },
+    "papersHeading": "已發表研究與技術論文",
+    "papers": [
+      {
+        "title": "“Developing and Deploying Hybrid AI Clinical Reasoning Systems”",
+        "url": "https://ernest-bonat.medium.com/developing-and-deploying-hybrid-ai-clinical-reasoning-systems-d5afffb56583",
+        "credit": "Ernest Bonat, Ph.D., Apr 22, 2026."
+      },
+      {
+        "title": "“Machine Learning Classification of Structural Protein Sequences for Drug Discovery”",
+        "url": "https://ernest-bonat.medium.com/machine-learning-classification-of-structural-protein-sequences-for-drug-discovery-48d7057e43b0",
+        "credit": "Paul London, M.S., Ernest Bonat, Ph.D., Jan 23, 2026."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 1: The Architecture)”",
+        "url": "https://medium.com/@kltejas5/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-1-the-4014f82ed815",
+        "credit": "Tejas Kumar Leelavathi, MS CS; Suyash Sreekumar, MS CS, Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 2: Text Embeddings)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-retrieval-augmented-generation-ff4e296e00b6",
+        "credit": "Suyash Sreekumar, MS CS · Tejas Kumar Leelavathi, MS CS · Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 3: Vector Databases and Retrieval)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-3-vector-af9cbc9515b5",
+        "credit": "Suyash Sreekumar, MS CS; Tejas Kumar Leelavathi, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 4: Prompt Engineering)”",
+        "url": "https://medium.com/@suyash.sreekumar/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-4-prompt-b182c03224ef",
+        "credit": "Suyash Sreekumar, MS CS; Tejas Kumar Leelavathi, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“The Definitive RAG Guide: Building Production-Ready RAG Assistant for Generative AI (Part 5: Evaluation with RAGAS)”",
+        "url": "https://medium.com/@kltejas5/the-definitive-rag-guide-building-production-ready-rag-assistant-for-generative-ai-part-5-c6fbde04a91a",
+        "credit": "Tejas Kumar Leelavathi, MS CS.; Suyash Sreekumar, MS CS; Ernest Bonat, Ph.D., Aug 12, 2025."
+      },
+      {
+        "title": "“Talking to Macromolecules: A GenAI Chatbot Assistant for Bioinformatics and Computational Biology”",
+        "url": "https://ernest-bonat.medium.com/talking-to-macromolecules-a-genai-chatbot-assistant-for-bioinformatics-and-computational-biology-3f437c566c9d",
+        "credit": "Ernest Bonat, Ph.D.· Chad Turner. May 24, 2025."
+      },
+      {
+        "title": "“From Data to Diagnostics: Advanced GenAI Solutions for Disease Prediction”",
+        "url": "https://ernest-bonat.medium.com/from-data-to-diagnostics-advanced-genai-solutions-for-disease-prediction-5aefa726f499",
+        "credit": "Ernest Bonat, Ph.D., Chad Turner. Apr 9, 2025."
+      },
+      {
+        "title": "“Advanced Paternity DNA Sequence Classification Using Dynamic Programming and Machine Learning Algorithms. Part 2”",
+        "url": "https://ernest-bonat.medium.com/advanced-paternity-dna-sequence-classification-using-dynamic-programming-and-machine-learning-889622345316",
+        "credit": "Ernest Bonat, Ph.D., Mohamed Abdulaziz Eisa, B.Sc. AI, Jan 19, 2025."
+      },
+      {
+        "title": "“Advanced Synthetic DNA Sequence Generation and Preprocessing for Natural Language Processing”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-synthetic-sequence-generation-and-preprocessing-for-natural-language-processing-7a06a051b3c1",
+        "credit": "Ernest Bonat, Ph.D., Jan 13, 2025."
+      },
+      {
+        "title": "“Using Machine Learning Models for Breast Cancer Diagnosis — A complete Machine Learning Project Workflow for Life Sciences”",
+        "url": "https://ernest-bonat.medium.com/using-machine-learning-models-for-breast-cancer-diagnosis-a-complete-machine-learning-project-8af316843a8e",
+        "credit": "Ernest Bonat, Ph.D., Chad Turner, Nov 9, 2024."
+      },
+      {
+        "title": "“Advanced Paternity DNA Sequence Classification Using Dynamic Programming and Machine Learning Algorithms. Part 1”",
+        "url": "https://ernest-bonat.medium.com/advanced-paternity-dna-sequence-classification-using-dynamic-programming-and-machine-learning-bb84c1470883",
+        "credit": "Ernest Bonat, Ph.D., Mohamed Abdulaziz Eisa, B.Sc. AI, Sep 12, 2024."
+      },
+      {
+        "title": "“Q & A ChatBot — A Generative AI Application Using Large Language Models”",
+        "url": "https://medium.com/@pankaja.ambalgi/ce4119f70c2f",
+        "credit": "Pankaja Ambalgi, M.S., Ernest Bonat, Ph.D., Jul/31/2024."
+      },
+      {
+        "title": "“Apply Machine Learning Algorithms for Classification Drug Discovery Data”",
+        "url": "https://ernest-bonat.medium.com/apply-machine-learning-algorithms-for-classification-drug-discovery-data-a37c71416414",
+        "credit": "Ernest Bonat, Ph.D., Apr 27, 2024."
+      },
+      {
+        "title": "“DNA Sequences Preprocessing Using PySpark Library”",
+        "url": "https://ernest-bonat.medium.com/dna-sequences-preprocessing-using-pyspark-library-029146dad65e",
+        "credit": "Ernest Bonat, Ph.D., Feb 24, 2024."
+      },
+      {
+        "title": "“ETL Package Development with 3-Tier Architecture for Data Engineering”",
+        "url": "https://ernest-bonat.medium.com/elt-package-development-with-3-tier-architecture-for-data-engineering-6e212330fe61",
+        "credit": "Ernest Bonat, Ph.D., Jan 23, 2024."
+      },
+      {
+        "title": "“Advanced DNA Sequence Text Classification Using Natural Language Processing”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-sequence-text-classification-using-natural-language-processing-8860c3c05692",
+        "credit": "Ernest Bonat, Ph.D., Dec 22, 2023."
+      },
+      {
+        "title": "“Fast DNA Sequence Data Loading — List vs. NumPy Array”",
+        "url": "https://ernest-bonat.medium.com/fast-dna-sequence-data-loading-list-vs-numpy-array-f106346179f0",
+        "credit": "Ernest Bonat, Ph.D., Aug 9, 2023."
+      },
+      {
+        "title": "“DNA Sequence String Conversion to Label Encoder for Machine Learning Algorithms”",
+        "url": "https://ernest-bonat.medium.com/dna-sequence-string-conversion-to-label-encoder-for-machine-learning-algorithms-8c3dac20437a",
+        "credit": "Ernest Bonat, Ph.D., April 18, 2023."
+      },
+      {
+        "title": "“Advanced DNA Sequences Preprocessing for Deep Learning Networks”",
+        "url": "https://ernest-bonat.medium.com/advanced-dna-sequences-preprocessing-for-deep-learning-networks-9bf294c19d08",
+        "credit": "Ernest Bonat, Ph.D., Mar 29, 2023."
+      },
+      {
+        "title": "“Building Machine Learning Clustering Models for Gene Expression RNA-Seq Data”",
+        "url": "https://ernest-bonat.medium.com/building-machine-learning-clustering-models-for-gene-expression-rna-seq-data-d0e5af10416d",
+        "credit": "Ernest Bonat, Ph.D., Dec 28, 2022."
+      },
+      {
+        "title": "“RNA-Seq Gene Expression Classification Using Machine Learning Algorithms”",
+        "url": "https://ernest-bonat.medium.com/rna-seq-gene-expression-classification-using-machine-learning-algorithms-de862e60bfd0",
+        "credit": "Ernest Bonat, Ph.D., Aug 6, 2022."
+      },
+      {
+        "title": "“Web Deployment of Genomics Machine Learning Models Using Flask Web Framework”",
+        "url": "https://ernest-bonat.medium.com/web-deployment-of-genomics-machine-learning-models-using-flask-web-framework-25db0526bca5",
+        "credit": "Ernest Bonat, Ph.D., June 18, 2022."
+      },
+      {
+        "title": "“Apply Machine Learning Algorithms for Genomics Data Classification”",
+        "url": "https://ernest-bonat.medium.com/apply-machine-learning-algorithms-for-genomics-data-classification-132972933723",
+        "credit": "Ernest Bonat, Ph.D., Bishes Rayamajhi, MS. February 03, 2021."
+      },
+      {
+        "title": "“Melanoma Skin Binary Image Classification using XGBoost Algorithm”",
+        "url": "https://medium.com/@tylereyarnell/melanoma-skin-binary-image-classification-using-xgboost-algorithm-f747c1338511",
+        "credit": "Tyler Yarnell, Ernest Bonat, Ph.D. April 10, 2019."
+      },
+      {
+        "title": "“Using C# to call Python RESTful API Web Services with Machine Learning Models”",
+        "url": "https://ernest-bonat.medium.com/using-c-to-call-python-restful-api-web-services-with-machine-learning-models-6d1af4b7787e",
+        "credit": "Ernest Bonat, Ph.D. Jan 24, 2018."
+      },
+      {
+        "title": "“Using C# to run Python Scripts with Machine Learning Models”",
+        "url": "https://medium.com/@ernest.bonat/using-c-to-run-python-scripts-with-machine-learning-models-a82cff74b027",
+        "credit": "Ernest Bonat, Ph.D. July 24, 2018."
+      },
+      {
+        "title": "“Refactoring Python Code for Machine Learning Projects. Python “Spaghetti Code” Everywhere!”",
+        "url": "https://ernest-bonat.medium.com/refactoring-python-code-for-machine-learning-projects-python-spaghetti-code-everywhere-daaa6c116bd1",
+        "credit": "Ernest Bonat, Ph.D., Jun 18, 2018."
+      }
+    ]
+  },
+  "news": {
+    "title": "新聞與洞察",
+    "bgImage": "/assets/img/news-bg.png",
+    "lead": "推動醫療健康與生命科學領域的人工智能創新",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "及時瞭解 BioGenAI Solutions 的最新動態。我們分享公司新聞、人工智能創新、研究亮點、行業發展和科學洞察，將新興技術與生物技術、醫療健康和生命科學中的實際應用聯繫起來。"
+      },
+      {
+        "type": "paragraph",
+        "text": "及時瞭解 **BioGenAI Solutions** 的最新動態，包括公司公告、研究亮點、人工智能創新、行業活動、合作以及正在變革生物技術、醫療健康和生命科學的新興技術。"
+      },
+      {
+        "type": "paragraph",
+        "text": "探索**人工智能、機器學習、生成式人工智能、自主人工智能、生物信息學和計算生物學**如何塑造科學發現與精準醫療的未來。"
+      },
+      {
+        "type": "paragraph",
+        "text": "我們的新聞重點關注："
+      },
+      {
+        "type": "numbered",
+        "items": [
+          "**公司新聞** — 關於 BioGenAI Solutions 新能力、項目、合作及公司里程碑的最新動態。",
+          "**人工智能與技術** — 機器學習、深度學習、生成式人工智能、大語言模型、RAG、自主人工智能及新興技術的最新進展。",
+          "**研究亮點** — 人工智能和生命科學領域的新研究、出版物、實驗和科學發現。",
+          "**醫療健康與生命科學** — 生物技術、精準醫療、藥物發現、生物信息學和醫療人工智能領域的重要進展。",
+          "**活動與演講** — BioGenAI 參與的會議、技術演講、研討會、交流會和教育活動。",
+          "**合作伙伴關係與協作** — 與生物技術、製藥、醫療健康、科研和技術機構的新機遇與合作。"
+        ]
+      }
+    ],
+    "featuredHeading": "精選新聞",
+    "featuredTag": "Featured"
+  },
+  "partners": {
+    "title": "合作伙伴",
+    "bgImage": "/assets/img/who-we-serve-bg.png",
+    "lead": "在 BioGenAI Solutions，我們相信有意義的創新源於合作。",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "我們與兼具**科學專長、醫療知識、先進技術和人工智能**的機構合作，共同應對複雜挑戰，加速生物技術、醫療健康和生命科學領域的創新。"
+      }
+    ],
+    "focus": "我們的合作重點：",
+    "items": [
+      {
+        "icon": "biotech",
+        "title": "生物技術與製藥公司",
+        "text": "在人工智能驅動的藥物發現、生物標誌物研究、基因組學、精準醫療和預測分析領域開展合作。"
+      },
+      {
+        "icon": "provider",
+        "title": "醫療機構",
+        "text": "為臨床數據、醫療健康分析、工作流自動化、互操作性和決策支持開發智能解決方案。"
+      },
+      {
+        "icon": "research",
+        "title": "科研與學術機構",
+        "text": "推動人工智能、生物統計學、生物信息學、計算生物學及新興科學技術領域的合作研究。"
+      },
+      {
+        "icon": "cloud",
+        "title": "人工智能與技術合作夥伴",
+        "text": "結合雲計算、機器學習、生成式人工智能、RAG、自主人工智能和數據技術，構建可擴展的解決方案。"
+      },
+      {
+        "icon": "data",
+        "title": "數據與科學合作伙伴",
+        "text": "連接專業數據集、科學知識和分析專長，加速研究與發現。"
+      },
+      {
+        "icon": "partners",
+        "title": "創新與戰略合作伙伴",
+        "text": "建立長期合作關係，將創新構想轉化為實用、負責任且具有深遠影響的人工智能解決方案。"
+      }
+    ],
+    "carouselLabel": "合作伙伴輪播導航",
+    "closing": "我們攜手推動科學進步、加速科學發現，並共同打造下一代智能醫療健康與生命科學解決方案。",
+    "button": "立即聯繫 BioGenAI Solutions"
+  },
+  "about": {
+    "title": "關於我們",
+    "bgImage": "/assets/img/about-bg.png",
+    "paragraphs": [
+      "BioGenAI Solutions是一家專注於人工智能、生物信息學和醫療科技的顧問公司，致力於通過負責任和以人為本的創新來改變醫療和生命科學。",
+      "我們幫助醫療提供者、生物技術公司、製藥組織、研究機構和企業利用LLM、RAG、自主AI、機器學習、深度學習、數據工程、生物信息學、基因組學和HL7互操作性，加速發現、改善病人結果，並從複雜數據中釋放可行的洞察。"
+    ],
+    "founder": {
+      "initials": "EB",
+      "name": "Ernest Bonat, Ph.D.",
+      "role": "創辦人及首席 — 數據科學教授、高級AI工程師、生物信息學科學家",
+      "bio": "擁有超過25年的軟件工程經驗和8年以上開發先進機器學習、生成式AI、自主AI、生物統計學、生物信息學和計算生物學解決方案的經驗。"
+    },
+    "stats": [
+      {
+        "value": "29+",
+        "label": "年軟件工程經驗"
+      },
+      {
+        "value": "18+",
+        "label": "年機器學習與生成式AI經驗"
+      },
+      {
+        "value": "20",
+        "label": "服務行業數量"
+      },
+      {
+        "value": "24h",
+        "label": "回覆時間承諾"
+      }
+    ]
+  },
+  "contact": {
+    "title": "聯絡我們",
+    "bgImage": "/assets/img/contact-bg.png",
+    "lead": "填寫表格，我們的團隊會在24小時內回覆你。",
+    "disclaimer": "在BioGenAI Solutions，我們重視你的信任，並致力於保持你的資訊的機密性和安全性。通過我們網站提交的任何資訊僅用於回應你的請求、提供專業顧問服務，以及讓你了解人工智能、生物統計學、生物信息學、精準醫療、醫療科技和生命科學的相關發展。你可以隨時取消訂閱通訊。請查看我們的隱私政策以了解更多有關我們的數據保護和隱私實踐。",
+    "form": {
+      "honeypot": "如果您是人類，請勿填寫此項：",
+      "firstName": "名",
+      "lastName": "姓",
+      "email": "郵箱",
+      "jobTitle": "職位",
+      "company": "公司",
+      "interest": "感興趣於",
+      "comments": "意見",
+      "interestPlaceholder": "選擇一個選項",
+      "interestOptions": [
+        "機器學習",
+        "數據工程",
+        "深度學習",
+        "生成式人工智能",
+        "人工智能代理",
+        "人工智能技能",
+        "人工智能自動化",
+        "生物信息學",
+        "生物統計學",
+        "計算生物學",
+        "精準醫療",
+        "藥物發現",
+        "醫療整合",
+        "大型語言模型",
+        "檢索增強生成",
+        "多代理系統",
+        "其他"
+      ],
+      "commentsPlaceholder": "告訴我們你的項目或問題……",
+      "recaptcha": "受reCAPTCHA保護",
+      "submit": "提交",
+      "error": "提交前請填寫所有必填欄位。",
+      "success": "謝謝 — 你的訊息已準備好。我們會在24小時內回覆你。"
+    }
+  },
+  "footer": {
+    "tagline": "先進、可擴展的人工智能和生物信息學解決方案，專注於精準醫療和醫療創新。",
+    "exploreHeading": "探索",
+    "companyHeading": "公司",
+    "legalHeading": "法律",
+    "links": {
+      "solutions": "解決方案",
+      "services": "服務",
+      "research": "研究",
+      "news": "新聞",
+      "partners": "合作伙伴",
+      "about": "關於我們",
+      "principles": "願景與使命",
+      "contact": "聯絡我們",
+      "legal": "法律",
+      "privacy": "隱私政策",
+      "terms": "服務條款"
+    },
+    "copyright": "BioGenAI Solutions. 版權所有。"
+  }
+}

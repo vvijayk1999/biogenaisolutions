@@ -1,0 +1,79 @@
+<header class="navbar" id="navbar">
+<div class="container nav-bar">
+<a href="{{ p }}/" class="brand" aria-label="{{ c.ui.brandLabel }}"><img src="/assets/img/logo.png" alt="{{ c.ui.logoAlt }}" class="brand-logo"></a>
+<nav class="nav-menu" id="navLinks" aria-label="{{ c.ui.primaryNavLabel }}">
+<div class="nav-item"><a href="{{ p }}/#home" class="nav-link">{{ c.nav.home }}</a></div>
+<div class="nav-item has-mega">
+<a href="{{ p }}/#solutions" class="nav-link">{{ c.nav.solutions }}</a>
+<div class="mega"><div class="container mega-inner"><div class="mega-col mega-feature mega-col-full">
+<h4>{{ c.nav.solutionsHeading }}</h4>
+<div class="mega-list">
+{%- for item in c.solutions.items %}<a class="mega-link-lg" href="{{ p }}/#solution-{{ loop.index }}">{{ item.title | plain }}</a>{% endfor -%}
+</div>
+</div></div></div>
+</div>
+<div class="nav-item has-mega">
+<a href="{{ p }}/#services" class="nav-link">{{ c.nav.services }}</a>
+<div class="mega"><div class="container mega-inner"><div class="mega-col mega-feature mega-col-full">
+<h4>{{ c.nav.servicesHeading }}</h4>
+<div class="mega-list">
+{%- for item in c.services.items %}<a class="mega-link-lg" href="{{ p }}/#service-{{ loop.index }}">{{ item.title | plain }}</a>{% endfor -%}
+</div>
+</div></div></div>
+</div>
+<div class="nav-item has-mega">
+<a href="{{ p }}/#research" class="nav-link">{{ c.nav.research }}</a>
+<div class="mega"><div class="container mega-inner"><div class="mega-col mega-feature">
+<h4>{{ c.nav.researchHeading }}</h4>
+<a class="mega-link-lg" href="{{ c.research.series.url }}" target="_blank" rel="noopener noreferrer">{{ c.nav.researchSeries }}</a>
+<a class="mega-link-lg" href="{{ p }}/#research">{{ c.nav.researchPapers }}</a>
+</div></div></div>
+</div>
+<div class="nav-item has-mega">
+<a href="{{ p }}/#news" class="nav-link">{{ c.nav.news }}</a>
+<div class="mega"><div class="container mega-inner"><div class="mega-col mega-feature">
+<h4>{{ c.nav.newsHeading }}</h4>
+{% for a in newsMenu %}<a class="mega-link-lg" href="/news/{{ a.slug }}">{{ a.title }}</a>{% endfor -%}
+</div></div></div>
+</div>
+<div class="nav-item"><a href="{{ p }}/#partners" class="nav-link">{{ c.nav.partners }}</a></div>
+<div class="nav-item has-mega">
+<a href="{{ p }}/#about" class="nav-link">{{ c.nav.about }}</a>
+<div class="mega"><div class="container mega-inner"><div class="mega-col mega-feature">
+<h4>{{ c.nav.aboutHeading }}</h4>
+<a class="mega-link-lg" href="{{ p }}/#about">{{ c.nav.aboutAbout }}</a>
+<a class="mega-link-lg" href="{{ p }}/#principles">{{ c.nav.aboutPrinciples }}</a>
+<a class="mega-link-lg" href="{{ p }}/#contact">{{ c.nav.aboutContact }}</a>
+</div></div></div>
+</div>
+<div class="nav-item"><a href="{{ p }}/#contact" class="nav-link">{{ c.nav.contact }}</a></div>
+</nav>
+<div class="nav-actions">
+<button class="icon-btn" id="searchToggle" aria-label="{{ c.ui.searchLabel }}" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg></button>
+<div class="lang-select" id="langSelect">
+<button class="lang-trigger" aria-haspopup="true" aria-expanded="false" id="langTrigger" title="{{ c.ui.languageTitle }}">
+<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.7 3.8 6 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-6-3.8-9S9.5 5.7 12 3z"></path></svg>
+<span class="lang-current" id="langCurrent">{{ lang.short }}</span>
+<svg class="chev" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+</button>
+<ul class="lang-menu" role="menu" aria-label="{{ c.ui.languageMenuLabel }}">
+{%- for l in site.languages %}<li role="none"><a role="menuitem" href="{{ l.prefix }}/" class="lang-option{% if l.code == lang.code %} active{% endif %}" hreflang="{{ l.code }}"> {{ l.name }} </a></li>{% endfor -%}
+</ul>
+</div>
+<a href="{{ p }}/#contact" class="btn btn-gradient nav-cta-desktop">{{ c.ui.contactButton }}</a>
+<button class="nav-toggle" id="navToggle" aria-label="{{ c.ui.menuToggleLabel }}" aria-expanded="false"><span></span><span></span><span></span></button>
+</div>
+</div>
+<!-- Search bar (revealed by the search icon, sits below the menu) -->
+<div class="nav-search" id="navSearch">
+<div class="container">
+<form role="search" class="search-box" id="searchForm" autocomplete="off">
+<svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>
+<input type="search" id="siteSearch" class="search-input" placeholder="{{ c.ui.searchPlaceholder }}" aria-label="{{ c.ui.searchInputLabel }}">
+<button type="button" class="search-close" id="searchClose" aria-label="{{ c.ui.searchCloseLabel }}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+</form>
+<ul class="search-results" id="searchResults" role="listbox" hidden></ul>
+<p class="search-empty" id="searchEmpty" hidden>{{ c.ui.searchEmpty }}</p>
+</div>
+</div>
+</header>

@@ -1,0 +1,37 @@
+{
+  "ai-for-genomics-and-protein-research": {
+    "title": "유전체 및 단백질 연구를 위한 AI",
+    "summary": "기계 학습, 딥 러닝, 생물학 데이터 분석을 결합하여 DNA, RNA, 단백질 및 멀티오믹스 데이터셋의 패턴을 밝혀냅니다.",
+    "category": "Bioinformatics"
+  },
+  "biogenai-advances-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI, 임상 코딩을 위한 에이전틱 AI 고도화",
+    "summary": "BioGenAI Solutions는 임상 정보 추출, 시맨틱 검색, AI 기반 의료 코드 선택, 검증을 결합한 지능형 멀티 에이전트 아키텍처를 연구하여 더욱 정확하고 효율적인 임상 코딩 워크플로를 지원하고 있습니다.",
+    "category": "에이전틱 AI · 헬스케어 AI · 임상 인텔리전스"
+  },
+  "biogenai-expands-ai-solutions-for-healthcare-and-life-sciences": {
+    "title": "BioGenAI, 헬스케어 & 생명과학을 위한 AI 솔루션 확대",
+    "summary": "BioGenAI는 기계 학습, 생성적 AI, 에이전틱 AI, RAG, 생물정보학, 과학 소프트웨어 엔지니어링 전반에서 전문 AI 역량을 계속 발전시키고 있습니다.",
+    "category": "Company News"
+  },
+  "biogenai-presents-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI, 임상 코딩을 위한 에이전틱 AI 발표",
+    "summary": "멀티 에이전트 AI 아키텍처가 임상 정보를 검증된 의료 코딩 권고안으로 전환하는 방법.",
+    "category": "Events"
+  },
+  "from-generative-ai-to-agentic-ai": {
+    "title": "생성적 AI에서 에이전틱 AI로",
+    "summary": "지능형 에이전트가 AI를 질의응답을 넘어 추론, 도구 활용, 검증, 워크플로 자동화로 확장하는 방법.",
+    "category": "Artificial Intelligence"
+  },
+  "new-hybrid-rag-approaches-for-scientific-and-healthcare-data": {
+    "title": "과학 및 헬스케어 데이터를 위한 새로운 하이브리드 RAG 접근법",
+    "summary": "시맨틱 검색, 정형 데이터, Text-to-SQL, AI 에이전트가 함께 작동하여 과학 지식에 대한 접근성을 높이는 방법.",
+    "category": "Research & Innovation"
+  },
+  "predictive-ai-for-life-sciences": {
+    "title": "생명과학을 위한 예측 AI",
+    "summary": "기계 학습은 질병 예측, 바이오마커 발굴, 약물 반응 모델링, 정밀 의학을 위한 강력한 방법을 계속 제공하고 있습니다.",
+    "category": "Machine Learning"
+  }
+}

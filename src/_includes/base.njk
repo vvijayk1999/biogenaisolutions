@@ -1,0 +1,43 @@
+{#- Page shell shared by every page.
+    Expects: lang (from lib/languages.js), c (that language's home copy, for
+    the navigation and footer), newsMenu (articles for the News menu),
+    pageTitle, pageDescription, and optionally pageCss. -#}
+{%- set p = lang.prefix -%}
+<!DOCTYPE html>
+<html lang="{{ lang.code }}" dir="{{ lang.dir }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ pageDescription }}">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/global.css">
+<link rel="stylesheet" href="/assets/css/variation-1.css">
+{%- if pageCss %}
+<link rel="stylesheet" href="/assets/css/pages.css">
+{%- endif %}
+{%- if lang.code == 'en' %}
+{#- Invitation and password-reset links land on the home page; this sends
+    them on to /admin to finish signing in. #}
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+if (window.netlifyIdentity) {
+  window.netlifyIdentity.on('init', (user) => {
+    if (!user) window.netlifyIdentity.on('login', () => { document.location.href = '/admin/'; });
+  });
+}
+</script>
+{%- endif %}
+</head>
+<body>
+<!-- Shared gradient referenced by every inline card icon. -->
+<svg class="icon-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><linearGradient id="bgaiGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#2D7FF9"></stop><stop offset="30%" stop-color="#3658F5"></stop><stop offset="55%" stop-color="#A83BF7"></stop><stop offset="80%" stop-color="#FF3B8B"></stop><stop offset="100%" stop-color="#FF8A00"></stop></linearGradient></defs></svg>
+{% include "nav.njk" %}
+<main>
+{% block main %}{% endblock %}
+</main>
+{% include "footer.njk" %}
+<script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

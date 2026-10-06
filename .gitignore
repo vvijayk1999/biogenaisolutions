@@ -1,0 +1,13 @@
+# dependencies and build output
+node_modules/
+_site/
+# macOS
+.DS_Store
+# editor
+.vscode/
+.idea/
+# environment
+.env
+.env.*
+# Word lock files
+~$*

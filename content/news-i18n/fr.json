@@ -1,0 +1,37 @@
+{
+  "ai-for-genomics-and-protein-research": {
+    "title": "L’IA pour la génomique et la recherche sur les protéines",
+    "summary": "Associer apprentissage automatique, Deep Learning et analyse de données biologiques pour révéler des motifs dans l’ADN, l’ARN, les protéines et les jeux de données multi-omiques.",
+    "category": "Bioinformatics"
+  },
+  "biogenai-advances-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI fait progresser l’IA Agentique pour le codage clinique",
+    "summary": "BioGenAI Solutions explore des architectures multi-agents intelligentes qui combinent extraction d’informations cliniques, recherche sémantique, sélection de codes médicaux assistée par l’IA et validation, afin de soutenir des workflows de codage clinique plus précis et plus efficaces.",
+    "category": "IA Agentique · IA en santé · Intelligence clinique"
+  },
+  "biogenai-expands-ai-solutions-for-healthcare-and-life-sciences": {
+    "title": "BioGenAI étend ses solutions d’IA pour la santé & les sciences de la vie",
+    "summary": "BioGenAI continue de développer des capacités d’IA spécialisées en apprentissage automatique, IA Générative, IA Agentique, RAG, bioinformatique et génie logiciel scientifique.",
+    "category": "Company News"
+  },
+  "biogenai-presents-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI présente l’IA Agentique pour le codage clinique",
+    "summary": "Comment les architectures d’IA multi-agents peuvent transformer l’information clinique en recommandations de codage médical validées.",
+    "category": "Events"
+  },
+  "from-generative-ai-to-agentic-ai": {
+    "title": "De l’IA Générative à l’IA Agentique",
+    "summary": "Comment les agents intelligents étendent l’IA au-delà de la réponse aux questions, vers le raisonnement, l’utilisation d’outils, la validation et l’automatisation des workflows.",
+    "category": "Artificial Intelligence"
+  },
+  "new-hybrid-rag-approaches-for-scientific-and-healthcare-data": {
+    "title": "Nouvelles approches RAG hybrides pour les données scientifiques et de santé",
+    "summary": "Comment la recherche sémantique, les données structurées, le Text-to-SQL et les agents d’IA peuvent œuvrer ensemble pour améliorer l’accès aux connaissances scientifiques.",
+    "category": "Research & Innovation"
+  },
+  "predictive-ai-for-life-sciences": {
+    "title": "L’IA prédictive pour les sciences de la vie",
+    "summary": "L’apprentissage automatique continue d’offrir des méthodes puissantes pour la prédiction de maladies, la découverte de biomarqueurs, la modélisation de la réponse aux médicaments et la médecine de précision.",
+    "category": "Machine Learning"
+  }
+}

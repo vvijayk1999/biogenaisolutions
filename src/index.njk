@@ -1,0 +1,220 @@
+---
+# One home page per language: / for English, /es/ for Spanish, …
+pagination:
+  data: site.homePages
+  size: 1
+  alias: hp
+permalink: "{{ hp.lang.prefix }}/index.html"
+---
+{%- extends "base.njk" -%}
+{%- import "macros.njk" as m with context -%}
+{%- set lang = hp.lang -%}
+{%- set c = hp.c -%}
+{%- set p = lang.prefix -%}
+{%- set newsMenu = hp.news.menu -%}
+{%- set pageTitle = c.meta.title -%}
+{%- set pageDescription = c.meta.description -%}
+{%- set arrow = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>' -%}
+
+{%- block main %}
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-bg" aria-hidden="true" style="background-image: url('{{ c.hero.bgImage }}'); background-size: cover; background-position: center;"></div>
+<div class="container hero-inner">
+<div class="hero-copy">
+<span class="eyebrow">{{ c.hero.eyebrow }}</span>
+<h1 class="hero-title">{{ c.hero.titleLead }} <span class="gradient-text">{{ c.hero.titleHighlight }}</span> {{ c.hero.titleTrail }}</h1>
+<p class="hero-sub">{{ c.hero.subtitle | md | safe }}</p>
+<div class="hero-cta">
+<a href="#contact" class="btn btn-gradient">{{ c.hero.primaryButton }}</a>
+<a href="#solutions" class="btn btn-ghost">{{ c.hero.secondaryButton }}</a>
+</div>
+</div>
+<div class="hero-visual" aria-hidden="true">
+<div class="orb orb-1"></div>
+<div class="orb orb-2"></div>
+<div class="hero-card">
+<img src="/assets/img/logo-white.png" alt="" class="hero-logo">
+<div class="hero-card-glow"></div>
+<div class="hero-tags">{% for t in c.hero.tags %}<span>{{ t }}</span>{% endfor %}</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SOLUTIONS -->
+<section class="section section-split" id="solutions">
+<div class="container capabilities-container">
+<div class="strip-label">{{ c.capabilities.label }}</div>
+<div class="marquee-wrapper"><div class="marquee-track">
+{#- three copies, so the marquee loops without a gap -#}
+{%- for copy in [1, 2, 3] %}
+<ul class="strip-items"{% if copy > 1 %} aria-hidden="true"{% endif %}>{% for s in c.capabilities.items %}<li>{{ s }}</li>{% endfor %}</ul>
+{%- endfor %}
+</div></div>
+</div>
+<div class="split-top-bg" style="background-image: url('{{ c.solutions.bgImage }}');">
+<div class="split-top-overlay" aria-hidden="true"></div>
+<div class="container split-header-container">{{ m.sectionHead(c.solutions) }}</div>
+</div>
+<div class="split-bottom-content deck-content"><div class="container">{{ m.deck(c.solutions.items, 'solution', c.solutions.carouselLabel, c.ui) }}</div></div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section-split" id="services">
+<div class="split-top-bg" style="background-image: url('{{ c.services.bgImage }}');">
+<div class="split-top-overlay" aria-hidden="true"></div>
+<div class="container split-header-container">{{ m.sectionHead(c.services) }}</div>
+</div>
+<div class="split-bottom-content deck-content"><div class="container">{{ m.deck(c.services.items, 'service', c.services.carouselLabel, c.ui) }}</div></div>
+</section>
+
+<!-- VISION / MISSION / PHILOSOPHY -->
+<section class="section section-split" id="principles">
+<div class="split-top-bg" style="background-image: url('{{ c.principles.bgImage }}');">
+<div class="split-top-overlay" aria-hidden="true"></div>
+<div class="container split-header-container">{{ m.sectionHead(c.principles) }}</div>
+</div>
+<div class="split-bottom-content"><div class="container"><div class="grid grid-3">
+{%- for item in c.principles.items %}
+<article class="pillar"><div class="pillar-bar"></div><div class="card-head"><span class="card-icon">{{ m.icon(item.icon, 24) }}</span><h3>{{ item.title }}</h3></div><p>{{ item.text | md | safe }}</p></article>
+{%- endfor %}
+</div></div></div>
+</section>
+
+<!-- RESEARCH -->
+<section class="section section-split" id="research">
+<div class="split-top-bg" style="background-image: url('{{ c.research.bgImage }}');">
+<div class="split-top-overlay" aria-hidden="true"></div>
+<div class="container split-header-container">{{ m.sectionHead(c.research) }}</div>
+</div>
+<div class="split-bottom-content"><div class="container">
+<article class="card card-split research-series">
+<header class="card-aside"><span class="card-icon">{{ m.icon(c.research.series.icon, 28) }}</span><h3><a href="{{ c.research.series.url }}" target="_blank" rel="noopener noreferrer">{{ c.research.series.title }}</a></h3>
+<p class="card-tagline">{{ c.research.series.tagline }}</p></header>
+<div class="card-body">{{ m.blocks(c.research.series.blocks) }}</div>
+</article>
+<h3 class="papers-heading">{{ c.research.papersHeading }}</h3>
+<ol class="papers-list">
+{%- for paper in c.research.papers %}
+<li class="paper"><p class="paper-title"><a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></p><p class="paper-credit">{{ paper.credit }}</p></li>
+{%- endfor %}
+</ol>
+</div></div>
+</section>
+
+<!-- NEWS -->
+<section class="section section-split section-alt" id="news">
+<div class="split-top-bg" style="background-image: url('{{ c.news.bgImage }}');">
+<div class="split-top-overlay" aria-hidden="true"></div>
+<div class="container split-header-container">{{ m.sectionHead(c.news) }}</div>
+</div>
+<div class="split-bottom-content"><div class="container">
+{%- set f = hp.news.featured %}
+{%- if f %}
+<h3 class="news-featured-heading">{{ c.news.featuredHeading }}</h3>
+<article class="news-featured"><div class="news-featured-body">
+<p class="news-meta"><span class="news-featured-tag">{{ c.news.featuredTag }}</span> <span class="news-date">{{ f.date | localDate(lang.code) }}</span></p>
+<h3>{{ f.title }}</h3>
+<p class="news-featured-summary">{{ f.summary | md | safe }}</p>
+<p class="news-category">{{ f.category }}</p>
+<a class="research-link" href="/news/{{ f.slug }}">{{ c.ui.readMore }} {{ arrow | safe }}</a>
+</div></article>
+{%- endif %}
+<div class="news-grid">
+{%- for a in hp.news.others %}
+<article class="news-card"><div class="news-card-body">
+<p class="news-meta"><span class="news-category">{{ a.category }}</span> <span class="news-date">{{ a.date | localDate(lang.code) }}</span></p>
+<h3>{{ a.title }}</h3>
+<p>{{ a.summary | md | safe }}</p>
+<a class="research-link" href="/news/{{ a.slug }}">{{ c.ui.readMore }} {{ arrow | safe }}</a>
+</div></article>
+{%- endfor %}
+</div>
+</div></div>
+</section>
+
+<!-- PARTNERS -->
+<section class="section section-split carousel-section" id="partners">
+<div class="split-top-bg partners-bg" style="background-image: url('{{ c.partners.bgImage }}');">
+<div class="split-top-overlay" aria-hidden="true"></div>
+<div class="container split-header-container partners-content">{{ m.sectionHead(c.partners, 'partners-head', 'partners-intro') }}</div>
+</div>
+<div class="split-bottom-content partners-bottom"><div class="container">
+<p class="partners-focus">{{ c.partners.focus }}</p>
+<div class="carousel carousel-single" data-carousel data-per-view="1">
+<button class="carousel-arrow carousel-prev" data-carousel-prev aria-label="{{ c.ui.previous }}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<div class="carousel-viewport">
+<ul class="carousel-track" data-carousel-track>
+{%- for item in c.partners.items %}
+<li class="carousel-slide"><div class="carousel-card partner-card"><span class="partner-index" aria-hidden="true">{{ loop.index }}</span><div class="card-head"><span class="card-icon">{{ m.icon(item.icon, 26) }}</span><h3>{{ item.title }}</h3></div><p>{{ item.text | md | safe }}</p></div></li>
+{%- endfor %}
+</ul>
+</div>
+<button class="carousel-arrow carousel-next" data-carousel-next aria-label="{{ c.ui.next }}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+<div class="carousel-dots" data-carousel-dots role="tablist" aria-label="{{ c.partners.carouselLabel }}"></div>
+<div class="partners-closing"><p>{{ c.partners.closing | md | safe }}</p><a href="#contact" class="btn btn-gradient">{{ c.partners.button }}</a></div>
+</div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="section section-split section-alt" id="about">
+<div class="split-top-bg" style="background-image: url('{{ c.about.bgImage }}');">
+<div class="split-top-overlay" aria-hidden="true"></div>
+<div class="container split-header-container">{{ m.sectionHead(c.about) }}</div>
+</div>
+<div class="split-bottom-content"><div class="container about-inner">
+<div class="about-copy">
+{%- for para in c.about.paragraphs %}<p>{{ para | md | safe }}</p>{% endfor %}
+<div class="founder"><div class="founder-avatar" aria-hidden="true">{{ c.about.founder.initials }}</div>
+<div class="founder-info"><h3>{{ c.about.founder.name }}</h3><p class="founder-role">{{ c.about.founder.role }}</p><p class="founder-bio">{{ c.about.founder.bio | md | safe }}</p></div></div>
+</div>
+<aside class="about-stats">
+{%- for s in c.about.stats %}<div class="stat"><span class="stat-num gradient-text">{{ s.value }}</span> <span class="stat-label">{{ s.label }}</span></div>{% endfor -%}
+</aside>
+</div></div>
+</section>
+
+<!-- CONTACT -->
+{%- set fl = c.contact.form %}
+<section class="section section-split" id="contact">
+<div class="split-top-bg" style="background-image: url('{{ c.contact.bgImage }}');">
+<div class="split-top-overlay" aria-hidden="true"></div>
+<div class="container split-header-container">{{ m.sectionHead({ title: c.contact.title }) }}</div>
+</div>
+<div class="split-bottom-content"><div class="container contact-inner">
+<div class="contact-copy">
+<p class="section-lead">{{ c.contact.lead }}</p>
+<p class="disclaimer">{{ c.contact.disclaimer }}</p>
+</div>
+{#- Only the English form is registered with Netlify Forms, so submissions
+    arrive with English field labels whatever the page language. -#}
+<form class="contact-form" id="contactForm" name="contact" method="post"{% if lang.code == 'en' %} data-netlify="true" netlify-honeypot="bot-field"{% endif %} novalidate>
+<input type="hidden" name="form-name" value="contact">
+<p hidden><label>{{ fl.honeypot }} <input name="bot-field"></label></p>
+<div class="form-row">
+<div class="field"><label for="firstName">{{ fl.firstName }} <span class="req">*</span></label><input type="text" id="firstName" name="First Name" required autocomplete="given-name"></div>
+<div class="field"><label for="lastName">{{ fl.lastName }} <span class="req">*</span></label><input type="text" id="lastName" name="Last Name" required autocomplete="family-name"></div>
+</div>
+<div class="field"><label for="email">{{ fl.email }} <span class="req">*</span></label><input type="email" id="email" name="Email" required autocomplete="email"></div>
+<div class="field"><label for="jobTitle">{{ fl.jobTitle }} <span class="req">*</span></label><input type="text" id="jobTitle" name="Job Title" required autocomplete="organization-title"></div>
+<div class="field"><label for="company">{{ fl.company }} <span class="req">*</span></label><input type="text" id="company" name="Company" required autocomplete="organization"></div>
+<div class="field"><label for="interest">{{ fl.interest }} <span class="req">*</span></label>
+<select id="interest" name="Interested In" required>
+<option value="" disabled selected>{{ fl.interestPlaceholder }}</option>
+{%- for o in fl.interestOptions %}
+<option>{{ o }}</option>
+{%- endfor %}
+</select></div>
+<div class="field"><label for="comments">{{ fl.comments }} <span class="req">*</span></label><textarea id="comments" name="Comments" rows="5" required placeholder="{{ fl.commentsPlaceholder }}"></textarea></div>
+<div class="form-actions-row">
+<div class="recaptcha-note"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5z"></path><path d="m9 12 2 2 4-4"></path></svg> {{ fl.recaptcha }}</div>
+<button type="submit" class="btn btn-gradient">{{ fl.submit }}</button>
+</div>
+<p class="form-error" id="formError" role="alert" hidden>{{ fl.error }}</p>
+<p class="form-success" id="formSuccess" role="status" hidden>{{ fl.success }}</p>
+</form>
+</div></div>
+</section>
+{%- endblock %}

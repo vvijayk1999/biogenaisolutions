@@ -1,0 +1,32 @@
+---
+# The standalone pages (Legal, Privacy Policy, Terms of Service), from
+# content/pages/<slug>.md (English only).
+pagination:
+  data: site.pages
+  size: 1
+  alias: doc
+permalink: "/{{ doc.slug }}/index.html"
+---
+{%- extends "base.njk" -%}
+{%- set lang = site.english.lang -%}
+{%- set c = site.english.c -%}
+{%- set newsMenu = site.english.news.menu -%}
+{%- set pageTitle = doc.title + ' — BioGenAI Solutions' -%}
+{%- set pageDescription = doc.description -%}
+{%- set pageCss = true -%}
+
+{%- block main %}
+<article class="section">
+<div class="container legal-inner">
+<a href="/" class="legal-back">← Back to Home</a>
+<h1 class="section-title legal-title">{{ doc.title }}</h1>
+<p class="legal-updated">Last updated: {{ doc.updated }}</p>
+<div class="legal-body">
+{{ doc.body | markdown | safe }}
+{%- if doc.signoff and doc.signoff.length %}
+<p class="legal-signoff">{% for line in doc.signoff %}{% if not loop.first %}<br>{% endif %}<strong>{{ line }}</strong>{% endfor %}</p>
+{%- endif %}
+</div>
+</div>
+</article>
+{%- endblock %}

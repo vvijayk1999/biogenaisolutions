@@ -1,0 +1,37 @@
+{
+  "ai-for-genomics-and-protein-research": {
+    "title": "IA para genômica e pesquisa de proteínas",
+    "summary": "Combinando aprendizado de máquina, aprendizado profundo e análise de dados biológicos para revelar padrões em DNA, RNA, proteínas e conjuntos de dados multiômicos.",
+    "category": "Bioinformatics"
+  },
+  "biogenai-advances-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI avança em IA Agêntica para codificação clínica",
+    "summary": "A BioGenAI Solutions está explorando arquiteturas multiagente inteligentes que combinam extração de informações clínicas, recuperação semântica, seleção de códigos médicos assistida por IA e validação para apoiar fluxos de trabalho de codificação clínica mais precisos e eficientes.",
+    "category": "IA Agêntica · IA na saúde · Inteligência clínica"
+  },
+  "biogenai-expands-ai-solutions-for-healthcare-and-life-sciences": {
+    "title": "BioGenAI amplia soluções de IA para saúde & ciências da vida",
+    "summary": "A BioGenAI continua desenvolvendo capacidades especializadas de IA em aprendizado de máquina, IA Generativa, IA Agêntica, RAG, bioinformática e engenharia de software científico.",
+    "category": "Company News"
+  },
+  "biogenai-presents-agentic-ai-for-clinical-coding": {
+    "title": "BioGenAI apresenta IA Agêntica para codificação clínica",
+    "summary": "Como arquiteturas de IA multiagente podem transformar informações clínicas em recomendações validadas de codificação médica.",
+    "category": "Events"
+  },
+  "from-generative-ai-to-agentic-ai": {
+    "title": "Da IA Generativa à IA Agêntica",
+    "summary": "Como agentes inteligentes estão levando a IA além de responder perguntas, rumo ao raciocínio, ao uso de ferramentas, à validação e à automação de fluxos de trabalho.",
+    "category": "Artificial Intelligence"
+  },
+  "new-hybrid-rag-approaches-for-scientific-and-healthcare-data": {
+    "title": "Novas abordagens de RAG híbrido para dados científicos e de saúde",
+    "summary": "Como a recuperação semântica, os dados estruturados, o Text-to-SQL e os agentes de IA podem atuar em conjunto para melhorar o acesso ao conhecimento científico.",
+    "category": "Research & Innovation"
+  },
+  "predictive-ai-for-life-sciences": {
+    "title": "IA preditiva para ciências da vida",
+    "summary": "O aprendizado de máquina continua oferecendo métodos poderosos para previsão de doenças, descoberta de biomarcadores, modelagem de resposta a medicamentos e medicina de precisão.",
+    "category": "Machine Learning"
+  }
+}

@@ -1,0 +1,73 @@
+name: Translate content
+
+# English is the source language. When English content changes on main
+# (usually a save in the CMS at /admin), this translates the changed text into
+# every other site language and commits the result back to main. Netlify then
+# rebuilds the site with the new translations.
+#
+# Needs the repository secret OPENAI_API_KEY. Optionally set the repository
+# variable OPENAI_MODEL to choose the model (default: see
+# scripts/translate/openai.js).
+#
+# It can also be started by hand from the Actions tab ("Run workflow"), for
+# example to retry strings that failed or to retranslate everything.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/home/en.json'
+      - 'content/news/**'
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Retranslate everything, not only what changed'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# One run at a time; a newer push waits for the current run to finish.
+concurrency:
+  group: translate-content
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Translate
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+        run: npm run translate -- ${{ inputs.all && '--all' || '' }}
+
+      - name: Check the site still builds
+        run: npm run build
+
+      # Commits made with the built-in GITHUB_TOKEN do not start workflows,
+      # so this commit cannot trigger another translation run.
+      - name: Commit translations
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content
+          if git diff --cached --quiet; then
+            echo "No translation changes."
+            exit 0
+          fi
+          git commit -m "Translate content changes"
+          git pull --rebase origin main
+          git push origin HEAD:main
