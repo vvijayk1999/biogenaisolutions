@@ -1479,7 +1479,7 @@
       "submit": "Enviar",
       "error": "Preencha os campos obrigatórios antes de enviar.",
       "sendError": "Desculpe, sua mensagem não pôde ser enviada. Tente novamente em alguns minutos.",
-      "recaptchaError": "Please confirm you are not a robot.",
+      "recaptchaError": "Por favor, confirme que você não é um robô.",
       "success": "Obrigado — sua mensagem foi preparada. Responderemos em até 24 horas."
     }
   },

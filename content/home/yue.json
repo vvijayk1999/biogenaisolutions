@@ -1479,7 +1479,7 @@
       "submit": "提交",
       "error": "提交前請填寫所有必填欄位。",
       "sendError": "抱歉，您的訊息未能傳送。請喺幾分鐘後再試。",
-      "recaptchaError": "Please confirm you are not a robot.",
+      "recaptchaError": "請確認你唔係機械人。",
       "success": "謝謝 — 你的訊息已準備好。我們會在24小時內回覆你。"
     }
   },

@@ -1479,7 +1479,7 @@
       "submit": "제출",
       "error": "제출하기 전에 필수 항목을 입력해 주세요.",
       "sendError": "죄송합니다. 메시지를 보낼 수 없습니다. 몇 분 후에 다시 시도해 주세요.",
-      "recaptchaError": "Please confirm you are not a robot.",
+      "recaptchaError": "로봇이 아님을 확인해 주세요.",
       "success": "감사합니다 — 귀하의 메시지가 준비되었습니다. 24시간 이내에 응답하겠습니다."
     }
   },
