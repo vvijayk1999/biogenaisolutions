@@ -190,19 +190,24 @@ permalink: "{{ hp.lang.prefix }}/index.html"
 <p class="disclaimer">{{ c.contact.disclaimer }}</p>
 </div>
 {#- Only the English form is registered with Netlify Forms, so submissions
-    arrive with English field labels whatever the page language. -#}
+    arrive with English field labels whatever the page language.
+    The email field must be named exactly "email" (lowercase): Netlify uses
+    it as the Reply-To of the notification email, so replying reaches the
+    visitor instead of formresponses@netlify.com. -#}
 {#- With a reCAPTCHA key set, every language shows the widget, and the
     English form tells Netlify to require a valid reCAPTCHA response for the
     "contact" form, which covers submissions from every language. -#}
 {%- set recaptcha = site.recaptchaKey -%}
 <form class="contact-form" id="contactForm" name="contact" method="post"{% if lang.code == 'en' %} data-netlify="true" netlify-honeypot="bot-field"{% if recaptcha %} data-netlify-recaptcha="true"{% endif %}{% endif %} novalidate>
 <input type="hidden" name="form-name" value="contact">
+{#- Tells the confirmation email which language to use. -#}
+<input type="hidden" name="language" value="{{ lang.code }}">
 <p hidden><label>{{ fl.honeypot }} <input name="bot-field"></label></p>
 <div class="form-row">
 <div class="field"><label for="firstName">{{ fl.firstName }} <span class="req">*</span></label><input type="text" id="firstName" name="First Name" required autocomplete="given-name"></div>
 <div class="field"><label for="lastName">{{ fl.lastName }} <span class="req">*</span></label><input type="text" id="lastName" name="Last Name" required autocomplete="family-name"></div>
 </div>
-<div class="field"><label for="email">{{ fl.email }} <span class="req">*</span></label><input type="email" id="email" name="Email" required autocomplete="email"></div>
+<div class="field"><label for="email">{{ fl.email }} <span class="req">*</span></label><input type="email" id="email" name="email" required autocomplete="email"></div>
 <div class="field"><label for="jobTitle">{{ fl.jobTitle }} <span class="req">*</span></label><input type="text" id="jobTitle" name="Job Title" required autocomplete="organization-title"></div>
 <div class="field"><label for="company">{{ fl.company }} <span class="req">*</span></label><input type="text" id="company" name="Company" required autocomplete="organization"></div>
 <div class="field"><label for="interest">{{ fl.interest }} <span class="req">*</span></label>

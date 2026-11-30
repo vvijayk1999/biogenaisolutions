@@ -7,6 +7,14 @@
 [build.environment]
   NODE_VERSION = "22"
 
+# netlify/functions/submission-created.mjs sends the visitor a confirmation
+# email after each contact form submission. esbuild bundles the translated
+# email wording (content/home/*.json) into the function.
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+  external_node_modules = ["nodemailer"]
+
 # Pretty URLs for the section pages (served as folders with index.html),
 # so /privacy resolves without the trailing slash.
 [[redirects]]

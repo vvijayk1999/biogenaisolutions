@@ -65,6 +65,24 @@ submissions until this is set up:
    spam"; Netlify does not email about submissions it flags as spam. The email
    comes from `formresponses@netlify.com`, so check the junk folder too.
 
+**Confirmation email to the visitor.** After each accepted submission,
+`netlify/functions/submission-created.mjs` emails the visitor a "thank you
+for contacting us" message in the language of the page they used. The wording
+is in the CMS under *Home page → Contact → Confirmation email to the visitor*
+and is translated automatically. The visitor's own message is never copied
+into it. To turn it on, add these environment variables in Netlify (**Project
+configuration → Environment variables**), both with **Contains secret
+values** ticked, then trigger a deploy:
+
+| Key | Value |
+| --- | --- |
+| `SMTP_USER` | the full Purelymail address to send from, e.g. `contact@biogenaisolutions.com` |
+| `SMTP_PASS` | that mailbox's password |
+
+Without them the form works as before and no confirmation is sent. Failures
+are logged under **Logs → Functions → submission-created**. Turn on reCAPTCHA
+as well, so the form cannot be used to send confirmations to strangers.
+
 **reCAPTCHA on the contact form (optional).** Without keys the form works
 with the hidden spam trap only, and the "Protected by reCAPTCHA" note is not
 shown. To turn reCAPTCHA on:

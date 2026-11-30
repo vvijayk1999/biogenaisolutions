@@ -1481,6 +1481,21 @@
       "sendError": "Извините, ваше сообщение не удалось отправить. Пожалуйста, попробуйте еще раз через несколько минут.",
       "recaptchaError": "Пожалуйста, подтвердите, что вы не робот.",
       "success": "Спасибо — ваше сообщение подготовлено. Мы ответим в течение 24 часов."
+    },
+    "confirmationEmail": {
+      "subject": "Thank You for Contacting BioGenAI Solutions",
+      "greeting": "Dear {name},",
+      "greetingNoName": "Dear Sir or Madam,",
+      "intro": "Thank you for contacting BioGenAI Solutions, LLC. We appreciate your interest in our services and the opportunity to learn more about your business needs.",
+      "received": "We have successfully received your inquiry regarding {interest}. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
+      "receivedNoInterest": "We have successfully received your inquiry. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
+      "outlook": "We look forward to exploring how our expertise and innovative technology solutions can help your organization achieve its business objectives.",
+      "thanks": "Thank you for considering BioGenAI Solutions as your technology partner.",
+      "signoff": "Best regards,",
+      "team": "Client Relations Team",
+      "company": "BioGenAI Solutions, LLC",
+      "websiteLabel": "Website:",
+      "websiteName": "BioGenAI Solutions — Advanced AI & Bioinformatics for Precision Medicine"
     }
   },
   "footer": {

@@ -308,6 +308,25 @@ x-home-fields: &home_fields
           - { label: Message if reCAPTCHA is not ticked, name: recaptchaError, widget: string }
           - { label: Success message, name: success, widget: string }
           - { label: Spam-trap label (hidden), name: honeypot, widget: string }
+      - label: Confirmation email to the visitor
+        name: confirmationEmail
+        widget: object
+        collapsed: true
+        hint: 'Sent automatically to the visitor after they submit the form. Their own message is never copied into it.'
+        fields:
+          - { label: Subject, name: subject, widget: string }
+          - { label: Greeting with name, name: greeting, widget: string, hint: '{name} is replaced by the first name the visitor entered.' }
+          - { label: Greeting without name, name: greetingNoName, widget: string, hint: 'Used when the name looks like a link or other junk.' }
+          - { label: Opening paragraph, name: intro, widget: text }
+          - { label: Inquiry received, name: received, widget: text, hint: '{interest} is replaced by the option the visitor chose under "Interested in".' }
+          - { label: Inquiry received (no option chosen), name: receivedNoInterest, widget: text }
+          - { label: Looking forward, name: outlook, widget: text }
+          - { label: Thank-you line, name: thanks, widget: text }
+          - { label: Sign-off, name: signoff, widget: string }
+          - { label: Team name, name: team, widget: string }
+          - { label: Company name, name: company, widget: string }
+          - { label: Website label, name: websiteLabel, widget: string }
+          - { label: Website link text, name: websiteName, widget: string }
 
   - label: Footer
     name: footer
