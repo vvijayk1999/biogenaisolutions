@@ -1479,6 +1479,7 @@
       "submit": "Soumettre",
       "error": "Veuillez remplir les champs obligatoires avant d’envoyer.",
       "sendError": "Désolé, votre message n’a pas pu être envoyé. Veuillez réessayer dans quelques minutes.",
+      "recaptchaError": "Please confirm you are not a robot.",
       "success": "Merci — votre message a été préparé. Nous répondrons dans les 24 heures."
     }
   },

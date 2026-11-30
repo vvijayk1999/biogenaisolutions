@@ -1479,6 +1479,7 @@
       "submit": "Submit",
       "error": "Please complete the required fields before submitting.",
       "sendError": "Sorry, your message could not be sent. Please try again in a few minutes.",
+      "recaptchaError": "Please confirm you are not a robot.",
       "success": "Thank you — your message has been prepared. We'll respond within 24 hours."
     }
   },

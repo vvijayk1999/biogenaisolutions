@@ -75,6 +75,7 @@ const form = document.getElementById('contactForm');
 const success = document.getElementById('formSuccess');
 const formError = document.getElementById('formError');
 const sendError = document.getElementById('formSendError');
+const recaptchaError = document.getElementById('formRecaptchaError');
 const encodeFormData = (data) =>
   Array.from(data.entries())
     .map(([key, value]) => `${encodeURIComponent(key)}=${encodeURIComponent(String(value))}`)
@@ -109,6 +110,19 @@ form?.addEventListener('submit', (e) => {
   if (formError) formError.hidden = true;
   if (sendError) sendError.hidden = true;
   if (success) success.hidden = true;
+
+  // reCAPTCHA (only present when the site has a reCAPTCHA key). Netlify
+  // rejects a submission without a valid response, so ask for the tick here.
+  const hasRecaptcha = !!form.querySelector('.g-recaptcha');
+  if (recaptchaError) recaptchaError.hidden = true;
+  if (hasRecaptcha && !(window.grecaptcha && window.grecaptcha.getResponse())) {
+    if (recaptchaError) {
+      recaptchaError.hidden = false;
+      recaptchaError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    return;
+  }
+
   const submitBtn = form.querySelector('[type=submit]');
   if (submitBtn) submitBtn.disabled = true;
 
@@ -136,6 +150,8 @@ form?.addEventListener('submit', (e) => {
     })
     .finally(() => {
       if (submitBtn) submitBtn.disabled = false;
+      // A reCAPTCHA response is single-use: clear the tick for the next send.
+      if (hasRecaptcha && window.grecaptcha) window.grecaptcha.reset();
     });
 });
 

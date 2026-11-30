@@ -65,6 +65,23 @@ submissions until this is set up:
    spam"; Netlify does not email about submissions it flags as spam. The email
    comes from `formresponses@netlify.com`, so check the junk folder too.
 
+**reCAPTCHA on the contact form (optional).** Without keys the form works
+with the hidden spam trap only, and the "Protected by reCAPTCHA" note is not
+shown. To turn reCAPTCHA on:
+
+1. At <https://www.google.com/recaptcha/admin/create> create a key: type
+   **Challenge (v2) → "I'm not a robot" Checkbox**, domains
+   `biogenaisolutions.com` and your `*.netlify.app` address.
+2. In Netlify, **Site configuration → Environment variables**, add
+   `SITE_RECAPTCHA_KEY` (the site key; scopes Builds and Runtime) and
+   `SITE_RECAPTCHA_SECRET` (the secret key; scope Runtime).
+3. **Deploys → Trigger deploy.** The checkbox then appears on the form in
+   every language, and Netlify rejects submissions without a valid tick.
+
+Netlify's own built-in reCAPTCHA is not used: it would only appear on the
+English page, and Netlify would then reject submissions from the other
+languages.
+
 ### 2. CMS sign-in (email and password)
 
 The CMS uses Netlify Identity for sign-in and Netlify Git Gateway to save to

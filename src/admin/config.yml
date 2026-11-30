@@ -305,6 +305,7 @@ x-home-fields: &home_fields
           - { label: Submit button, name: submit, widget: string }
           - { label: Error message, name: error, widget: string }
           - { label: Message if sending fails, name: sendError, widget: string }
+          - { label: Message if reCAPTCHA is not ticked, name: recaptchaError, widget: string }
           - { label: Success message, name: success, widget: string }
           - { label: Spam-trap label (hidden), name: honeypot, widget: string }
 

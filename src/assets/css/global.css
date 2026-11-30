@@ -1320,6 +1320,27 @@ main>section:nth-of-type(odd):not(:first-of-type) {
   flex-wrap: wrap;
 }
 
+/* Keep Submit on the trailing side when the reCAPTCHA note is not shown. */
+.form-actions-row .btn {
+  margin-inline-start: auto;
+}
+
+/* Google's widget is a fixed 304×78 px; scale it down on very narrow phones. */
+.recaptcha-widget {
+  margin-top: 8px;
+  min-height: 78px;
+}
+
+@media (max-width: 360px) {
+  .recaptcha-widget {
+    transform: scale(0.86);
+    transform-origin: 0 0;
+  }
+  [dir="rtl"] .recaptcha-widget {
+    transform-origin: 100% 0;
+  }
+}
+
 .recaptcha-note {
   display: flex;
   align-items: center;

@@ -36,6 +36,11 @@ export default function () {
     english: homePages[0],
     news,
     pages: loadPages(),
+    // Google reCAPTCHA v2 site key (public). Set SITE_RECAPTCHA_KEY and
+    // SITE_RECAPTCHA_SECRET in Netlify's environment variables; Netlify then
+    // rejects contact form submissions without a valid reCAPTCHA response.
+    // Left unset (for example locally), the form works without reCAPTCHA.
+    recaptchaKey: process.env.SITE_RECAPTCHA_KEY || '',
   };
 }
 

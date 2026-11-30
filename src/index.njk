@@ -14,6 +14,7 @@ permalink: "{{ hp.lang.prefix }}/index.html"
 {%- set newsMenu = hp.news.menu -%}
 {%- set pageTitle = c.meta.title -%}
 {%- set pageDescription = c.meta.description -%}
+{%- set loadRecaptcha = site.recaptchaKey -%}
 {%- set arrow = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>' -%}
 
 {%- block main %}
@@ -94,7 +95,7 @@ permalink: "{{ hp.lang.prefix }}/index.html"
 <p class="card-tagline">{{ c.research.series.tagline }}</p></header>
 <div class="card-body">{{ m.blocks(c.research.series.blocks) }}</div>
 </article>
-<h3 class="papers-heading">{{ c.research.papersHeading }}</h3>
+<h3 class="papers-heading" id="papers">{{ c.research.papersHeading }}</h3>
 <ol class="papers-list">
 {%- for paper in c.research.papers %}
 <li class="paper"><p class="paper-title"><a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></p><p class="paper-credit">{{ paper.credit }}</p></li>
@@ -190,7 +191,11 @@ permalink: "{{ hp.lang.prefix }}/index.html"
 </div>
 {#- Only the English form is registered with Netlify Forms, so submissions
     arrive with English field labels whatever the page language. -#}
-<form class="contact-form" id="contactForm" name="contact" method="post"{% if lang.code == 'en' %} data-netlify="true" netlify-honeypot="bot-field"{% endif %} novalidate>
+{#- With a reCAPTCHA key set, every language shows the widget, and the
+    English form tells Netlify to require a valid reCAPTCHA response for the
+    "contact" form, which covers submissions from every language. -#}
+{%- set recaptcha = site.recaptchaKey -%}
+<form class="contact-form" id="contactForm" name="contact" method="post"{% if lang.code == 'en' %} data-netlify="true" netlify-honeypot="bot-field"{% if recaptcha %} data-netlify-recaptcha="true"{% endif %}{% endif %} novalidate>
 <input type="hidden" name="form-name" value="contact">
 <p hidden><label>{{ fl.honeypot }} <input name="bot-field"></label></p>
 <div class="form-row">
@@ -208,11 +213,17 @@ permalink: "{{ hp.lang.prefix }}/index.html"
 {%- endfor %}
 </select></div>
 <div class="field"><label for="comments">{{ fl.comments }} <span class="req">*</span></label><textarea id="comments" name="Comments" rows="5" required placeholder="{{ fl.commentsPlaceholder }}"></textarea></div>
+{%- if recaptcha %}
+<div class="recaptcha-widget"><div class="g-recaptcha" data-sitekey="{{ recaptcha }}"></div></div>
+{%- endif %}
 <div class="form-actions-row">
+{%- if recaptcha %}
 <div class="recaptcha-note"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 8.5 8 11 4.6-2.5 8-6 8-11V5z"></path><path d="m9 12 2 2 4-4"></path></svg> {{ fl.recaptcha }}</div>
+{%- endif %}
 <button type="submit" class="btn btn-gradient">{{ fl.submit }}</button>
 </div>
 <p class="form-error" id="formError" role="alert" hidden>{{ fl.error }}</p>
+<p class="form-error" id="formRecaptchaError" role="alert" hidden>{{ fl.recaptchaError }}</p>
 <p class="form-error" id="formSendError" role="alert" hidden>{{ fl.sendError }}</p>
 <p class="form-success" id="formSuccess" role="status" hidden>{{ fl.success }}</p>
 </form>

@@ -1479,6 +1479,7 @@
       "submit": "提交",
       "error": "提交前请填写所有必填字段。",
       "sendError": "抱歉，您的消息无法发送。请在几分钟后再试。",
+      "recaptchaError": "Please confirm you are not a robot.",
       "success": "谢谢 — 您的信息已准备好。我们将在24小时内回复。"
     }
   },

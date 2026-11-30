@@ -17,6 +17,11 @@
 {%- if pageCss %}
 <link rel="stylesheet" href="/assets/css/pages.css">
 {%- endif %}
+{%- if loadRecaptcha %}
+{#- Google's reCAPTCHA widget for the contact form, in the page language
+    (Google has no "yue" code; Hong Kong Chinese is the closest). #}
+<script src="https://www.google.com/recaptcha/api.js?hl={{ 'zh-HK' if lang.code == 'yue' else lang.code }}" async defer></script>
+{%- endif %}
 {%- if lang.code == 'en' %}
 {#- Invitation and password-reset links land on the home page; this sends
     them on to /admin to finish signing in. #}
