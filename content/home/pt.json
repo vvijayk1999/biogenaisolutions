@@ -1478,7 +1478,7 @@
       "recaptcha": "Protegido por reCAPTCHA",
       "submit": "Enviar",
       "error": "Preencha os campos obrigatórios antes de enviar.",
-      "sendError": "Sorry, your message could not be sent. Please try again in a few minutes.",
+      "sendError": "Desculpe, sua mensagem não pôde ser enviada. Tente novamente em alguns minutos.",
       "success": "Obrigado — sua mensagem foi preparada. Responderemos em até 24 horas."
     }
   },
