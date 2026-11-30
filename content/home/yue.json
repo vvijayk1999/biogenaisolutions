@@ -1478,6 +1478,7 @@
       "recaptcha": "受reCAPTCHA保護",
       "submit": "提交",
       "error": "提交前請填寫所有必填欄位。",
+      "sendError": "Sorry, your message could not be sent. Please try again in a few minutes.",
       "success": "謝謝 — 你的訊息已準備好。我們會在24小時內回覆你。"
     }
   },

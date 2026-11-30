@@ -74,6 +74,7 @@ if ('IntersectionObserver' in window) {
 const form = document.getElementById('contactForm');
 const success = document.getElementById('formSuccess');
 const formError = document.getElementById('formError');
+const sendError = document.getElementById('formSendError');
 const encodeFormData = (data) =>
   Array.from(data.entries())
     .map(([key, value]) => `${encodeURIComponent(key)}=${encodeURIComponent(String(value))}`)
@@ -106,20 +107,35 @@ form?.addEventListener('submit', (e) => {
   }
 
   if (formError) formError.hidden = true;
+  if (sendError) sendError.hidden = true;
+  if (success) success.hidden = true;
+  const submitBtn = form.querySelector('[type=submit]');
+  if (submitBtn) submitBtn.disabled = true;
+
   fetch('/', {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: encodeFormData(new FormData(form)),
   })
-    .then(() => {
+    .then((res) => {
+      // fetch() only rejects on network failure. A 404 (Netlify has not
+      // registered the form) or a 5xx must not show "Thank you".
+      if (!res.ok) throw new Error(`Form submission failed: HTTP ${res.status}`);
       form.reset();
       if (success) {
         success.hidden = false;
         success.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
     })
-    .catch(() => {
-      alert('Something went wrong sending your message. Please try again or email us directly.');
+    .catch((err) => {
+      console.error(err);
+      if (sendError) {
+        sendError.hidden = false;
+        sendError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    })
+    .finally(() => {
+      if (submitBtn) submitBtn.disabled = false;
     });
 });
 

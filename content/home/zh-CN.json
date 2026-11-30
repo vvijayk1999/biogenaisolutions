@@ -1478,6 +1478,7 @@
       "recaptcha": "受reCAPTCHA保护",
       "submit": "提交",
       "error": "提交前请填写所有必填字段。",
+      "sendError": "Sorry, your message could not be sent. Please try again in a few minutes.",
       "success": "谢谢 — 您的信息已准备好。我们将在24小时内回复。"
     }
   },

@@ -49,7 +49,21 @@ password (see *CMS sign-in* below for how accounts are created).
 
 Connect the repository to a Netlify site. `netlify.toml` sets the build
 (`npm run build`, publish `_site`, Node 22), so no build settings are needed
-in the Netlify UI. The contact form uses Netlify Forms and needs no setup.
+in the Netlify UI.
+
+**Contact form (Netlify Forms).** Netlify does not email anyone about
+submissions until this is set up:
+
+1. **Forms → Enable form detection**, then trigger a new deploy
+   (**Deploys → Trigger deploy**). Afterwards the **Forms** page lists a form
+   named `contact`. Until then, submissions are rejected.
+2. **Site configuration → Notifications → Emails and webhooks → Form
+   submission notifications → Add notification → Email notification**: enter
+   the address that should receive enquiries and choose the `contact` form.
+3. Send a test message from the live site. It appears under **Forms →
+   contact**. If it is under **Spam submissions** instead, mark it as "not
+   spam"; Netlify does not email about submissions it flags as spam. The email
+   comes from `formresponses@netlify.com`, so check the junk folder too.
 
 ### 2. CMS sign-in (email and password)
 

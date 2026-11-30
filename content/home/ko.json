@@ -1478,6 +1478,7 @@
       "recaptcha": "reCAPTCHA로 보호됨",
       "submit": "제출",
       "error": "제출하기 전에 필수 항목을 입력해 주세요.",
+      "sendError": "Sorry, your message could not be sent. Please try again in a few minutes.",
       "success": "감사합니다 — 귀하의 메시지가 준비되었습니다. 24시간 이내에 응답하겠습니다."
     }
   },

@@ -1478,6 +1478,7 @@
       "recaptcha": "محمي بواسطة reCAPTCHA",
       "submit": "إرسال",
       "error": "يُرجى إكمال الحقول المطلوبة قبل الإرسال.",
+      "sendError": "Sorry, your message could not be sent. Please try again in a few minutes.",
       "success": "شكرًا لك — تم إعداد رسالتك. سنرد خلال 24 ساعة."
     }
   },

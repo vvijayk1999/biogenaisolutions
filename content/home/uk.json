@@ -1478,6 +1478,7 @@
       "recaptcha": "Захищено reCAPTCHA",
       "submit": "Надіслати",
       "error": "Будь ласка, заповніть обов’язкові поля перед надсиланням.",
+      "sendError": "Sorry, your message could not be sent. Please try again in a few minutes.",
       "success": "Дякуємо — ваше повідомлення підготовлено. Ми відповімо протягом 24 годин."
     }
   },
