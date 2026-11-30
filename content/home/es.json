@@ -1483,19 +1483,19 @@
       "success": "Gracias — tu mensaje ha sido preparado. Responderemos en un plazo de 24 horas."
     },
     "confirmationEmail": {
-      "subject": "Thank You for Contacting BioGenAI Solutions",
-      "greeting": "Dear {name},",
-      "greetingNoName": "Dear Sir or Madam,",
-      "intro": "Thank you for contacting BioGenAI Solutions, LLC. We appreciate your interest in our services and the opportunity to learn more about your business needs.",
-      "received": "We have successfully received your inquiry regarding {interest}. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "receivedNoInterest": "We have successfully received your inquiry. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "outlook": "We look forward to exploring how our expertise and innovative technology solutions can help your organization achieve its business objectives.",
-      "thanks": "Thank you for considering BioGenAI Solutions as your technology partner.",
-      "signoff": "Best regards,",
-      "team": "Client Relations Team",
+      "subject": "Gracias por contactar con BioGenAI Solutions",
+      "greeting": "Estimado/a {name},",
+      "greetingNoName": "Estimado/a señor/a:",
+      "intro": "Gracias por contactar con BioGenAI Solutions, LLC. Agradecemos su interés en nuestros servicios y la oportunidad de conocer mejor las necesidades de su negocio.",
+      "received": "Hemos recibido correctamente su consulta sobre {interest}. Nuestro equipo revisará cuidadosamente la información que nos ha proporcionado, y un representante se pondrá en contacto con usted en un plazo de 24 horas para analizar sus requisitos y posibles soluciones.",
+      "receivedNoInterest": "Hemos recibido correctamente su consulta. Nuestro equipo revisará cuidadosamente la información que nos ha proporcionado, y un representante se pondrá en contacto con usted en un plazo de 24 horas para analizar sus requisitos y posibles soluciones.",
+      "outlook": "Esperamos explorar cómo nuestra experiencia y nuestras soluciones tecnológicas innovadoras pueden ayudar a su organización a alcanzar sus objetivos de negocio.",
+      "thanks": "Gracias por considerar a BioGenAI Solutions como su socio tecnológico.",
+      "signoff": "Atentamente,",
+      "team": "Equipo de Relaciones con Clientes",
       "company": "BioGenAI Solutions, LLC",
-      "websiteLabel": "Website:",
-      "websiteName": "BioGenAI Solutions — Advanced AI & Bioinformatics for Precision Medicine"
+      "websiteLabel": "Sitio web:",
+      "websiteName": "BioGenAI Solutions — IA avanzada y bioinformática para medicina de precisión"
     }
   },
   "footer": {

@@ -1483,19 +1483,19 @@
       "success": "감사합니다 — 귀하의 메시지가 준비되었습니다. 24시간 이내에 응답하겠습니다."
     },
     "confirmationEmail": {
-      "subject": "Thank You for Contacting BioGenAI Solutions",
-      "greeting": "Dear {name},",
-      "greetingNoName": "Dear Sir or Madam,",
-      "intro": "Thank you for contacting BioGenAI Solutions, LLC. We appreciate your interest in our services and the opportunity to learn more about your business needs.",
-      "received": "We have successfully received your inquiry regarding {interest}. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "receivedNoInterest": "We have successfully received your inquiry. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "outlook": "We look forward to exploring how our expertise and innovative technology solutions can help your organization achieve its business objectives.",
-      "thanks": "Thank you for considering BioGenAI Solutions as your technology partner.",
-      "signoff": "Best regards,",
-      "team": "Client Relations Team",
+      "subject": "BioGenAI Solutions에 문의해 주셔서 감사합니다",
+      "greeting": "{name} 님께,",
+      "greetingNoName": "관계자 여러분께,",
+      "intro": "BioGenAI Solutions, LLC에 문의해 주셔서 감사합니다. 당사의 서비스에 관심을 가져주셔서 감사드리며, 귀사의 비즈니스 니즈를 더 잘 이해할 수 있는 기회를 주셔서 감사합니다.",
+      "received": "{interest} 관련 문의를 성공적으로 접수했습니다. 저희 팀이 제공해 주신 정보를 면밀히 검토한 후, 담당자가 24시간 이내에 연락드려 요구사항과 가능한 솔루션에 대해 논의할 예정입니다.",
+      "receivedNoInterest": "문의가 성공적으로 접수되었습니다. 저희 팀이 제공해 주신 정보를 면밀히 검토한 후, 담당자가 24시간 이내에 연락드려 요구사항과 가능한 솔루션에 대해 논의할 예정입니다.",
+      "outlook": "저희의 전문성과 혁신적인 기술 솔루션이 귀사의 비즈니스 목표 달성에 어떻게 도움이 될 수 있는지 함께 모색해 나가기를 기대합니다.",
+      "thanks": "기술 파트너로서 BioGenAI Solutions를 고려해 주셔서 감사합니다.",
+      "signoff": "감사합니다,",
+      "team": "고객 관계팀",
       "company": "BioGenAI Solutions, LLC",
-      "websiteLabel": "Website:",
-      "websiteName": "BioGenAI Solutions — Advanced AI & Bioinformatics for Precision Medicine"
+      "websiteLabel": "웹사이트:",
+      "websiteName": "BioGenAI Solutions — 정밀의학을 위한 고급 AI & 생물정보학"
     }
   },
   "footer": {

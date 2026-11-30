@@ -1483,19 +1483,19 @@
       "success": "شكرًا لك — تم إعداد رسالتك. سنرد خلال 24 ساعة."
     },
     "confirmationEmail": {
-      "subject": "Thank You for Contacting BioGenAI Solutions",
-      "greeting": "Dear {name},",
-      "greetingNoName": "Dear Sir or Madam,",
-      "intro": "Thank you for contacting BioGenAI Solutions, LLC. We appreciate your interest in our services and the opportunity to learn more about your business needs.",
-      "received": "We have successfully received your inquiry regarding {interest}. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "receivedNoInterest": "We have successfully received your inquiry. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "outlook": "We look forward to exploring how our expertise and innovative technology solutions can help your organization achieve its business objectives.",
-      "thanks": "Thank you for considering BioGenAI Solutions as your technology partner.",
-      "signoff": "Best regards,",
-      "team": "Client Relations Team",
+      "subject": "شكرًا لتواصلك مع BioGenAI Solutions",
+      "greeting": "عزيزي {name}،",
+      "greetingNoName": "السيد/السيدة المحترم،",
+      "intro": "شكرًا لتواصلك مع BioGenAI Solutions, LLC. نُقدّر اهتمامك بخدماتنا والفرصة للتعرّف أكثر على احتياجات أعمالك.",
+      "received": "لقد تلقّينا بنجاح استفسارك بخصوص {interest}. سيقوم فريقنا بمراجعة المعلومات التي قدّمتها بعناية، وسيتواصل معك أحد ممثلينا خلال 24 ساعة لمناقشة متطلباتك والحلول المحتملة.",
+      "receivedNoInterest": "لقد تلقّينا بنجاح استفسارك. سيقوم فريقنا بمراجعة المعلومات التي قدّمتها بعناية، وسيتواصل معك أحد ممثلينا خلال 24 ساعة لمناقشة متطلباتك والحلول المحتملة.",
+      "outlook": "نتطلع إلى استكشاف كيف يمكن لخبراتنا وحلولنا التقنية المبتكرة أن تساعد مؤسستك على تحقيق أهدافها التجارية.",
+      "thanks": "شكرًا لاختيارك BioGenAI Solutions كشريكك التقني.",
+      "signoff": "مع أطيب التحيات،",
+      "team": "فريق علاقات العملاء",
       "company": "BioGenAI Solutions, LLC",
-      "websiteLabel": "Website:",
-      "websiteName": "BioGenAI Solutions — Advanced AI & Bioinformatics for Precision Medicine"
+      "websiteLabel": "الموقع الإلكتروني:",
+      "websiteName": "BioGenAI Solutions — الذكاء الاصطناعي المتقدم وعلم المعلومات الحيوية للطب الدقيق"
     }
   },
   "footer": {

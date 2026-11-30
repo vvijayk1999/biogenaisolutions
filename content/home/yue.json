@@ -1483,19 +1483,19 @@
       "success": "謝謝 — 你的訊息已準備好。我們會在24小時內回覆你。"
     },
     "confirmationEmail": {
-      "subject": "Thank You for Contacting BioGenAI Solutions",
-      "greeting": "Dear {name},",
-      "greetingNoName": "Dear Sir or Madam,",
-      "intro": "Thank you for contacting BioGenAI Solutions, LLC. We appreciate your interest in our services and the opportunity to learn more about your business needs.",
-      "received": "We have successfully received your inquiry regarding {interest}. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "receivedNoInterest": "We have successfully received your inquiry. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "outlook": "We look forward to exploring how our expertise and innovative technology solutions can help your organization achieve its business objectives.",
-      "thanks": "Thank you for considering BioGenAI Solutions as your technology partner.",
-      "signoff": "Best regards,",
-      "team": "Client Relations Team",
+      "subject": "多謝聯絡 BioGenAI Solutions",
+      "greeting": "親愛的 {name}，",
+      "greetingNoName": "尊敬的先生／女士，",
+      "intro": "多謝您聯絡 BioGenAI Solutions, LLC。我哋非常感謝您對我哋服務嘅興趣，以及有機會更深入了解您嘅業務需求。",
+      "received": "我哋已成功收到您就 {interest} 提出嘅查詢。我哋團隊會仔細審閱您提供嘅資料，並會於 24 小時內由代表聯絡您，商討您嘅需求同潛在解決方案。",
+      "receivedNoInterest": "我哋已成功收到您嘅查詢。我哋團隊會仔細審閱您提供嘅資料，並會於 24 小時內由代表聯絡您，商討您嘅需求同潛在解決方案。",
+      "outlook": "我哋期待探索我哋嘅專業知識同創新科技方案，點樣幫助貴機構達成業務目標。",
+      "thanks": "多謝您考慮 BioGenAI Solutions 作為您嘅技術合作夥伴。",
+      "signoff": "此致，",
+      "team": "客戶關係團隊",
       "company": "BioGenAI Solutions, LLC",
-      "websiteLabel": "Website:",
-      "websiteName": "BioGenAI Solutions — Advanced AI & Bioinformatics for Precision Medicine"
+      "websiteLabel": "網站：",
+      "websiteName": "BioGenAI Solutions — 用於精準醫療的先進 AI 與生物資訊學"
     }
   },
   "footer": {

@@ -1483,19 +1483,19 @@
       "success": "Дякуємо — ваше повідомлення підготовлено. Ми відповімо протягом 24 годин."
     },
     "confirmationEmail": {
-      "subject": "Thank You for Contacting BioGenAI Solutions",
-      "greeting": "Dear {name},",
-      "greetingNoName": "Dear Sir or Madam,",
-      "intro": "Thank you for contacting BioGenAI Solutions, LLC. We appreciate your interest in our services and the opportunity to learn more about your business needs.",
-      "received": "We have successfully received your inquiry regarding {interest}. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "receivedNoInterest": "We have successfully received your inquiry. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "outlook": "We look forward to exploring how our expertise and innovative technology solutions can help your organization achieve its business objectives.",
-      "thanks": "Thank you for considering BioGenAI Solutions as your technology partner.",
-      "signoff": "Best regards,",
-      "team": "Client Relations Team",
+      "subject": "Дякуємо за звернення до BioGenAI Solutions",
+      "greeting": "Шановний(а) {name},",
+      "greetingNoName": "Шановний(а) пане/пані,",
+      "intro": "Дякуємо, що звернулися до BioGenAI Solutions, LLC. Ми цінуємо вашу зацікавленість у наших послугах і можливість дізнатися більше про потреби вашого бізнесу.",
+      "received": "Ми успішно отримали ваш запит щодо {interest}. Наша команда уважно розгляне надану вами інформацію, і представник зв’яжеться з вами протягом 24 годин, щоб обговорити ваші вимоги та можливі рішення.",
+      "receivedNoInterest": "Ми успішно отримали ваш запит. Наша команда уважно розгляне надану вами інформацію, і представник зв’яжеться з вами протягом 24 годин, щоб обговорити ваші вимоги та можливі рішення.",
+      "outlook": "Ми з нетерпінням очікуємо можливості дослідити, як наш досвід та інноваційні технологічні рішення можуть допомогти вашій організації досягти бізнес-цілей.",
+      "thanks": "Дякуємо, що розглядаєте BioGenAI Solutions як свого технологічного партнера.",
+      "signoff": "З найкращими побажаннями,",
+      "team": "Команда по роботі з клієнтами",
       "company": "BioGenAI Solutions, LLC",
-      "websiteLabel": "Website:",
-      "websiteName": "BioGenAI Solutions — Advanced AI & Bioinformatics for Precision Medicine"
+      "websiteLabel": "Вебсайт:",
+      "websiteName": "BioGenAI Solutions — Передовий AI та біоінформатика для прецизійної медицини"
     }
   },
   "footer": {

@@ -1483,19 +1483,19 @@
       "success": "谢谢 — 您的信息已准备好。我们将在24小时内回复。"
     },
     "confirmationEmail": {
-      "subject": "Thank You for Contacting BioGenAI Solutions",
-      "greeting": "Dear {name},",
-      "greetingNoName": "Dear Sir or Madam,",
-      "intro": "Thank you for contacting BioGenAI Solutions, LLC. We appreciate your interest in our services and the opportunity to learn more about your business needs.",
-      "received": "We have successfully received your inquiry regarding {interest}. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "receivedNoInterest": "We have successfully received your inquiry. Our team will carefully review the information you provided, and a representative will contact you within 24 hours to discuss your requirements and potential solutions.",
-      "outlook": "We look forward to exploring how our expertise and innovative technology solutions can help your organization achieve its business objectives.",
-      "thanks": "Thank you for considering BioGenAI Solutions as your technology partner.",
-      "signoff": "Best regards,",
-      "team": "Client Relations Team",
+      "subject": "感谢您联系 BioGenAI Solutions",
+      "greeting": "尊敬的 {name}：",
+      "greetingNoName": "尊敬的先生/女士：",
+      "intro": "感谢您联系 BioGenAI Solutions, LLC。我们非常感谢您对我们服务的关注，以及让我们进一步了解您业务需求的机会。",
+      "received": "我们已成功收到您关于 {interest} 的咨询。我们的团队将认真审核您提供的信息，代表将在 24 小时内与您联系，讨论您的需求及潜在解决方案。",
+      "receivedNoInterest": "我们已成功收到您的咨询。我们的团队将认真审核您提供的信息，代表将在 24 小时内与您联系，讨论您的需求及潜在解决方案。",
+      "outlook": "我们期待探讨我们的专业能力和创新技术解决方案如何帮助贵组织实现业务目标。",
+      "thanks": "感谢您将 BioGenAI Solutions 视为您的技术合作伙伴。",
+      "signoff": "此致，",
+      "team": "客户关系团队",
       "company": "BioGenAI Solutions, LLC",
-      "websiteLabel": "Website:",
-      "websiteName": "BioGenAI Solutions — Advanced AI & Bioinformatics for Precision Medicine"
+      "websiteLabel": "网站：",
+      "websiteName": "BioGenAI Solutions — 用于精准医疗的先进 AI 与生物信息学"
     }
   },
   "footer": {
