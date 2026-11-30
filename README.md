@@ -79,7 +79,17 @@ values** ticked, then trigger a deploy:
 | `SMTP_USER` | the full Purelymail address to send from, e.g. `contact@biogenaisolutions.com` |
 | `SMTP_PASS` | that mailbox's password |
 
-Without them the form works as before and no confirmation is sent. Failures
+Without them the form works as before and no confirmation is sent.
+
+**Inquiry email to the team.** The same function can also send the team a
+"New BioGenAI Contact Inquiry" email (name, email, job title, company, area of
+interest in English, comments). Replying to it answers the visitor. Netlify's
+own notification layout cannot be changed, so use this instead of a Netlify
+notification for the people who should get this format: add the variable
+`INQUIRY_NOTIFY_TO` with their addresses, comma-separated (for example
+`ernest@example.com, someone@example.com`), trigger a deploy, then delete
+their Netlify notification under **Forms → Submission notifications** so they
+don't get both. Failures
 are logged under **Logs → Functions → submission-created**. Turn on reCAPTCHA
 as well, so the form cannot be used to send confirmations to strangers.
 
