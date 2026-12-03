@@ -324,9 +324,6 @@ x-home-fields: &home_fields
           - { label: Thank-you line, name: thanks, widget: text }
           - { label: Sign-off, name: signoff, widget: string }
           - { label: Team name, name: team, widget: string }
-          - { label: Company name, name: company, widget: string }
-          - { label: Website label, name: websiteLabel, widget: string }
-          - { label: Website link text, name: websiteName, widget: string }
 
   - label: Footer
     name: footer
