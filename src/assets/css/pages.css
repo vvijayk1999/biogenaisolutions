@@ -23,6 +23,8 @@
 
 .legal-title {
   text-align: left;
+  /* Same size as the "Published Research & Technical Papers" heading. */
+  font-size: 20px;
 }
 
 .legal-updated {
@@ -37,10 +39,13 @@
   line-height: 1.75;
 }
 
-.legal-body h2 {
+/* Sub-headings match the page title (20px). */
+.legal-body h2,
+.legal-body h3,
+.legal-body h4 {
   font-family: var(--font-head);
   color: var(--ink);
-  font-size: 22px;
+  font-size: 20px;
   margin: 28px 0 10px;
 }
 
