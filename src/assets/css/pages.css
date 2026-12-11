@@ -39,13 +39,13 @@
   line-height: 1.75;
 }
 
-/* Sub-headings match the page title (20px). */
+/* Sub-headings: 18px, one step below the 20px page title. */
 .legal-body h2,
 .legal-body h3,
 .legal-body h4 {
   font-family: var(--font-head);
   color: var(--ink);
-  font-size: 20px;
+  font-size: 18px;
   margin: 28px 0 10px;
 }
 
